@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29T01:27+00:00",
+"actualizado": "2026-11-29T14:07+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 70,
@@ -7,17 +7,17 @@
 "El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 30,
-"El Mundo": 42,
-"El País": 19,
+"El Mundo": 38,
+"El País": 18,
 "Europa Press": 10,
-"infoLibre": 54,
+"infoLibre": 53,
 "La Vanguardia": 100,
 "Libertad Digital": 77,
 "OKdiario": 50,
 "RTVE": 180,
 "The Objective": 20,
 "20minutos": 35,
-"El Debate": 113,
+"El Debate": 103,
 "La Razón": 15
 },
 "sin_feed": [
@@ -26,106 +26,26 @@
 ],
 "grupos": [
 {
-"medios": 10,
-"desde": "2026-11-26T13:18+00:00",
-"hasta": "2026-11-26T14:57+00:00",
-"temas": [
-"justicia"
-],
-"comunes": [
-"abalos",
-"2042",
-"supremo",
-"prision",
-"mayo"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El Tribunal Supremo establece en mayo de 2042 el fin de la condena de José Luis Ábalos y en noviembre de 2040 la de Koldo García",
-"url": "https://www.20minutos.es/nacional/tribunal-supremo-establece-mayo-2042-fin-condena-jose-luis-abalos-noviembre-2040-koldo-garcia_7066263_0.html",
-"fecha": "2026-11-26T14:57+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "El Supremo fija el fin de la condena de prisión de Ábalos en 2042",
-"url": "https://www.abc.es/espana/supremo-fija-fin-condena-prision-abalos-2042-20261126143247-nt.html",
-"fecha": "2026-11-26T13:32+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El Supremo fija hasta 2042 el tiempo que Ábalos tendrá que estar en prisión",
-"url": "https://www.eldebate.com/espana/20261126/supremo-fija-hasta-2042-tiempo-abalos-tendra-estar-prision_485534.html",
-"fecha": "2026-11-26T14:10+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "El Supremo fija el final de la pena de Ábalos en mayo de 2042 y en noviembre de 2040 la de Koldo",
-"url": "https://www.elmundo.es/espana/2026/11/26/6b08386ee85eced9618b456e.html",
-"fecha": "2026-11-26T13:57+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "El Supremo establece en mayo de 2042 el fin de la condena de Ábalos y en noviembre de 2040 la de Koldo",
-"url": "https://www.europapress.es/nacional/noticia-supremo-establece-mayo-2042-fin-condena-abalos-noviembre-2040-koldo-20261126143705.html",
-"fecha": "2026-11-26T13:37+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El Supremo traslada a Ábalos que cumplirá su condena en 2042, con 82 años",
-"url": "https://www.larazon.es/espana/supremo-traslada-abalos-que-cumplira-condena-2042-82-anos_202611266b0840ffff6fec29219bd4d6.html",
-"fecha": "2026-11-26T14:23+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El Supremo calcula en 2042 la salida definitiva de José Luis Ábalos de la cárcel",
-"url": "https://www.lavanguardia.com/politica/20261126/11694132/supremo-calcula-2042-salida-definitiva-jose-luis-abalos-carcel.html",
-"fecha": "2026-11-26T13:53+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El Supremo dicta que Ábalos debería permanecer en prisión hasta mayo de 2042",
-"url": "https://www.libertaddigital.com/espana/2026-11-26/el-supremo-dicta-que-abalos-deberia-permanecer-en-prision-hasta-mayo-de-2042-7497831/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-26T13:36+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Ábalos tendrá que estar en prisión hasta 2042 según el cálculo del Tribunal Supremo",
-"url": "https://okdiario.com/espana/abalos-tendra-que-estar-prision-hasta-2042-segun-calculo-del-supremo-21278950",
-"fecha": "2026-11-26T13:18+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El Supremo fija para Ábalos una pena máxima en prisión hasta el 11 de mayo de 2042",
-"url": "https://theobjective.com/espana/tribunales/2026-11-26/supremo-abalos-prision/",
-"fecha": "2026-11-26T14:01+00:00"
-}
-]
-},
-{
-"medios": 10,
-"desde": "2026-11-26T07:04+00:00",
-"hasta": "2026-11-28T18:00+00:00",
-"temas": [
-"inmigracion",
-"empleo"
-],
+"medios": 12,
+"desde": "2026-11-26T14:55+00:00",
+"hasta": "2026-11-29T14:00+00:00",
+"temas": [],
 "comunes": [
 "directo",
+"debate",
 "ultima",
 "hora",
-"elecciones",
-"sanchez",
+"cuatro",
+"abascal",
 "colau",
-"debate",
-"feijoo"
+"elecciones"
 ],
 "titulares": [
 {
 "medio": "20minutos",
-"titulo": "Jornada de reflexión, en directo | Última hora de los candidatos: Feijóo viaja a Ceuta, Sánchez y Rufián hacen deporte, Montero pasa el día con 'Rumba' y Colau con la familia",
-"url": "https://www.20minutos.es/nacional/jornada-reflexion-directo-ultima-hora-agenda-hoy-los-candidatos-29n-descanso-familia-deporte_7066959_6.html",
-"fecha": "2026-11-28T07:51+00:00"
+"titulo": "Elecciones generales 29N, en directo | Última hora de la participación y resultados",
+"url": "https://www.20minutos.es/nacional/elecciones-generales-29n-directo-ultima-hora-candidatos-participacion_7067135_6.html",
+"fecha": "2026-11-29T07:06+00:00"
 },
 {
 "medio": "ABC",
@@ -141,21 +61,27 @@
 },
 {
 "medio": "El Español",
-"titulo": "Elecciones generales 29-N, en directo | Última hora del debate entre Sánchez, Feijóo, Abascal y Colau, resultados de encuestas y sondeos del PP, PSOE y Vox",
-"url": "https://www.elespanol.com/espana/20261126/elecciones-generales-directo-resultados-encuestas-pedro-sanchez-ultima-hora-pp-psoe-vox-frente-amplio-sondeos-espana-2026-partidos-voto-correo-29n/1003744472643_10.html",
-"fecha": "2026-11-26T12:16+00:00"
+"titulo": "Debate electoral a cuatro hoy, en directo: resultado, ganador y última hora",
+"url": "https://www.elespanol.com/espana/20261126/debate-a-cuatro-4-electoral-hoy-directo-ganador-resultado-ultima-hora-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-ada-colau/1003744473723_10.html",
+"fecha": "2026-11-26T23:33+00:00"
 },
 {
 "medio": "elDiario.es",
-"titulo": "Última hora sobre las elecciones generales y la actualidad política, en directo",
-"url": "https://www.eldiario.es/politica/ultima-hora-elecciones-generales-actualidad-politica-directo_6_13694386.html",
-"fecha": "2026-11-26T07:04+00:00"
+"titulo": "Debate a cuatro entre Sánchez, Feijóo, Colau y Abascal en directo: última hora de las elecciones 2026",
+"url": "https://www.eldiario.es/politica/ultima-hora-ultimo-debate-electoral-sanchez-feijoo-colau-abascal_6_13696999.html",
+"fecha": "2026-11-26T18:28+00:00"
 },
 {
 "medio": "Europa Press",
 "titulo": "Debate electoral a 4, en directo: Sánchez, Feijóo, Abascal y Colau, minuto a minuto",
 "url": "https://www.europapress.es/nacional/noticia-debate-electoral-directo-sanchez-feijoo-abascal-colau-minuto-minuto-20261126183629.html",
 "fecha": "2026-11-26T17:36+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Elecciones 29N, en directo: última hora y análisis de las generales de 2026",
+"url": "https://www.infolibre.es/politica/directo-ultima-hora-espana-elecciones-generales-29n-minuto-congreso-senado_6_2241475.html",
+"fecha": "2026-11-29T11:31+00:00"
 },
 {
 "medio": "La Razón",
@@ -165,9 +91,9 @@
 },
 {
 "medio": "La Vanguardia",
-"titulo": "Elecciones generales 29-N, en directo: última hora del debate a cuatro entre Feijóo, Sánchez, Abascal y Colau, y la campaña electoral",
-"url": "https://www.lavanguardia.com/politica/20261126/11693699/elecciones-generales-29n-campana-electoral-debate-a-cuatro-rtve-ultima-hora-hoy-en-directo.html",
-"fecha": "2026-11-26T13:50+00:00"
+"titulo": "Elecciones generales 29-N, en directo: última hora del cierre de campaña y reacciones al debate entre Feijóo, Sánchez, Abascal y Colau",
+"url": "https://www.lavanguardia.com/politica/20261127/11694680/elecciones-generales-29n-campana-electoral-ultima-hora-hoy-en-directo.html",
+"fecha": "2026-11-27T13:44+00:00"
 },
 {
 "medio": "Libertad Digital",
@@ -177,140 +103,156 @@
 },
 {
 "medio": "OKdiario",
-"titulo": "Última hora en directo de la actualidad política en España: elecciones generales del 29-N y campaña electoral hoy en vivo",
-"url": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-elecciones-generales-del-29-n-campana-electoral-hoy-vivo-9-21274939",
-"fecha": "2026-11-26T13:40+00:00"
+"titulo": "Debate electoral a cuatro, en directo: quién va ganando, bloques, cuánto dura, verificadores y última hora de Sánchez, Feijóo, Abascal y Colau hoy",
+"url": "https://okdiario.com/espana/debate-electoral-del-29n-directo-horario-donde-ver-ultima-hora-sanchez-feijoo-abascal-colau-21280256",
+"fecha": "2026-11-26T22:17+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "¿Quién ha ganado el debate a cuatro?",
+"url": "https://theobjective.com/espana/politica/2026-11-27/encuesta-debate-a-cuatro/",
+"fecha": "2026-11-26T23:00+00:00"
+}
+]
+},
+{
+"medios": 9,
+"desde": "2026-11-29T07:09+00:00",
+"hasta": "2026-11-29T13:49+00:00",
+"temas": [
+"territorio"
+],
+"comunes": [
+"participacion",
+"puntos",
+"horas",
+"2023",
+"elecciones",
+"generales"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "La participación en Córdoba cae 1,24 puntos a las 14.00 horas hasta el 44,83%, pero repunta en la capital",
+"url": "https://www.abc.es/espana/andalucia/cordoba/participacion-cordoba-cae-124-puntos-1400-horas-20261129142657-nts.html",
+"fecha": "2026-11-29T13:26+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La participación en Baleares alcanza el 44,73% a las 14 horas, 7,46 puntos más que en 2023",
+"url": "https://www.eldebate.com/espana/baleares/20261129/participacion-baleares-alcanza-4473-1400-horas-746-puntos-2023_486417.html",
+"fecha": "2026-11-29T13:06+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Participación récord a las 14 horas: alcanza el 45,7%, la cifra más alta en unas elecciones de la Democracia a esta hora",
+"url": "https://www.elespanol.com/espana/politica/20261129/participacion-record-horas-alcanza-cifra-alta-elecciones-democracia-hora/1003744476615_0.html",
+"fecha": "2026-11-29T13:14+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+"url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+"fecha": "2026-11-29T13:18+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Elecciones 2026 en directo: última hora de las generales del 29N | La participación a las 14 horas se dispara más de diez puntos en Euskadi y ocho en Catalunya",
+"url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
+"fecha": "2026-11-29T07:09+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La participación a las 14 horas alcanza un récord histórico: el 45,75%, cinco puntos más que en 2023",
+"url": "https://www.europapress.es/nacional/noticia-participacion-sube-52-puntos-14-horas-supera-45-20261129141244.html",
+"fecha": "2026-11-29T13:12+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "La participación a las 14.00 en las elecciones generales del 29N supera el 45,5%, casi cinco puntos más que en 2023",
+"url": "https://www.larazon.es/espana/participacion-1400-elecciones-generales-29n-supera-455-casi-cinco-puntos-mas-que-2023_202611296b0c23a7ff6fec29219decec.html",
+"fecha": "2026-11-29T13:07+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "La participación en las elecciones generales a las 14 horas sube al 45,74%, 5,26 puntos más que en el 2023",
+"url": "https://www.lavanguardia.com/politica/20261129/11696278/participacion-elecciones-generales-14-horas-sube-45-03-4-55-puntos-mas-2023.html",
+"fecha": "2026-11-29T13:11+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Máximo histórico de participación en democracia: A las 14:00h ya ha votado un 45,75%, 5 puntos más que en 2023",
+"url": "https://okdiario.com/espana/participacion-14-h-del-4566-518-puntos-mas-que-2023-21298909",
+"fecha": "2026-11-29T13:13+00:00"
 }
 ]
 },
 {
 "medios": 8,
-"desde": "2026-11-28T09:19+00:00",
-"hasta": "2026-11-28T13:48+00:00",
+"desde": "2026-11-27T11:34+00:00",
+"hasta": "2026-11-27T16:40+00:00",
 "temas": [
 "inmigracion",
-"empleo"
+"defensa"
 ],
 "comunes": [
+"tetuan",
 "ceuta",
-"reflexion",
-"feijoo",
-"jornada",
-"apoyo",
-"solidaridad",
-"muestra",
-"viaja"
+"policia",
+"confidente",
+"aviso",
+"jefe",
+"declara",
+"semanas"
 ],
 "titulares": [
 {
 "medio": "ABC",
-"titulo": "El día de reflexión de los candidatos: Feijóo viaja a Ceuta mientras Sánchez hace deporte",
-"url": "https://www.abc.es/espana/dia-reflexion-candidatos-feijoo-ceuta-20261128100308-nt.html",
-"fecha": "2026-11-28T13:48+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Alberto Núñez Feijóo viaja a Ceuta para pasar la jornada de reflexión y cumplir \"un compromiso personal\" de \"apoyo y solidaridad\" al pueblo ceutí",
-"url": "https://www.cope.es/actualidad/espana/noticias/alberto-nunez-feijoo-viaja-ceuta-pasar-jornada-reflexion-cumplir-compromiso-personal-apoyo-solidaridad-pueblo-ceuti-20261128_3484193.html",
-"fecha": "2026-11-28T09:31+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Feijóo se desplaza a Ceuta en plena jornada de reflexión para mostrar su \"apoyo y solidaridad\"",
-"url": "https://www.elconfidencial.com/espana/2026-11-28/feijoo-ceuta-jornada-reflexion-elecciones_4474701/",
-"fecha": "2026-11-28T09:47+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Feijóo visitará Ceuta en la jornada de reflexión como muestra de «apoyo y solidaridad»",
-"url": "https://www.eldebate.com/espana/20261128/feijoo-visitara-ceuta-jornada-reflexion-como-muestra-apoyo-solidaridad_486166.html",
-"fecha": "2026-11-28T09:19+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Feijóo visita Ceuta en la jornada de reflexión como muestra de \"apoyo y solidaridad\"",
-"url": "https://www.eldiario.es/politica/feijoo-visita-ceuta-jornada-reflexion-muestra-apoyo-solidaridad_1_13701045.html",
-"fecha": "2026-11-28T09:46+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Feijóo viaja a Ceuta en la jornada de reflexión del 29N",
-"url": "https://www.larazon.es/espana/feijoo-viaja-ceuta-jornada-reflexion-29n_202611286b0a9ff9f6da642efefd04e1.html",
-"fecha": "2026-11-28T09:33+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Feijóo elige Ceuta en la jornada de reflexión como \"muestra de apoyo y solidaridad\"",
-"url": "https://www.libertaddigital.com/espana/politica/2026-11-28/feijoo-elige-ceuta-en-la-jornada-de-reflexion-como-muestra-de-apoyo-y-solidaridad-7498896/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-28T09:39+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Feijóo viaja a Ceuta la mañana de la jornada de reflexión como muestra de «apoyo» y «solidaridad»",
-"url": "https://okdiario.com/espana/feijoo-pasa-jornada-reflexion-ceuta-como-muestra-apoyo-solidaridad-21293583",
-"fecha": "2026-11-28T11:18+00:00"
-}
-]
-},
-{
-"medios": 7,
-"desde": "2026-11-26T09:50+00:00",
-"hasta": "2026-11-26T14:07+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"uco",
-"posibles",
-"obra",
-"irregularidades",
-"belate",
-"cerdan",
-"adjudicada",
-"penales"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "La UCO apunta a \"posibles irregularidades\" en la obra del túnel de Belate adjudicada a una empresa vinculada a Santos Cerdán",
-"url": "https://www.20minutos.es/nacional/uco-apunta-posibles-irregularidades-obra-tunel-belate-adjudicada-una-empresa-vinculada-santos-cerdan_7066110_0.html",
-"fecha": "2026-11-26T11:57+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "La UCO advierte \"posibles irregularidades penales\" en la obra de Belate, en Navarra",
-"url": "https://www.cope.es/actualidad/espana/noticias/uco-advierte-posibles-irregularidades-penales-obra-belate-navarra-20261126_3482727.html",
-"fecha": "2026-11-26T11:50+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La UCO aprecia posibles irregularidades penales en la obra de Belate adjudicada a la empresa vinculada a Cerdán",
-"url": "https://www.eldebate.com/espana/20261126/uco-aprecia-posibles-irregularidades-penales-obra-belate-adjudicada-empresa-vinculada-cerdan_485386.html",
-"fecha": "2026-11-26T10:48+00:00"
+"titulo": "Un confidente declara que el jefe de Policía de Tetuán le avisó tres semanas antes de la entrada masiva a Ceuta",
+"url": "https://www.abc.es/espana/confidente-declara-jefe-policia-tetuan-aviso-tres-20261127141932-nt.html",
+"fecha": "2026-11-27T16:40+00:00"
 },
 {
 "medio": "El Español",
-"titulo": "La UCO detecta \"posibles irregularidades penales\" en Belate, obra que fue adjudicada por Chivite al socio de Cerdán",
-"url": "https://www.elespanol.com/espana/tribunales/20261126/uco-halla-posibles-irregularidades-penales-tunel-belate-obra-adjudicada-socio-cerdan/1003744472972_0.html",
-"fecha": "2026-11-26T09:50+00:00"
+"titulo": "Un confidente declara que el prefecto de Policía de Tetuán, El Oualidi, le anunció el \"asalto masivo\" a Ceuta 20 días antes",
+"url": "https://www.elespanol.com/espana/tribunales/20261127/confidente-declara-prefecto-policia-tetuan-oualidi-anuncio-asalto-masivo-ceuta-dias/1003744474769_0.html",
+"fecha": "2026-11-27T11:34+00:00"
 },
 {
 "medio": "El Mundo",
-"titulo": "La UCO detecta \"posibles delitos\" en la mayor obra de Navarra en décadas, que Chivite encargó al socio de Cerdán por 70 millones",
-"url": "https://www.elmundo.es/espana/2026/11/26/6b080638fdddff29568b4579.html",
-"fecha": "2026-11-26T14:07+00:00"
+"titulo": "Un testigo protegido declara a la juez que el jefe de Policía de Tetuán le anunció la oleada migratoria: \"Ya viene el asalto final al final de mes y que se vayan todos a la mierda\"",
+"url": "https://www.elmundo.es/espana/2026/11/27/6b097a1c21efa0f4398b458d.html",
+"fecha": "2026-11-27T13:30+00:00"
 },
 {
 "medio": "Europa Press",
-"titulo": "La UCO apunta a \"posibles irregularidades\" en la obra del túnel de Belate tras analizar documentación de Navarra",
-"url": "https://www.europapress.es/nacional/noticia-uco-apunta-posibles-irregularidades-obra-tunel-belate-analizar-documentacion-navarra-20261126111252.html",
-"fecha": "2026-11-26T10:12+00:00"
+"titulo": "Un confidente declara que un jefe de Policía de Tetuán le avisó tres semanas antes de la entrada masiva a Ceuta",
+"url": "https://www.europapress.es/nacional/noticia-confidente-declara-jefe-policia-tetuan-le-aviso-tres-semanas-antes-entrada-masiva-ceuta-20261127135918.html",
+"fecha": "2026-11-27T12:59+00:00"
 },
 {
 "medio": "La Razón",
-"titulo": "La UCO apunta a \"posibles irregularidades\" con las obras del túnel de Belate",
-"url": "https://www.larazon.es/espana/uco-apunta-posibles-irregularidades-obras-tunel-belate_202611266b080542f6da642efefb7a52.html",
-"fecha": "2026-11-26T10:09+00:00"
+"titulo": "Un confidente afirma a Tardón que un jefe de Policía de Tetuán le avisó tres semanas antes de una entrada \"masiva\" a Ceuta",
+"url": "https://www.larazon.es/espana/confidente-declara-que-jefe-policia-tetuan-aviso-tres-semanas-antes-entrada-masiva-ceuta_202611276b098b44ff6fec29219c9c78.html",
+"fecha": "2026-11-27T13:53+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Un confidente marroquí revela a Tardón que la Policía de Tetuán anunció la invasión de Ceuta 20 días antes",
+"url": "https://www.libertaddigital.com/espana/2026-11-27/un-confidente-marroqui-revela-a-tardon-que-la-policia-de-tetuan-anuncio-la-invasion-de-ceuta-20-dias-antes-7498487/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-27T13:02+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Un confidente dice a la juez que un policía jefe de Tetuán le avisó tres semanas antes de la invasión a Ceuta",
+"url": "https://okdiario.com/espana/confidente-dice-juez-que-policia-jefe-tetuan-aviso-tres-semanas-antes-invasion-ceuta-21288865",
+"fecha": "2026-11-27T13:21+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Un confidente asegura que Marruecos le avisó de la entrada masiva en Ceuta 20 días antes",
+"url": "https://theobjective.com/espana/tribunales/2026-11-27/confidente-marruecos-entrada-masiva-ceuta/",
+"fecha": "2026-11-27T13:32+00:00"
 }
 ]
 },
@@ -325,8 +267,8 @@
 "denuncia",
 "correo",
 "voto",
-"propaganda",
 "reparto",
+"propaganda",
 "junta"
 ],
 "titulares": [
@@ -376,28 +318,22 @@
 },
 {
 "medios": 7,
-"desde": "2026-11-27T16:42+00:00",
-"hasta": "2026-11-28T12:26+00:00",
+"desde": "2026-11-27T18:41+00:00",
+"hasta": "2026-11-29T10:38+00:00",
 "temas": [
 "justicia"
 ],
 "comunes": [
+"murcia",
+"emre",
+"med",
 "cartagena",
 "buque",
-"ibiza",
-"remolcado",
-"naufragado",
-"sera",
-"med",
-"emre"
+"gobierno",
+"rechaza",
+"ibiza"
 ],
 "titulares": [
-{
-"medio": "20minutos",
-"titulo": "El buque naufragado Med Emre será remolcado boca abajo de forma \"inminente\" hasta el puerto de Cartagena",
-"url": "https://www.20minutos.es/nacional/buque-naufragado-med-emre-sera-remolcado-boca-abajo-forma-inminente-hasta-puerto-cartagena_7066876_0.html",
-"fecha": "2026-11-27T16:53+00:00"
-},
 {
 "medio": "El Confidencial",
 "titulo": "Murcia pedirá a la Justicia que se revoque el traslado del buque Med Emre a Cartagena, ya en camino",
@@ -405,16 +341,16 @@
 "fecha": "2026-11-28T08:52+00:00"
 },
 {
-"medio": "El Debate",
-"titulo": "El buque naufragado entre Valencia e Ibiza será remolcado al puerto de Cartagena",
-"url": "https://www.eldebate.com/espana/baleares/20261127/buque-naufragado-entre-valencia-e-ibiza-sera-remolcado-puerto-cartagena_486064.html",
-"fecha": "2026-11-27T16:42+00:00"
+"medio": "El Español",
+"titulo": "Murcia rechaza que el buque que naufragó en Ibiza sea trasladado a Cartagena y exige a Sánchez otro emplazamiento",
+"url": "https://www.elespanol.com/espana/20261127/murcia-rechaza-buque-naufrago-ibiza-trasladado-cartagena-exige-sanchez-emplazamiento/1003744475700_0.html",
+"fecha": "2026-11-27T18:57+00:00"
 },
 {
-"medio": "El Español",
-"titulo": "El buque naufragado en Ibiza con 7.000 toneladas de gasóleo será remolcado a Cartagena, donde llegará el lunes",
-"url": "https://www.elespanol.com/espana/20261127/buque-naufragado-ibiza-toneladas-gasoleo-remolcado-cartagena-llegara-lunes/1003744475553_0.html",
-"fecha": "2026-11-27T17:18+00:00"
+"medio": "El Mundo",
+"titulo": "El Gobierno ordena iniciar el remolque del Med Emre a Cartagena con la oposición del Gobierno de Murcia",
+"url": "https://www.elmundo.es/baleares/2026/11/27/6b097728e4d4d8d5478b458d.html",
+"fecha": "2026-11-27T18:51+00:00"
 },
 {
 "medio": "infoLibre",
@@ -424,15 +360,21 @@
 },
 {
 "medio": "Libertad Digital",
-"titulo": "El Med Emre con 7.000 toneladas de gasóleo será remolcado a Cartagena pese al rechazo de López Miras",
-"url": "https://www.libertaddigital.com/espana/murcia/2026-11-27/el-med-emre-con-7-000-toneladas-de-gasoleo-sera-remolcado-a-cartagena-pese-al-rechazo-de-lopez-miras-7498767/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-27T19:23+00:00"
+"titulo": "El Gobierno de Murcia intenta frenar en los tribunales la llegada del buque Med Emre ante el \"riesgo mediomabiental\"",
+"url": "https://www.libertaddigital.com/espana/murcia/2026-11-28/el-gobierno-de-murcia-intenta-frenar-en-los-tribunales-la-llegada-del-buque-med-emre-ante-el-riesgo-mediomabiental-7498935/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-28T11:46+00:00"
 },
 {
 "medio": "OKdiario",
 "titulo": "El Gobierno de Murcia rechaza el traslado a Cartagena del buque MED Emre volcado frente a Ibiza con 7.000 toneladas de gasóleo",
 "url": "https://okdiario.com/espana/gobierno-murcia-rechaza-traslado-cartagena-del-buque-med-emre-volcado-frente-ibiza-7-000-toneladas-gasoleo-21291524",
 "fecha": "2026-11-27T19:57+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Murcia rechaza el Med Emre y exige al Gobierno otro emplazamiento",
+"url": "https://theobjective.com/espana/2026-11-27/murcia-rechaza-med-emre-exige-gobierno-otro-emplazamiento/",
+"fecha": "2026-11-27T18:41+00:00"
 }
 ]
 },
@@ -443,9 +385,9 @@
 "temas": [],
 "comunes": [
 "ayuso",
+"expediente",
 "video",
 "sanchez",
-"expediente",
 "sol",
 "electoral",
 "junta",
@@ -498,10 +440,10 @@
 "territorio"
 ],
 "comunes": [
-"correo",
 "2023",
-"respecto",
+"correo",
 "cae",
+"respecto",
 "voto",
 "2019"
 ],
@@ -514,9 +456,9 @@
 },
 {
 "medio": "El Debate",
-"titulo": "El voto por correo en Galicia cae más de la mitad respecto a 2023 ante el temor de un 'pucherazo'",
-"url": "https://www.eldebate.com/espana/galicia/20261127/voto-correo-galicia-cae-mitad-respecto-2023-ante-temor-pucherazo_486026.html",
-"fecha": "2026-11-27T16:37+00:00"
+"titulo": "La Comunidad Valenciana supera los 80.500 votos por correo para el 29N y cae a menos de la mitad que en 2023",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261127/comunidad-valenciana-supera-80500-votos-correo-29n-cae-menos-mitad-2023_486021.html",
+"fecha": "2026-11-27T15:50+00:00"
 },
 {
 "medio": "El Español",
@@ -545,346 +487,56 @@
 ]
 },
 {
-"medios": 5,
-"desde": "2026-11-26T07:01+00:00",
-"hasta": "2026-11-26T11:31+00:00",
+"medios": 6,
+"desde": "2026-11-29T12:07+00:00",
+"hasta": "2026-11-29T14:02+00:00",
 "temas": [],
 "comunes": [
-"amplio",
-"podemos",
-"frente",
-"carmena",
-"piden",
-"bescansa",
-"voto",
-"confluencias"
-],
-"titulares": [
-{
-"medio": "El Mundo",
-"titulo": "Carmena, Bescansa, Garzón y 75 cargos del primer Podemos y sus confluencias piden el voto para el Frente Amplio apelando a los que se ilusionaron en aquellos años",
-"url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/26/6b078c79fc6c8331038b4596.html",
-"fecha": "2026-11-26T07:01+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Carmena, Bescansa, Tania Sánchez y otros exdirigentes de Podemos y su entorno piden el voto para el Frente Amplio",
-"url": "https://www.eldiario.es/politica/carmena-bescansa-tania-sanchez-exdirigentes-entorno-piden-voto-frente-amplio_1_13694266.html",
-"fecha": "2026-11-26T07:35+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Manuela Carmena, Alberto Garzón y excargos de Podemos como Bescansa y Ramón Espinar piden votar a Frente Amplio",
-"url": "https://www.europapress.es/nacional/noticia-manuela-carmena-alberto-garzon-excargos-podemos-bescansa-ramon-espinar-piden-votar-frente-amplio-20261126094619.html",
-"fecha": "2026-11-26T08:46+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "La división de la izquierda en la recta final de campaña: 75 antiguos cargos de Podemos y sus confluencias piden el voto para el Frente Amplio",
-"url": "https://www.larazon.es/espana/division-izquierda-recta-final-campana-75-antiguos-cargos-podemos-sus-confluencias-piden-voto-frente-amplio_202611266b0810b05cb1082f89b59eda.html",
-"fecha": "2026-11-26T11:31+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Excargos de Podemos y sus alianzas como Carmena, Bescansa y Espinar apoyan a Frente Amplio",
-"url": "https://www.lavanguardia.com/politica/20261126/11693793/excargos-alianzas-carmena-bescansa-espinar-apoyan-frente-amplio.html",
-"fecha": "2026-11-26T08:41+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-11-26T09:21+00:00",
-"hasta": "2026-11-26T12:01+00:00",
-"temas": [],
-"comunes": [
-"fuerte",
-"sanchez",
-"abascal",
-"guapo",
-"feijoo",
-"voy",
-"gana",
-"fallar"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "Feijóo difunde una carta a la ciudadanía: «A guapo me gana Sánchez y a fuerte Abascal, pero no te voy a fallar»",
-"url": "https://www.eldebate.com/espana/20261126/feijoo-difunde-carta-ciudadania-guapo-me-gana-sanchez-fuerte-abascal-no-te-fallar_485351.html",
-"fecha": "2026-11-26T10:17+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Feijóo, a los ciudadanos: \"Puede que Sánchez sea más guapo y Abascal, sin duda, más fuerte; pero yo no te voy a fallar\"",
-"url": "https://www.elespanol.com/espana/politica/20261126/feijoo-ciudadanos-puede-sanchez-guapo-abascal-sin-duda-fuerte-no-voy-fallar/1003744472897_0.html",
-"fecha": "2026-11-26T09:45+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Feijóo se muestra como un político “honrado” frente al “guapo” Sánchez y el “fuerte” Abascal",
-"url": "https://www.lavanguardia.com/politica/20261126/11693908/feijoo-muestra-politico-honrado-frente-guapo-sanchez-fuerte-abascal.html",
-"fecha": "2026-11-26T10:49+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Feijóo se confiesa: \"A guapo, dicen que me gana Sánchez; a fuerte, eso sí, me gana Abascal\"",
-"url": "https://www.libertaddigital.com/espana/2026-11-26/feijoo-se-confiesa-a-guapo-dicen-que-me-gana-sanchez-a-fuerte-eso-si-me-gana-abascal-7497748/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-26T12:01+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Carta de Feijóo: «A guapo me gana Sánchez y a fuerte Abascal, pero soy un político honrado y no te voy a fallar»",
-"url": "https://okdiario.com/espana/carta-feijoo-guapo-gana-sanchez-fuerte-abascal-pero-soy-politico-honrado-no-te-voy-fallar-21275809",
-"fecha": "2026-11-26T09:21+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-11-26T05:57+00:00",
-"hasta": "2026-11-26T14:08+00:00",
-"temas": [
-"energia"
-],
-"comunes": [
-"cargado",
-"ibiza",
-"combustible",
-"marinero",
-"muere",
-"buque",
-"barco",
-"litros"
+"toledo",
+"supuesta",
+"retirar",
+"policial",
+"votos",
+"orden",
+"denuncia",
+"electoral"
 ],
 "titulares": [
 {
 "medio": "ABC",
-"titulo": "Un buque cargado con 1,2 millones de litros de combustible naufraga a 40 kilómetros de Ibiza",
-"url": "https://www.abc.es/espana/baleares/muere-marino-tras-hundirse-cerca-ibiza-buque-20261126071415-nt.html",
-"fecha": "2026-11-26T14:08+00:00"
+"titulo": "El PP denuncia ante la Junta Electoral Central una supuesta orden policial para retirar votos en dos colegios de Toledo",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pp-denuncia-ante-junta-electoral-central-supuesta-20261129131715-nt.html",
+"fecha": "2026-11-29T12:33+00:00"
 },
 {
 "medio": "El Confidencial",
-"titulo": "Muere un marinero tras naufragar un barco frente a Ibiza cargado con 7.000 toneladas de combustible",
-"url": "https://www.elconfidencial.com/espana/2026-11-26/hundimiento-barco-petroleo-ibiza-1tps_4472854/",
-"fecha": "2026-11-26T05:57+00:00"
+"titulo": "El PP denuncia ante la JEC una \"supuesta\" orden policial para retirar votos en Toledo y exige explicaciones a Interior",
+"url": "https://www.elconfidencial.com/espana/2026-11-29/pp-jec-orden-policial-retirar-votos-toledo_4475023/",
+"fecha": "2026-11-29T12:37+00:00"
 },
-{
-"medio": "El País",
-"titulo": "Muere un marinero tras el naufragio de un buque cargado de combustible cerca de Ibiza",
-"url": "https://elpais.com/espana/2026-11-26/muere-un-marinero-en-el-hundimiento-de-un-buque-cargado-de-combustible-cerca-de-ibiza.html",
-"fecha": "2026-11-26T12:20+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "Muere un marinero en el hundimiento de un barco cargado de petróleo en la costa de Ibiza",
-"url": "https://www.infolibre.es/economia-y-sociedad/muere-marinero-hundimiento-barco-cargado-petroleo-costa-ibiza_1_2241253.html",
-"fecha": "2026-11-26T07:32+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Muere un marinero en el hundimiento de un buque cargado con 1,2 millones de litros de combustible cerca de Ibiza",
-"url": "https://okdiario.com/espana/muere-marinero-hundimiento-buque-cargado-combustible-cerca-ibiza-21274858",
-"fecha": "2026-11-26T06:45+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-11-26T11:58+00:00",
-"hasta": "2026-11-26T14:16+00:00",
-"temas": [
-"inmigracion",
-"defensa"
-],
-"comunes": [
-"consul",
-"tetuan",
-"estaba",
-"caliente",
-"frontera",
-"embajador",
-"aviso",
-"espana"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El cónsul de Tetuán declara que trasladó al embajador que había recibido avisos de que la frontera en Ceuta estaba \"caliente\"",
-"url": "https://www.20minutos.es/nacional/consul-tetuan-declara-que-traslado-embajador-que-habia-recibido-avisos-que-frontera-ceuta-estaba-caliente_7066172_0.html",
-"fecha": "2026-11-26T12:18+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "El cónsul de Tetuán dice que elevó al embajador el día antes de la invasión la alerta de que la frontera ceutí estaba \"caliente\"",
-"url": "https://www.elespanol.com/espana/tribunales/20261126/consul-tetuan-dice-elevo-embajador-dia-invasion-alerta-frontera-ceuti-caliente/1003744473223_0.html",
-"fecha": "2026-11-26T11:58+00:00"
-},
-{
-"medio": "El País",
-"titulo": "El cónsul en Tetuán dice a la jueza que informó al embajador de que la frontera de Ceuta estaba “caliente”",
-"url": "https://elpais.com/espana/2026-11-26/el-consul-en-tetuan-dice-a-la-jueza-que-informo-al-embajador-de-que-la-frontera-de-ceuta-estaba-caliente.html",
-"fecha": "2026-11-26T13:54+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El cónsul de España en Tetuán dice que el CNI le avisó de que la zona estaba “caliente” los días previos a la entrada masiva",
-"url": "https://www.lavanguardia.com/politica/20261126/11694155/consul-espana-ceuta-dice-cni-le-aviso-zona-caliente-dias-previos-entrada-masiva.html",
-"fecha": "2026-11-26T14:16+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El cónsul de Tetuán dice a la juez que avisó al embajador de España en Marruecos de que la frontera estaba \"caliente\"",
-"url": "https://www.libertaddigital.com/espana/2026-11-26/el-consul-de-tetuan-dice-a-la-juez-que-aviso-al-embajador-de-espana-en-marruecos-de-que-la-frontera-estaba-caliente-7497685/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-26T12:14+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-11-26T03:30+00:00",
-"hasta": "2026-11-26T23:52+00:00",
-"temas": [],
-"comunes": [
-"debate",
-"cuatro",
-"ganado",
-"colau",
-"sanchez",
-"abascal",
-"encuesta",
-"feijoo"
-],
-"titulares": [
 {
 "medio": "El Debate",
-"titulo": "Encuesta | ¿Quién crees que ganará el debate a cuatro entre Sánchez, Feijóo, Abascal y Colau?",
-"url": "https://www.eldebate.com/espana/20261126/encuesta-quien-crees-ganara-debate-cuatro-entre-sanchez-feijoo-abascal-colau-cns_484926.html",
-"fecha": "2026-11-26T03:30+00:00"
-},
-{
-"medio": "El País",
-"titulo": "¿Quién ha ganado el debate? Los analistas de EL PAÍS se decantan por Ada Colau",
-"url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-ha-ganado-el-debate-los-analistas-de-el-pais-se-decantan-por-ada-colau.html",
-"fecha": "2026-11-26T23:26+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "¿Quién ha ganado el debate a cuatro entre Sánchez, Feijóo, Abascal y Colau? Vota en nuestra encuesta",
-"url": "https://www.larazon.es/espana/quien-ganado-debate-cuatro-sanchez-feijoo-abascal-colau-vota-nuestra-encuesta_202611266b086a1fc0d5c85b96c852de.html",
-"fecha": "2026-11-26T21:45+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "¿Quién ha ganado el debate a cuatro?",
-"url": "https://www.lavanguardia.com/politica/20261127/11694321/ganado-debate-cuatro.html",
-"fecha": "2026-11-26T23:52+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "¿Quién ha ganado el debate a cuatro?",
-"url": "https://theobjective.com/espana/politica/2026-11-27/encuesta-debate-a-cuatro/",
-"fecha": "2026-11-26T23:00+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-11-27T12:59+00:00",
-"hasta": "2026-11-27T16:40+00:00",
-"temas": [
-"inmigracion",
-"defensa"
-],
-"comunes": [
-"confidente",
-"aviso",
-"ceuta",
-"masiva",
-"tres",
-"tetuan",
-"entrada",
-"jefe"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Un confidente declara que el jefe de Policía de Tetuán le avisó tres semanas antes de la entrada masiva a Ceuta",
-"url": "https://www.abc.es/espana/confidente-declara-jefe-policia-tetuan-aviso-tres-20261127141932-nt.html",
-"fecha": "2026-11-27T16:40+00:00"
+"titulo": "El PP denuncia a la Junta Electoral una «supuesta» orden policial para retirar votos de 5 mesas electorales de Toledo",
+"url": "https://www.eldebate.com/espana/20261129/pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-5-mesas-electorales-toledo_486401.html",
+"fecha": "2026-11-29T12:07+00:00"
 },
 {
 "medio": "Europa Press",
-"titulo": "Un confidente declara que un jefe de Policía de Tetuán le avisó tres semanas antes de la entrada masiva a Ceuta",
-"url": "https://www.europapress.es/nacional/noticia-confidente-declara-jefe-policia-tetuan-le-aviso-tres-semanas-antes-entrada-masiva-ceuta-20261127135918.html",
-"fecha": "2026-11-27T12:59+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Un confidente afirma a Tardón que un jefe de Policía de Tetuán le avisó tres semanas antes de una entrada \"masiva\" a Ceuta",
-"url": "https://www.larazon.es/espana/confidente-declara-que-jefe-policia-tetuan-aviso-tres-semanas-antes-entrada-masiva-ceuta_202611276b098b44ff6fec29219c9c78.html",
-"fecha": "2026-11-27T13:53+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Un confidente dice a la juez que un policía jefe de Tetuán le avisó tres semanas antes de la invasión a Ceuta",
-"url": "https://okdiario.com/espana/confidente-dice-juez-que-policia-jefe-tetuan-aviso-tres-semanas-antes-invasion-ceuta-21288865",
-"fecha": "2026-11-27T13:21+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Un confidente asegura que Marruecos le avisó de la entrada masiva en Ceuta 20 días antes",
-"url": "https://theobjective.com/espana/tribunales/2026-11-27/confidente-marruecos-entrada-masiva-ceuta/",
-"fecha": "2026-11-27T13:32+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-11-26T11:20+00:00",
-"hasta": "2026-11-27T20:04+00:00",
-"temas": [
-"vivienda"
-],
-"comunes": [
-"alvarez",
-"toledo",
-"cayetana",
-"sanchez",
-"oposicion",
-"sentencia"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Cayetana Álvarez de Toledo: \"Un voto masivo al PP garantiza el cambio y mandar a Sánchez no solo a la oposición, sino a su casa\"",
-"url": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-un-voto-masivo-pp-garantiza-cambio-mandar-sanchez-no-solo-oposicion-sino-su-casa_7066179_0.html",
-"fecha": "2026-11-27T04:00+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Acto 'sorpresa' de Cayetana Álvarez de Toledo en Valencia",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261126/acto-sorpresa-cayetana-alvarez-toledo-valencia_485423.html",
-"fecha": "2026-11-26T11:20+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Cayetana Álvarez de Toledo sentencia a Sánchez tras los debates electorales: «En el primero perdió la presidencia del Gobierno. En el segundo, el liderazgo de la oposición»",
-"url": "https://www.larazon.es/espana/cayetana-alvarez-toledo-sentencia-sanchez-debates-electorales-primero-perdio-presidencia-gobierno-segundo-liderazgo-oposicion_202611276b096361f6da642efefc50a3.html",
-"fecha": "2026-11-27T11:30+00:00"
+"titulo": "El PP denuncia ante la Junta Electoral una supuesta orden policial para retirar votos en cinco mesas de Toledo",
+"url": "https://www.europapress.es/nacional/noticia-pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-cinco-mesas-toledo-20261129133202.html",
+"fecha": "2026-11-29T12:32+00:00"
 },
 {
 "medio": "Libertad Digital",
-"titulo": "Cayetana Álvarez de Toledo encuentra en 'El País' la \"única verdad que ha dicho Sánchez\" en 54 años",
-"url": "https://www.libertaddigital.com/espana/2026-11-26/cayetana-alvarez-de-toledo-encuentra-en-el-pais-la-unica-verdad-que-ha-dicho-sanchez-en-54-anos-7497841/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-26T14:00+00:00"
+"titulo": "Alerta de pucherazo: el PP denuncia ante la JEC una supuesta orden policial para retirar votos en cinco mesas de Toledo",
+"url": "https://www.libertaddigital.com/espana/politica/2026-11-29/el-pp-denuncia-ante-la-jec-una-supuesta-orden-policial-para-retirar-votos-en-cinco-mesas-de-toledo-7499166/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-29T12:24+00:00"
 },
 {
 "medio": "OKdiario",
-"titulo": "Álvarez de Toledo sentencia a Sánchez tras el debate a cuatro: «Vi a un presidente póstumo, desahuciado»",
-"url": "https://okdiario.com/comunidad-valenciana/alvarez-toledo-sentencia-sanchez-debate-cuatro-vi-presidente-postumo-desahuciado-21282235",
-"fecha": "2026-11-27T13:27+00:00"
+"titulo": "El PP denuncia ante la Junta Electoral una «supuesta» orden policial para retirar votos de cinco mesas de Toledo",
+"url": "https://okdiario.com/espana/pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-cinco-mesas-toledo-21299499",
+"fecha": "2026-11-29T14:02+00:00"
 }
 ]
 },
@@ -894,14 +546,14 @@
 "hasta": "2026-11-27T21:04+00:00",
 "temas": [],
 "comunes": [
-"valencia",
 "plaza",
+"valencia",
 "toros",
 "abascal",
 "campana",
 "llena",
-"vox",
-"cierre"
+"cierre",
+"vox"
 ],
 "titulares": [
 {
@@ -938,51 +590,51 @@
 },
 {
 "medios": 5,
-"desde": "2026-11-28T09:14+00:00",
-"hasta": "2026-11-28T13:46+00:00",
+"desde": "2026-11-28T09:19+00:00",
+"hasta": "2026-11-28T13:32+00:00",
 "temas": [
+"inmigracion",
 "empleo"
 ],
 "comunes": [
-"rumba",
-"perra",
-"montero",
-"reflexion",
+"solidaridad",
+"ceuta",
+"apoyo",
+"feijoo",
 "jornada",
-"campo",
-"familia",
-"pasa"
+"reflexion",
+"muestra"
 ],
 "titulares": [
 {
-"medio": "20minutos",
-"titulo": "Irene Montero pasa la jornada de reflexión en el campo con su perra Rumba, en familia y en su casa",
-"url": "https://www.20minutos.es/nacional/irene-montero-pasa-jornada-reflexion-campo-perra-rumba-casa-familia_7067043_0.html",
-"fecha": "2026-11-28T13:31+00:00"
+"medio": "El Confidencial",
+"titulo": "Feijóo se desplaza a Ceuta en plena jornada de reflexión para mostrar su \"apoyo y solidaridad\"",
+"url": "https://www.elconfidencial.com/espana/2026-11-28/feijoo-ceuta-jornada-reflexion-elecciones_4474701/",
+"fecha": "2026-11-28T09:47+00:00"
 },
 {
-"medio": "El Español",
-"titulo": "El día de reflexión: del boxeo de Nogueras, a las bodas civiles de Albiol en Badalona y el paseo de Montero con su perra Rumba",
-"url": "https://www.elespanol.com/espana/politica/20261128/dia-reflexion-boxeo-nogueras-bodas-civiles-albiol-badalona-paseo-montero-perra-rumba/1003744476082_0.html",
-"fecha": "2026-11-28T13:46+00:00"
+"medio": "El Debate",
+"titulo": "Feijóo visitará Ceuta en la jornada de reflexión como muestra de «apoyo y solidaridad»",
+"url": "https://www.eldebate.com/espana/20261128/feijoo-visitara-ceuta-jornada-reflexion-como-muestra-apoyo-solidaridad_486166.html",
+"fecha": "2026-11-28T09:19+00:00"
 },
 {
-"medio": "Europa Press",
-"titulo": "Irene Montero pasa la jornada de reflexión en el campo con su perra Rumba, en familia y en su casa",
-"url": "https://www.europapress.es/nacional/noticia-irene-montero-pasa-jornada-reflexion-campo-perra-rumba-familia-casa-20261128101452.html",
-"fecha": "2026-11-28T09:14+00:00"
+"medio": "elDiario.es",
+"titulo": "Feijóo visita Ceuta en la jornada de reflexión como muestra de \"apoyo y solidaridad\"",
+"url": "https://www.eldiario.es/politica/feijoo-visita-ceuta-jornada-reflexion-muestra-apoyo-solidaridad_1_13701045.html",
+"fecha": "2026-11-28T09:46+00:00"
 },
 {
-"medio": "La Razón",
-"titulo": "Irene Montero pasa la jornada de reflexión en el campo con su perra Rumba, en familia y en su casa",
-"url": "https://www.larazon.es/espana/irene-montero-pasa-jornada-reflexion-campo-perra-rumba-familia-casa_202611286b0ab78a5cb1082f89b72bea.html",
-"fecha": "2026-11-28T11:14+00:00"
+"medio": "Libertad Digital",
+"titulo": "Feijóo elige Ceuta en la jornada de reflexión como \"muestra de apoyo y solidaridad\"",
+"url": "https://www.libertaddigital.com/espana/politica/2026-11-28/feijoo-elige-ceuta-en-la-jornada-de-reflexion-como-muestra-de-apoyo-y-solidaridad-7498896/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-28T09:39+00:00"
 },
 {
-"medio": "The Objective",
-"titulo": "Montero pasa la jornada de reflexión en el campo con su perra Rumba y en familia",
-"url": "https://theobjective.com/espana/politica/2026-11-28/montero-jornada-reflexion-campo-perra-familia/",
-"fecha": "2026-11-28T13:00+00:00"
+"medio": "OKdiario",
+"titulo": "Feijóo viaja a Ceuta la mañana de la jornada de reflexión como muestra de «apoyo» y «solidaridad»",
+"url": "https://okdiario.com/espana/feijoo-pasa-jornada-reflexion-ceuta-como-muestra-apoyo-solidaridad-21293583",
+"fecha": "2026-11-28T11:18+00:00"
 }
 ]
 },
@@ -992,11 +644,11 @@
 "hasta": "2026-11-28T14:06+00:00",
 "temas": [],
 "comunes": [
-"jaca",
-"vox",
 "detenida",
-"joven",
+"vox",
+"jaca",
 "agredir",
+"joven",
 "concejal",
 "huesca",
 "fascista"
@@ -1036,135 +688,289 @@
 },
 {
 "medios": 5,
-"desde": "2026-11-27T05:20+00:00",
-"hasta": "2026-11-28T19:43+00:00",
+"desde": "2026-11-28T07:51+00:00",
+"hasta": "2026-11-28T14:22+00:00",
+"temas": [
+"inmigracion",
+"empleo"
+],
+"comunes": [
+"pasa",
+"familia",
+"jornada",
+"reflexion",
+"rumba",
+"montero",
+"colau",
+"sanchez"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Jornada de reflexión, en directo | Última hora de los candidatos: Feijóo viaja a Ceuta, Sánchez y Rufián hacen deporte, Montero pasa el día con 'Rumba' y Colau con la familia",
+"url": "https://www.20minutos.es/nacional/jornada-reflexion-directo-ultima-hora-agenda-hoy-los-candidatos-29n-descanso-familia-deporte_7066959_6.html",
+"fecha": "2026-11-28T07:51+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Irene Montero pasa la jornada de reflexión en el campo con su perra Rumba, en familia y en su casa",
+"url": "https://www.europapress.es/nacional/noticia-irene-montero-pasa-jornada-reflexion-campo-perra-rumba-familia-casa-20261128101452.html",
+"fecha": "2026-11-28T09:14+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Irene Montero pasa la jornada de reflexión en el campo con su perra Rumba, en familia y en su casa",
+"url": "https://www.larazon.es/espana/irene-montero-pasa-jornada-reflexion-campo-perra-rumba-familia-casa_202611286b0ab78a5cb1082f89b72bea.html",
+"fecha": "2026-11-28T11:14+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Sánchez pasa la jornada de reflexión haciendo deporte y en familia antes de las elecciones del 29-N",
+"url": "https://www.libertaddigital.com/espana/politica/2026-11-28/sanchez-pasa-la-jornada-de-reflexion-haciendo-deporte-y-en-familia-antes-de-las-elecciones-del-29-n-7498946/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-28T12:42+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Ada Colau pasa la jornada de reflexión en familia en Barcelona",
+"url": "https://theobjective.com/espana/politica/2026-11-28/ada-colau-jornada-reflexion-familia-barcelona/",
+"fecha": "2026-11-28T12:42+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-11-26T23:57+00:00",
+"hasta": "2026-11-29T11:41+00:00",
+"temas": [],
+"comunes": [
+"memoria",
+"feijoo",
+"voten",
+"pide",
+"miedo",
+"espanoles",
+"acudir",
+"urnas"
+],
+"titulares": [
+{
+"medio": "El Confidencial",
+"titulo": "Feijóo pide el voto por el relevo en su minuto de oro del debate: \"El domingo voten con memoria y voten esperanza, porque el cambio es necesario\"",
+"url": "https://www.elconfidencial.com/espana/2026-11-27/feijoo-voto-relevo-memoria-1qrt_4473791/",
+"fecha": "2026-11-26T23:57+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Feijóo pide a los españoles que no voten «con miedo»: «Voten con memoria y convicción»",
+"url": "https://www.eldebate.com/espana/20261129/feijoo-pide-espanoles-no-voten-miedo-voten-memoria-conviccion_486353.html",
+"fecha": "2026-11-29T10:01+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Feijóo pide a los españoles \"que no voten con miedo, sino con memoria\" y Sánchez anima \"a movilizarse y participar\"",
+"url": "https://www.elespanol.com/espana/politica/20261129/feijoo-pide-espanoles-no-voten-miedo-memoria-sanchez-anima-movilizarse-participar/1003744476437_0.html",
+"fecha": "2026-11-29T11:08+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Feijóo, tras acudir a las urnas: \"Pido a los españoles que no voten con miedo, que voten con memoria\"",
+"url": "https://www.libertaddigital.com/espana/2026-11-29/feijoo-tras-acudir-a-las-urnas-quiero-pedir-a-los-espanoles-que-no-voten-con-miedo-que-voten-con-memoria-7499094/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-29T10:00+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Feijóo pide votar «con memoria y convicción» tras acudir a las urnas",
+"url": "https://theobjective.com/videos/espana/2026-11-29/feijoo-pide-votar-con-memoria-conviccion-tras-acudir-urnas/",
+"fecha": "2026-11-29T11:41+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-11-29T10:57+00:00",
+"hasta": "2026-11-29T11:45+00:00",
+"temas": [],
+"comunes": [
+"abascal",
+"manana",
+"arrepentirse",
+"haya",
+"masiva",
+"votar",
+"anima",
+"participacion"
+],
+"titulares": [
+{
+"medio": "El Confidencial",
+"titulo": "Abascal anima a los españoles a votar de forma \"masiva\" para que \"no haya que arrepentirse mañana\"",
+"url": "https://www.elconfidencial.com/espana/2026-11-29/santiago-abascal-anima-votar-masivamente-1tps_4474994/",
+"fecha": "2026-11-29T11:17+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Abascal anima a los españoles a votar para que «no haya que arrepentirse mañana»",
+"url": "https://www.eldebate.com/espana/20261129/abascal-anima-espanoles-votar-no-haya-arrepentirse-manana_486365.html",
+"fecha": "2026-11-29T10:58+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Santiago Abascal anima a votar para \"no arrepentirse mañana\"",
+"url": "https://www.larazon.es/espana/santiago-abascal-anima-votar-arrepentirse-manana_202611296b0c1049c0d5c85b96ca44db.html",
+"fecha": "2026-11-29T11:45+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Abascal pide una participación \"masiva\" en las urnas \"para que no haya que arrepentirse mañana\"",
+"url": "https://www.libertaddigital.com/espana/2026-11-29/abascal-pide-una-participacion-masiva-en-las-urnas-para-que-no-haya-que-arrepentirse-manana-7499124/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-29T10:57+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Abascal pide una participación masiva «para que no haya que arrepentirse mañana»",
+"url": "https://okdiario.com/espana/abascal-pide-participacion-masiva-que-no-haya-que-arrepentirse-manana-21298198",
+"fecha": "2026-11-29T11:09+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-11-27T15:12+00:00",
+"hasta": "2026-11-29T11:55+00:00",
+"temas": [],
+"comunes": [
+"blanco",
+"voto",
+"nulo",
+"elecciones",
+"abstencion"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Para quién va el voto en las elecciones si votas en blanco",
+"url": "https://www.20minutos.es/nacional/para-quien-va-voto-elecciones-si-votas-blanco-que-significa_5148879_0.html",
+"fecha": "2026-11-29T08:00+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Qué es el voto en blanco y a quién beneficia: diferencias con el voto nulo y cómo cuenta en el reparto de escaños",
+"url": "https://www.elconfidencial.com/espana/2026-11-27/que-es-voto-blanco-beneficia-diferencia-voto-nulo-1qrt_4451387/",
+"fecha": "2026-11-27T15:12+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Cómo influyen el voto en blanco, el voto nulo y la abstención en las elecciones de este 29N",
+"url": "https://www.eldebate.com/espana/20261129/como-influyen-voto-blanco-voto-nulo-abstencion-elecciones-este-29n-cns_484242.html",
+"fecha": "2026-11-29T03:25+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "La importancia del voto en blanco: estos son los partidos a los que más perjudica",
+"url": "https://www.larazon.es/espana/importancia-voto-blanco-estos-son-partidos-que-mas-perjudica_202611296b09b52fc0d5c85b96c91af3.html",
+"fecha": "2026-11-29T11:55+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Qué son y cómo se diferencia el voto nulo, el voto en blanco y la abstención en las elecciones generales del 29-N",
+"url": "https://okdiario.com/espana/que-son-como-diferencia-voto-nulo-voto-blanco-abstencion-elecciones-generales-del-29-n-21260144",
+"fecha": "2026-11-29T07:45+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-11-28T03:00+00:00",
+"hasta": "2026-11-29T12:04+00:00",
 "temas": [
 "empleo"
 ],
 "comunes": [
-"jornada",
-"reflexion",
-"prohibido",
-"hacer",
-"noviembre",
-"puede"
+"elecciones",
+"generales",
+"29n",
+"votar"
 ],
 "titulares": [
 {
 "medio": "20minutos",
-"titulo": "¿Qué está prohibido y qué se puede hacer durante la jornada de reflexión?",
-"url": "https://www.20minutos.es/nacional/que-esta-prohibido-que-se-puede-hacer-durante-jornada-reflexion_7066663_0.html",
-"fecha": "2026-11-28T07:00+00:00"
+"titulo": "Qué se necesita para votar en las elecciones generales de este 29 de noviembre",
+"url": "https://www.20minutos.es/nacional/que-se-necesita-votar-elecciones-generales-documentacion_5149260_0.html",
+"fecha": "2026-11-28T15:06+00:00"
 },
 {
-"medio": "El Confidencial",
-"titulo": "Jornada de reflexión del 28-N: qué está prohibido y hasta cuándo se pueden publicar encuestas de las elecciones",
-"url": "https://www.elconfidencial.com/espana/2026-11-27/jornada-de-reflexion-del-28-n_4473913/",
-"fecha": "2026-11-27T10:42+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Jornada de reflexión: qué se puede y qué no se puede hacer el 28 de noviembre",
-"url": "https://www.larazon.es/espana/jornada-reflexion-que-puede-que-puede-hacer-28-noviembre_202611286b084e2e5cb1082f89b5d190.html",
-"fecha": "2026-11-28T19:43+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Jornada de reflexión el 28 de noviembre: qué está prohibido hacer, dónde está el límite de la campaña",
-"url": "https://www.libertaddigital.com/espana/politica/2026-11-27/jornada-de-reflexion-del-28-de-noviembre-que-esta-prohibido-hacer-donde-esta-el-limite-de-la-campana-7482082/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-27T05:20+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Qué está prohibido hacer hoy en la jornada de reflexión y qué está permitido",
-"url": "https://okdiario.com/espana/que-esta-prohibido-hacer-hoy-jornada-reflexion-que-esta-permitido-21292859",
-"fecha": "2026-11-28T09:17+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-11-26T08:38+00:00",
-"hasta": "2026-11-26T09:21+00:00",
-"temas": [],
-"comunes": [
-"diputacion",
-"permanente",
-"vox",
-"comprar",
-"votos",
-"tres",
-"planta",
-"acusa"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Vox decide ausentarse de la Diputación Permanente acusando a Sánchez de tratar de \"comprar votos\" a tres días del 29N",
-"url": "https://www.20minutos.es/nacional/vox-decide-ausentarse-diputacion-permanente-acusando-sanchez-tratar-comprar-votos-tres-dias-29n_7066020_0.html",
-"fecha": "2026-11-26T09:21+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Vox no acude a la Diputación Permanente y acusa a Sánchez de tratar de \"comprar votos\" a tres días del 29N",
-"url": "https://www.europapress.es/nacional/noticia-vox-no-acude-diputacion-permanente-acusa-sanchez-tratar-comprar-votos-tres-dias-29n-20261126100615.html",
-"fecha": "2026-11-26T09:06+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Vox planta a la Diputación Permanente y acusa al Gobierno de utilizar los decretos ley para «comprar votos»",
-"url": "https://www.larazon.es/espana/vox-planta-diputacion-permanente-acusa-gobierno-utilizar-decretos-ley-comprar-votos_202611266b07ef2a50b7057c6d16f7a1.html",
-"fecha": "2026-11-26T08:38+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Vox planta a la Diputación Permanente del Congreso a tres días de las elecciones",
-"url": "https://www.lavanguardia.com/politica/20261126/11693811/vox-planta-diputacion-permanente-congreso-tres-dias-elecciones.html",
-"fecha": "2026-11-26T09:18+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-11-26T13:32+00:00",
-"hasta": "2026-11-26T15:09+00:00",
-"temas": [
-"justicia"
-],
-"comunes": [
-"semilibertad",
-"anboto",
-"nacional",
-"audiencia",
-"regimen",
-"eta",
-"confirma",
-"avala"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "La Audiencia Nacional avala la denegación del régimen de semilibertad para la exdirigente etarra Anboto",
-"url": "https://www.20minutos.es/nacional/audiencia-nacional-avala-denegacion-regimen-semilibertad-para-exdirigente-etarra-anboto_7066235_0.html",
-"fecha": "2026-11-26T14:30+00:00"
+"medio": "ABC",
+"titulo": "Consulta aquí dónde tienes que votar en Córdoba para las elecciones generales del 29N",
+"url": "https://www.abc.es/espana/andalucia/cordoba/consulta-votar-cordoba-elecciones-generales-29n-20261128130730-nts.html",
+"fecha": "2026-11-28T12:07+00:00"
 },
 {
 "medio": "El Debate",
-"titulo": "La Justicia confirma la denegación del régimen de semilibertad para la sangrienta exdirigente etarra Anboto",
-"url": "https://www.eldebate.com/espana/pais-vasco/20261126/justicia-confirma-denegacion-regimen-semilibertad-sangrienta-exdirigente-etarra-anboto_485560.html",
-"fecha": "2026-11-26T15:09+00:00"
+"titulo": "29N: algo más que unas elecciones generales para los valencianos",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261128/29n-algo-elecciones-generales-valencianos_485758.html",
+"fecha": "2026-11-28T03:00+00:00"
 },
 {
-"medio": "El Mundo",
-"titulo": "La Audiencia Nacional avala revocar el régimen de semilibertad a la ex dirigente de ETA Anboto",
-"url": "https://www.elmundo.es/espana/2026/11/26/6b083291fc6c837c068b4585.html",
-"fecha": "2026-11-26T13:36+00:00"
+"medio": "elDiario.es",
+"titulo": "FOTOS | La jornada de elecciones generales, en imágenes",
+"url": "https://www.eldiario.es/politica/fotos-jornada-elecciones-generales-imagenes_3_13702337.html",
+"fecha": "2026-11-29T12:04+00:00"
 },
 {
-"medio": "Libertad Digital",
-"titulo": "La Audiencia Nacional confirma la retirada de la semilibertad a la terrorista de ETA Anboto",
-"url": "https://www.libertaddigital.com/espana/2026-11-26/la-audiencia-nacional-confirma-la-retirada-de-la-semilibertad-a-la-terrorista-de-eta-anboto-7497826/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-26T13:32+00:00"
+"medio": "La Razón",
+"titulo": "¿Quién no puede votar en las elecciones generales del 29N?",
+"url": "https://www.larazon.es/elecciones/generales/quien-puede-votar-elecciones-generales-29n_202611286b08240dc0d5c85b96c81ddc.html",
+"fecha": "2026-11-28T11:00+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-11-27T16:21+00:00",
+"hasta": "2026-11-29T13:30+00:00",
+"temas": [
+"empleo"
+],
+"comunes": [
+"elecciones",
+"generales",
+"votar",
+"horario",
+"colegios",
+"digital",
+"primera",
+"dni"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Así se podrá votar con el DNI digital por primera vez en unas elecciones generales",
+"url": "https://www.20minutos.es/nacional/asi-se-podra-votar-con-dni-digital-por-primera-vez-unas-elecciones-generales_7061340_0.html",
+"fecha": "2026-11-27T16:21+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Votar con el DNI digital: así será posible por primera vez en unas elecciones generales",
+"url": "https://www.elconfidencial.com/espana/2026-11-28/votar-dni-electronico-sera-posible-primera-vez-elecciones_4474797/",
+"fecha": "2026-11-28T15:46+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Horario de los colegios electorales en las elecciones generales de 2026",
+"url": "https://www.eldiario.es/politica/horario-colegios-electorales-elecciones-generales-2026_1_13623778.html",
+"fecha": "2026-11-29T06:00+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Elecciones generales 2026 en España: jornada de reflexión del 29N, dónde votar y el horario de los colegios, en directo",
+"url": "https://www.lavanguardia.com/politica/20261128/11695652/elecciones-generales-2026-29n-jornada-de-reflexion-ultima-hora-hoy-en-directo.html",
+"fecha": "2026-11-28T12:02+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Elecciones generales 29N, en directo: jornada de reflexión, los candidatos, el horario de los colegios electorales y dónde votar",
+"url": "https://okdiario.com/espana/elecciones-generales-29n-directo-jornada-reflexion-que-esta-prohibido-horario-colegios-electorales-donde-votar-ultima-hora-vivo-hoy-21285898",
+"fecha": "2026-11-28T12:00+00:00"
 }
 ]
 },
@@ -1176,13 +982,13 @@
 "sanidad"
 ],
 "comunes": [
-"sanchez",
-"mili",
-"foto",
 "difunde",
-"jurando",
+"mili",
+"sanchez",
+"foto",
 "moncloa",
 "bandera",
+"jurando",
 "abascal"
 ],
 "titulares": [
@@ -1218,9 +1024,9 @@
 "hasta": "2026-11-27T12:56+00:00",
 "temas": [],
 "comunes": [
+"rtve",
 "falta",
 "neutralidad",
-"rtve",
 "jec",
 "denuncia",
 "intxaurrondo",
@@ -1259,14 +1065,14 @@
 "hasta": "2026-11-27T16:46+00:00",
 "temas": [],
 "comunes": [
-"cintia",
 "rocho",
+"cintia",
 "biedma",
 "eliminar",
-"juez",
+"dije",
+"nadie",
 "cloaca",
-"estaba",
-"nadie"
+"juez"
 ],
 "titulares": [
 {
@@ -1301,8 +1107,8 @@
 "hasta": "2026-11-27T18:03+00:00",
 "temas": [],
 "comunes": [
-"friday",
-"black"
+"black",
+"friday"
 ],
 "titulares": [
 {
@@ -1333,17 +1139,100 @@
 },
 {
 "medios": 4,
-"desde": "2026-11-27T14:31+00:00",
+"desde": "2026-11-27T05:20+00:00",
+"hasta": "2026-11-28T09:17+00:00",
+"temas": [
+"empleo"
+],
+"comunes": [
+"reflexion",
+"jornada",
+"prohibido",
+"hacer"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "¿Qué está prohibido y qué se puede hacer durante la jornada de reflexión?",
+"url": "https://www.20minutos.es/nacional/que-esta-prohibido-que-se-puede-hacer-durante-jornada-reflexion_7066663_0.html",
+"fecha": "2026-11-28T07:00+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Jornada de reflexión del 28-N: qué está prohibido y hasta cuándo se pueden publicar encuestas de las elecciones",
+"url": "https://www.elconfidencial.com/espana/2026-11-27/jornada-de-reflexion-del-28-n_4473913/",
+"fecha": "2026-11-27T10:42+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Jornada de reflexión el 28 de noviembre: qué está prohibido hacer, dónde está el límite de la campaña",
+"url": "https://www.libertaddigital.com/espana/politica/2026-11-27/jornada-de-reflexion-del-28-de-noviembre-que-esta-prohibido-hacer-donde-esta-el-limite-de-la-campana-7482082/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-27T05:20+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Qué está prohibido hacer hoy en la jornada de reflexión y qué está permitido",
+"url": "https://okdiario.com/espana/que-esta-prohibido-hacer-hoy-jornada-reflexion-que-esta-permitido-21292859",
+"fecha": "2026-11-28T09:17+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-11-27T16:42+00:00",
+"hasta": "2026-11-28T09:24+00:00",
+"temas": [],
+"comunes": [
+"cartagena",
+"remolcado",
+"sera",
+"naufragado",
+"buque",
+"puerto",
+"ibiza",
+"emre"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El buque naufragado Med Emre será remolcado boca abajo de forma \"inminente\" hasta el puerto de Cartagena",
+"url": "https://www.20minutos.es/nacional/buque-naufragado-med-emre-sera-remolcado-boca-abajo-forma-inminente-hasta-puerto-cartagena_7066876_0.html",
+"fecha": "2026-11-27T16:53+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El buque naufragado entre Valencia e Ibiza será remolcado al puerto de Cartagena",
+"url": "https://www.eldebate.com/espana/baleares/20261127/buque-naufragado-entre-valencia-e-ibiza-sera-remolcado-puerto-cartagena_486064.html",
+"fecha": "2026-11-27T16:42+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "El buque naufragado en Ibiza con 7.000 toneladas de gasóleo será remolcado a Cartagena, donde llegará el lunes",
+"url": "https://www.elespanol.com/espana/20261127/buque-naufragado-ibiza-toneladas-gasoleo-remolcado-cartagena-llegara-lunes/1003744475553_0.html",
+"fecha": "2026-11-27T17:18+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El Med Emre con 7.000 toneladas de gasóleo será remolcado a Cartagena pese al rechazo de López Miras",
+"url": "https://www.libertaddigital.com/espana/murcia/2026-11-27/el-med-emre-con-7-000-toneladas-de-gasoleo-sera-remolcado-a-cartagena-pese-al-rechazo-de-lopez-miras-7498767/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-27T19:23+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-11-27T11:42+00:00",
 "hasta": "2026-11-28T10:50+00:00",
 "temas": [
+"inmigracion",
 "defensa"
 ],
 "comunes": [
-"militares",
 "desplegados",
+"hierro",
+"militares",
 "voto",
-"defensa",
-"hierro"
+"defensa"
 ],
 "titulares": [
 {
@@ -1354,9 +1243,9 @@
 },
 {
 "medio": "El Debate",
-"titulo": "Así es el sistema de voto para los 3.500 militares españoles desplegados fuera de España",
-"url": "https://www.eldebate.com/espana/20261128/asi-sistema-voto-3500-militares-espanoles-desplegados-fuera-espana_486196.html",
-"fecha": "2026-11-28T10:50+00:00"
+"titulo": "Los militares de la UME desplegados en El Hierro podrían quedarse sin votar por la emergencia migratoria",
+"url": "https://www.eldebate.com/espana/20261127/militares-ume-desplegados-hierro-podrian-quedarse-votar-emergencia-migratoria_485904.html",
+"fecha": "2026-11-27T11:42+00:00"
 },
 {
 "medio": "La Razón",
@@ -1374,42 +1263,46 @@
 },
 {
 "medios": 4,
-"desde": "2026-11-27T18:41+00:00",
-"hasta": "2026-11-28T12:42+00:00",
+"desde": "2026-11-28T08:52+00:00",
+"hasta": "2026-11-28T13:48+00:00",
 "temas": [
-"justicia"
+"inmigracion",
+"empleo"
 ],
 "comunes": [
-"murcia",
-"gobierno",
-"med",
-"emre",
-"cartagena"
+"ceuta",
+"feijoo",
+"reflexion",
+"jornada",
+"viaja",
+"nunez",
+"cumplir",
+"alberto"
 ],
 "titulares": [
 {
-"medio": "20minutos",
-"titulo": "Murcia acude a la Justicia para evitar que el 'Med Emre' llegue a Cartagena y el Gobierno dice que es decisión técnica y ha comenzado",
-"url": "https://www.20minutos.es/nacional/murcia-pide-juez-med-emre-no-sea-remolcado-cartagena-decision-tecnica-ya-comenzado_7067014_0.html",
-"fecha": "2026-11-28T11:33+00:00"
+"medio": "ABC",
+"titulo": "El día de reflexión de los candidatos: Feijóo viaja a Ceuta mientras Sánchez hace deporte",
+"url": "https://www.abc.es/espana/dia-reflexion-candidatos-feijoo-ceuta-20261128100308-nt.html",
+"fecha": "2026-11-28T13:48+00:00"
 },
 {
-"medio": "El Mundo",
-"titulo": "El Gobierno ordena iniciar el remolque del Med Emre a Cartagena con la oposición del Gobierno de Murcia",
-"url": "https://www.elmundo.es/baleares/2026/11/27/6b097728e4d4d8d5478b458d.html",
-"fecha": "2026-11-27T18:51+00:00"
+"medio": "COPE",
+"titulo": "Alberto Núñez Feijóo viaja a Ceuta para pasar la jornada de reflexión y cumplir \"un compromiso personal\" de \"apoyo y solidaridad\" al pueblo ceutí",
+"url": "https://www.cope.es/actualidad/espana/noticias/alberto-nunez-feijoo-viaja-ceuta-pasar-jornada-reflexion-cumplir-compromiso-personal-apoyo-solidaridad-pueblo-ceuti-20261128_3484193.html",
+"fecha": "2026-11-28T09:31+00:00"
 },
 {
-"medio": "Libertad Digital",
-"titulo": "El Gobierno de Murcia intenta frenar en los tribunales la llegada del buque Med Emre ante el \"riesgo mediomabiental\"",
-"url": "https://www.libertaddigital.com/espana/murcia/2026-11-28/el-gobierno-de-murcia-intenta-frenar-en-los-tribunales-la-llegada-del-buque-med-emre-ante-el-riesgo-mediomabiental-7498935/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-28T11:46+00:00"
+"medio": "El Español",
+"titulo": "Alberto Núñez Feijóo pasa en Ceuta la jornada de reflexión antes del 29-N para cumplir su compromiso con la ciudad",
+"url": "https://www.elespanol.com/espana/politica/20261128/alberto-nunez-feijoo-pasa-ceuta-jornada-reflexion-cumplir-compromiso-vivas/1003744475905_0.html",
+"fecha": "2026-11-28T08:52+00:00"
 },
 {
-"medio": "The Objective",
-"titulo": "Murcia rechaza el Med Emre y exige al Gobierno otro emplazamiento",
-"url": "https://theobjective.com/espana/2026-11-27/murcia-rechaza-med-emre-exige-gobierno-otro-emplazamiento/",
-"fecha": "2026-11-27T18:41+00:00"
+"medio": "La Razón",
+"titulo": "Feijóo viaja a Ceuta en la jornada de reflexión del 29N",
+"url": "https://www.larazon.es/espana/feijoo-viaja-ceuta-jornada-reflexion-29n_202611286b0a9ff9f6da642efefd04e1.html",
+"fecha": "2026-11-28T09:33+00:00"
 }
 ]
 },
@@ -1419,14 +1312,14 @@
 "hasta": "2026-11-28T15:36+00:00",
 "temas": [],
 "comunes": [
+"ciberseguridad",
+"refuerza",
+"gobierno",
 "normalidad",
 "garantiza",
-"gobierno",
 "elecciones",
-"refuerza",
-"ciberseguridad",
-"plenas",
-"seguridad"
+"seguridad",
+"garantias"
 ],
 "titulares": [
 {
@@ -1457,50 +1350,6 @@
 },
 {
 "medios": 4,
-"desde": "2026-11-27T16:21+00:00",
-"hasta": "2026-11-28T15:46+00:00",
-"temas": [
-"empleo"
-],
-"comunes": [
-"generales",
-"elecciones",
-"votar",
-"digital",
-"dni",
-"primera",
-"29n",
-"jornada"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Así se podrá votar con el DNI digital por primera vez en unas elecciones generales",
-"url": "https://www.20minutos.es/nacional/asi-se-podra-votar-con-dni-digital-por-primera-vez-unas-elecciones-generales_7061340_0.html",
-"fecha": "2026-11-27T16:21+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Votar con el DNI digital: así será posible por primera vez en unas elecciones generales",
-"url": "https://www.elconfidencial.com/espana/2026-11-28/votar-dni-electronico-sera-posible-primera-vez-elecciones_4474797/",
-"fecha": "2026-11-28T15:46+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Elecciones generales 2026 en España: jornada de reflexión del 29N, dónde votar y el horario de los colegios, en directo",
-"url": "https://www.lavanguardia.com/politica/20261128/11695652/elecciones-generales-2026-29n-jornada-de-reflexion-ultima-hora-hoy-en-directo.html",
-"fecha": "2026-11-28T12:02+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Elecciones generales 29N, en directo: jornada de reflexión, los candidatos, el horario de los colegios electorales y dónde votar",
-"url": "https://okdiario.com/espana/elecciones-generales-29n-directo-jornada-reflexion-que-esta-prohibido-horario-colegios-electorales-donde-votar-ultima-hora-vivo-hoy-21285898",
-"fecha": "2026-11-28T12:00+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-11-28T13:08+00:00",
 "hasta": "2026-11-28T16:20+00:00",
 "temas": [],
@@ -1510,8 +1359,8 @@
 "magnitud",
 "moraleda",
 "zafayona",
-"registrado",
-"provincia"
+"provincia",
+"registrado"
 ],
 "titulares": [
 {
@@ -1549,13 +1398,13 @@
 ],
 "comunes": [
 "nietos",
-"ley",
 "nacionalizados",
 "supremo",
-"tres",
-"elecciones",
+"ley",
+"podran",
 "confirma",
-"podran"
+"votar",
+"tres"
 ],
 "titulares": [
 {
@@ -1586,192 +1435,76 @@
 },
 {
 "medios": 4,
-"desde": "2026-11-27T11:19+00:00",
-"hasta": "2026-11-28T18:00+00:00",
-"temas": [],
+"desde": "2026-11-26T20:10+00:00",
+"hasta": "2026-11-29T13:14+00:00",
+"temas": [
+"vivienda",
+"empleo",
+"territorio"
+],
 "comunes": [
-"generales",
-"elecciones",
-"votar",
-"29n"
+"imagenes",
+"electoral",
+"jornada"
 ],
 "titulares": [
-{
-"medio": "20minutos",
-"titulo": "Qué se necesita para votar en las elecciones generales de este 29 de noviembre",
-"url": "https://www.20minutos.es/nacional/que-se-necesita-votar-elecciones-generales-documentacion_5149260_0.html",
-"fecha": "2026-11-28T15:06+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Consulta aquí dónde tienes que votar en Córdoba para las elecciones generales del 29N",
-"url": "https://www.abc.es/espana/andalucia/cordoba/consulta-votar-cordoba-elecciones-generales-29n-20261128130730-nts.html",
-"fecha": "2026-11-28T12:07+00:00"
-},
 {
 "medio": "El Debate",
-"titulo": "Test de voto | ¿A quién debería votar en las elecciones generales del 29N?",
-"url": "https://www.eldebate.com/espana/20261127/test-voto-quien-deberia-votar-elecciones-generales-29n-cns_485837.html",
-"fecha": "2026-11-27T11:19+00:00"
+"titulo": "Así están viviendo los políticos gallegos la jornada de reflexión, en imágenes",
+"url": "https://www.eldebate.com/espana/galicia/20261128/asi-estan-viviendo-politicos-gallegos-jornada-reflexion_486285.html",
+"fecha": "2026-11-28T16:52+00:00"
 },
 {
-"medio": "La Razón",
-"titulo": "¿Quién no puede votar en las elecciones generales del 29N?",
-"url": "https://www.larazon.es/elecciones/generales/quien-puede-votar-elecciones-generales-29n_202611286b08240dc0d5c85b96c81ddc.html",
-"fecha": "2026-11-28T11:00+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-11-28T12:06+00:00",
-"hasta": "2026-11-28T18:40+00:00",
-"temas": [
-"empleo"
-],
-"comunes": [
-"jornada",
-"reflexion",
-"familia",
-"pasa",
-"colau",
-"ada",
-"barcelona"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Jornada de reflexión",
-"url": "https://www.abc.es/espana/juan-soto-ivars-jornada-reflexion-20261128194027-nt.html",
-"fecha": "2026-11-28T18:40+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Ada Colau pasa la jornada de reflexión en familia en Barcelona, donde votará mañana",
-"url": "https://www.europapress.es/nacional/noticia-ada-colau-pasa-jornada-reflexion-familia-barcelona-donde-votara-manana-20261128130629.html",
-"fecha": "2026-11-28T12:06+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Sánchez pasa la jornada de reflexión haciendo deporte y en familia antes de las elecciones del 29-N",
-"url": "https://www.libertaddigital.com/espana/politica/2026-11-28/sanchez-pasa-la-jornada-de-reflexion-haciendo-deporte-y-en-familia-antes-de-las-elecciones-del-29-n-7498946/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-28T12:42+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Ada Colau pasa la jornada de reflexión en familia en Barcelona",
-"url": "https://theobjective.com/espana/politica/2026-11-28/ada-colau-jornada-reflexion-familia-barcelona/",
-"fecha": "2026-11-28T12:42+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-11-26T12:09+00:00",
-"hasta": "2026-11-26T12:53+00:00",
-"temas": [],
-"comunes": [
-"cinco",
-"ultimos",
-"decretos",
-"29n",
-"gobierno",
-"vox",
-"diputacion",
-"permanente"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "La Diputación Permanente convalida sus últimos cinco decretos antes del 29N entre críticas de la oposición y la ausencia de Vox",
-"url": "https://www.20minutos.es/nacional/diputacion-permanente-convalida-sus-ultimos-cinco-decretos-antes-29n-entre-criticas-oposicion-ausencia-vox_7066199_0.html",
-"fecha": "2026-11-26T12:53+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El Gobierno saca adelante los últimos cinco decretos ley antes del 29N con plantón de Vox y lanzadas del PP",
-"url": "https://www.larazon.es/espana/gobierno-saca-adelante-ultimos-cinco-decretos-ley-legislatura-planton-vox-lanzadas_202611266b0813cdf6da642efefb85c3.html",
-"fecha": "2026-11-26T12:09+00:00"
+"medio": "El Español",
+"titulo": "Las elecciones generales del 29-N, en imágenes: así se vive la jornada electoral",
+"url": "https://www.elespanol.com/espana/politica/20261129/elecciones-generales-imagenes-vive-jornada-electoral/1003744476410_3.html",
+"fecha": "2026-11-29T09:20+00:00"
 },
 {
 "medio": "La Vanguardia",
-"titulo": "La diputación permanente da luz verde a los cinco últimos decretos del Gobierno",
-"url": "https://www.lavanguardia.com/politica/20261126/11694060/diputacion-permanente-da-luz-verde-cinco-ultimos-decretos-gobierno.html",
-"fecha": "2026-11-26T12:32+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-11-26T13:37+00:00",
-"hasta": "2026-11-26T14:13+00:00",
-"temas": [
-"educacion"
-],
-"comunes": [
-"bce",
-"hernandez",
-"espanol",
-"cos",
-"primer",
-"presidir"
-],
-"titulares": [
-{
-"medio": "COPE",
-"titulo": "Hernández de Cos se convertirá en el primer español en presidir el BCE a partir de febrero de 2027",
-"url": "https://www.cope.es/actualidad/economia/noticias/hernandez-cos-convertira-primer-espanol-presidir-bce-partir-febrero-2027-20261126_3482955.html",
-"fecha": "2026-11-26T13:37+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "El español Hernández De Cos será presidente del BCE tras recibir el apoyo de Países Bajos",
-"url": "https://www.infolibre.es/internacional/espanol-hernandez-cos-sera-presidente-bce-recibir-apoyo-paises-bajos_1_2241285.html",
-"fecha": "2026-11-26T13:56+00:00"
+"titulo": "Las imágenes de la jornada electoral",
+"url": "https://www.lavanguardia.com/politica/elecciones/20261129/11696267/imagenes-jornada-electoral.html",
+"fecha": "2026-11-29T12:35+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "Pablo Hernández de Cos, más allá de ser el primer español en presidir el BCE: estudió en CUNEF, casado con su amor de universidad y tiene dos hijas",
-"url": "https://theobjective.com/gente/2026-11-26/pablo-hernandez-cos-primer-espanol-presidir-bce-cunef-casado-hijos/",
-"fecha": "2026-11-26T14:13+00:00"
+"titulo": "El debate electoral a cuatro, en imágenes",
+"url": "https://theobjective.com/galerias/espana/politica/2026-11-26/el-debate-electoral-a-cuatro-en-imagenes/",
+"fecha": "2026-11-26T20:10+00:00"
 }
 ]
 },
 {
 "medios": 3,
-"desde": "2026-11-26T11:58+00:00",
-"hasta": "2026-11-26T14:46+00:00",
+"desde": "2026-11-26T14:10+00:00",
+"hasta": "2026-11-26T14:57+00:00",
 "temas": [
-"inmigracion"
+"justicia"
 ],
 "comunes": [
-"consul",
-"cni",
-"tetuan",
-"situacion",
-"frontera",
-"ceuta",
-"mensajes",
-"envio"
+"supremo",
+"2042",
+"abalos",
+"condena"
 ],
 "titulares": [
 {
+"medio": "20minutos",
+"titulo": "El Tribunal Supremo establece en mayo de 2042 el fin de la condena de José Luis Ábalos y en noviembre de 2040 la de Koldo García",
+"url": "https://www.20minutos.es/nacional/tribunal-supremo-establece-mayo-2042-fin-condena-jose-luis-abalos-noviembre-2040-koldo-garcia_7066263_0.html",
+"fecha": "2026-11-26T14:57+00:00"
+},
+{
 "medio": "El Debate",
-"titulo": "La jueza pide al cónsul español en Tetuán los mensajes con los avisos que le envió el CNI sobre Ceuta un día antes de la invasión",
-"url": "https://www.eldebate.com/espana/20261126/jueza-pide-consul-espanol-tetuan-mensajes-intercambio-embajador-marruecos-dia-antes-invasion-ceuta_485504.html",
-"fecha": "2026-11-26T12:52+00:00"
+"titulo": "El Supremo fija hasta 2042 el tiempo que Ábalos tendrá que estar en prisión",
+"url": "https://www.eldebate.com/espana/20261126/supremo-fija-hasta-2042-tiempo-abalos-tendra-estar-prision_485534.html",
+"fecha": "2026-11-26T14:10+00:00"
 },
 {
-"medio": "El Mundo",
-"titulo": "La juez Tardón pide al cónsul de Tetuán los mensajes que envió al embajador después de que el CNI le informara de la situación en la frontera la víspera de la oleada",
-"url": "https://www.elmundo.es/espana/2026/11/26/6b082288fc6c831a088b4574.html",
-"fecha": "2026-11-26T14:46+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "El cónsul en Tetuán declara que el CNI le informó de la situación en la frontera de Ceuta el día antes de la entrada",
-"url": "https://www.europapress.es/nacional/noticia-consul-tetuan-declara-cni-le-informo-situacion-frontera-ceuta-dia-antes-entrada-20261126125847.html",
-"fecha": "2026-11-26T11:58+00:00"
+"medio": "La Razón",
+"titulo": "El Supremo traslada a Ábalos que cumplirá su condena en 2042, con 82 años",
+"url": "https://www.larazon.es/espana/supremo-traslada-abalos-que-cumplira-condena-2042-82-anos_202611266b0840ffff6fec29219bd4d6.html",
+"fecha": "2026-11-26T14:23+00:00"
 }
 ]
 },
@@ -1784,11 +1517,11 @@
 ],
 "comunes": [
 "buitre",
-"colau",
 "abascal",
-"presidente",
-"aqui",
+"colau",
 "izquierda",
+"aqui",
+"presidente",
 "vivienda",
 "tengo"
 ],
@@ -1820,8 +1553,8 @@
 "temas": [],
 "comunes": [
 "cuatro",
-"ganando",
-"debate"
+"debate",
+"ganando"
 ],
 "titulares": [
 {
@@ -1850,10 +1583,10 @@
 "hasta": "2026-11-26T22:17+00:00",
 "temas": [],
 "comunes": [
+"feijoo",
 "pizza",
 "sanchez",
 "subido",
-"feijoo",
 "cojonuda",
 "luna"
 ],
@@ -1888,8 +1621,8 @@
 "feijoo",
 "promete",
 "dimitira",
-"sanchez",
-"evita"
+"evita",
+"sanchez"
 ],
 "titulares": [
 {
@@ -1911,7 +1644,218 @@
 "fecha": "2026-11-26T22:53+00:00"
 }
 ]
+},
+{
+"medios": 3,
+"desde": "2026-11-27T08:29+00:00",
+"hasta": "2026-11-27T09:36+00:00",
+"temas": [],
+"comunes": [
+"ayuso",
+"calladita",
+"colau",
+"barcelona",
+"ofendidita",
+"arruinaba",
+"llama"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "Ayuso, a Colau: «Ofendidita la que ha estado calladita durante todos estos años mientras arruinaba Barcelona»",
+"url": "https://www.eldebate.com/espana/madrid/20261127/ayuso-colau-ofendidita-estado-calladita-durante-todos-estos-anos-mientras-arruinaba-barcelona_485782.html",
+"fecha": "2026-11-27T09:17+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Ayuso llama “ofendidita” a Colau y la acusa de estar “calladita” mientras “arruinaba Barcelona”",
+"url": "https://elpais.com/espana/madrid/2026-11-27/ayuso-llama-ofendidita-a-colau-y-le-acusa-de-estar-calladita-mientras-arruinaba-barcelona.html",
+"fecha": "2026-11-27T09:36+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Ayuso llama “ofendidita” a Colau: estuvo “calladita” cuando “arruinaba” Barcelona",
+"url": "https://www.lavanguardia.com/politica/20261127/11694751/ayuso-llama-ofendidita-colau-estuvo-calladita-arruinaba-barcelona.html",
+"fecha": "2026-11-27T08:29+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-11-26T21:20+00:00",
+"hasta": "2026-11-27T10:34+00:00",
+"temas": [],
+"comunes": [
+"memes",
+"mejores",
+"debate",
+"colau",
+"cuatro"
+],
+"titulares": [
+{
+"medio": "El Mundo",
+"titulo": "Los mejores memes del debate a cuatro",
+"url": "https://www.elmundo.es/espana/2026/11/26/6b08a04ce9cf4a07788b45ad.html",
+"fecha": "2026-11-26T22:24+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Los mejores memes del debate a cuatro: De Ada Colau convertida en Kim Jon-Un al \"buitre\" de Sánchez",
+"url": "https://www.libertaddigital.com/espana/2026-11-27/los-mejores-memes-del-debate-a-cuatro-7498341/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-27T10:34+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Los mejores memes del debate, con Colau como gran protagonista",
+"url": "https://okdiario.com/espana/mejores-memes-del-debate-sanchez-feijoo-abascal-colau-21283314",
+"fecha": "2026-11-26T21:20+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-11-27T09:51+00:00",
+"hasta": "2026-11-27T12:20+00:00",
+"temas": [
+"justicia"
+],
+"comunes": [
+"sobres",
+"basura",
+"denuncia",
+"ciudadano",
+"electoral",
+"junta"
+],
+"titulares": [
+{
+"medio": "elDiario.es",
+"titulo": "El PP agita el fantasma del fraude con una denuncia ante la Junta Electoral por \"retrasos\" en el voto por correo y unos sobres de propaganda tirados a la basura",
+"url": "https://www.eldiario.es/politica/pp-agita-fantasma-fraude-denuncia-junta-electoral-retrasos-voto-correo-sobres-propaganda-tirados-basura_1_13698792.html",
+"fecha": "2026-11-27T12:20+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Un ciudadano denuncia ante la Justicia que cientos de sobres del PP acaban en la basura",
+"url": "https://www.libertaddigital.com/espana/politica/2026-11-27/un-ciudadano-denuncia-ante-la-justicia-que-cientos-de-sobres-del-pp-acaban-en-la-basura-7498347/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-27T09:58+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Un ciudadano denuncia ante la Junta Electoral el hallazgo de decenas de sobres con papeletas del PP en la basura",
+"url": "https://okdiario.com/espana/ciudadano-denuncia-junta-electoral-hallazgo-decenas-sobres-papeletas-del-pp-basura-21285929",
+"fecha": "2026-11-27T09:51+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-11-27T10:31+00:00",
+"hasta": "2026-11-27T13:28+00:00",
+"temas": [],
+"comunes": [
+"mujer",
+"hijos",
+"cuenca",
+"mato",
+"condenado",
+"penas",
+"prision",
+"permanente"
+],
+"titulares": [
+{
+"medio": "El Confidencial",
+"titulo": "Condenado a dos penas de prisión permanente el hombre que mató a su mujer e hijos en Cuenca",
+"url": "https://www.elconfidencial.com/espana/2026-11-27/condenado-asesinar-mujer-dos-hijos-1tna-1tps_4474089/",
+"fecha": "2026-11-27T10:31+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Dos prisiones permanentes revisables para el asesino de su mujer y dos hijos en Las Pedroñeras (Cuenca)",
+"url": "https://www.eldebate.com/espana/castilla-la-mancha/20261127/dos-prisiones-permanentes-revisables-asesino-mujer-dos-hijos-pedroneras-cuenca_485968.html",
+"fecha": "2026-11-27T13:28+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Condenado a dos penas de prisión permanente el hombre que mató a su mujer y sus dos hijos en Las Pedroñeras (Cuenca)",
+"url": "https://www.elmundo.es/espana/2026/11/27/6b096c80e4d4d82d528b45b6.html",
+"fecha": "2026-11-27T11:46+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-11-26T21:44+00:00",
+"hasta": "2026-11-27T15:50+00:00",
+"temas": [],
+"comunes": [
+"mentiras",
+"debate",
+"todas",
+"cuatro",
+"sanchez"
+],
+"titulares": [
+{
+"medio": "El País",
+"titulo": "Mentiras y medias verdades del debate electoral a cuatro entre Sánchez, Feijóo, Abascal y Colau",
+"url": "https://elpais.com/espana/elecciones-generales/2026-11-26/mentiras-y-medias-verdades-del-debate-electoral-a-cuatro-entre-sanchez-feijoo-abascal-y-colau.html",
+"fecha": "2026-11-26T22:17+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Todas las mentiras del debate a cuatro",
+"url": "https://www.eldiario.es/politica/mentiras-debate-cuatro_1_13697433.html",
+"fecha": "2026-11-26T21:44+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Todas las mentiras económicas que Sánchez soltó en el debate",
+"url": "https://www.libertaddigital.com/libremercado/2026-11-27/todas-las-mentiras-economicas-que-sanchez-solto-en-el-debate-7498504/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-27T15:50+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-11-26T23:00+00:00",
+"hasta": "2026-11-27T17:13+00:00",
+"temas": [
+"empleo"
+],
+"comunes": [
+"disparo",
+"muere",
+"leon",
+"jabalies",
+"alcalde",
+"tombrio",
+"abajo",
+"recibir"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Muere un hombre de unos 35 años tras recibir un disparo accidental en una cacería en León",
+"url": "https://www.abc.es/espana/castilla-leon/muere-hombre-anos-tras-recibir-disparo-accidental-20261127095440-nt.html",
+"fecha": "2026-11-27T14:16+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Muere el alcalde pedáneo de Tombrio de Abajo de un disparo en la cabeza durante una batida de jabalíes en León",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261127/muere-alcalde-pedaneo-tombrio-abajo-disparo-cabeza-durante-batida-jabalies-leon_485714.html",
+"fecha": "2026-11-26T23:00+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Muere el alcalde de Tombrío de Abajo (León) tras recibir un disparo en una cacería de jabalíes",
+"url": "https://www.elmundo.es/espana/2026/11/27/6b0924a9fc6c83d45e8b456d.html",
+"fecha": "2026-11-27T11:16+00:00"
+}
+]
 }
 ],
-"recogidas": 2227
+"recogidas": 2176
 }

@@ -1,23 +1,23 @@
 {
-"actualizado": "2026-12-02T11:52+00:00",
+"actualizado": "2026-12-02T16:18+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
-"COPE": 116,
-"El Confidencial": 15,
+"COPE": 117,
+"El Confidencial": 6,
 "elDiario.es": 20,
 "El Español": 30,
-"El Mundo": 42,
+"El Mundo": 44,
 "El País": 19,
 "Europa Press": 10,
-"infoLibre": 52,
+"infoLibre": 53,
 "La Vanguardia": 100,
 "Libertad Digital": 77,
 "OKdiario": 50,
 "RTVE": 180,
 "The Objective": 20,
-"20minutos": 34,
-"El Debate": 108,
+"20minutos": 40,
+"El Debate": 116,
 "La Razón": 15
 },
 "sin_feed": [
@@ -26,90 +26,292 @@
 ],
 "grupos": [
 {
-"medios": 12,
-"desde": "2026-11-29T13:05+00:00",
-"hasta": "2026-11-29T22:05+00:00",
+"medios": 14,
+"desde": "2026-12-02T11:25+00:00",
+"hasta": "2026-12-02T12:30+00:00",
 "temas": [],
 "comunes": [
-"participacion",
-"puntos",
-"2023",
-"horas",
-"elecciones",
-"record"
+"cis",
+"presidente",
+"tezanos",
+"dimite"
 ],
 "titulares": [
 {
+"medio": "20minutos",
+"titulo": "Tezanos presenta su carta de dimisión como presidente del CIS pero seguirá en el cargo hasta que se forme nuevo Gobierno",
+"url": "https://www.20minutos.es/nacional/tezanos-anuncia-que-dimitira-como-presidente-cis-cuando-se-forme-nuevo-gobierno-seguira-hasta-entonces-cargo_7068664_0.html",
+"fecha": "2026-12-02T11:34+00:00"
+},
+{
 "medio": "ABC",
-"titulo": "Participación récord en Castilla-La Mancha: sube más de tres puntos y alcanza el 48,03%",
-"url": "https://www.abc.es/espana/castilla-la-mancha/participacion-record-castillala-mancha-sube-tres-puntos-20261129143739-nt.html",
-"fecha": "2026-11-29T13:39+00:00"
+"titulo": "Tezanos presenta su dimisión como presidente del CIS",
+"url": "https://www.abc.es/espana/tezanos-presenta-dimision-presidente-cis-20261202122447-nt.html",
+"fecha": "2026-12-02T11:35+00:00"
 },
 {
 "medio": "COPE",
-"titulo": "La participación en las elecciones del 29N llega a un histórico 45,75% a las 14:00 horas",
-"url": "https://www.cope.es/actualidad/noticias/participacion-elecciones-29n-llega-historico-45-75-14-00-horas-20261129_3484441.html",
-"fecha": "2026-11-29T15:33+00:00"
+"titulo": "Dimite José Félix Tezanos, presidente del CIS desde 2018",
+"url": "https://www.cope.es/actualidad/espana/noticias/dimite-jose-felix-tezanos-presidente-cis-2018-20261202_3486518.html",
+"fecha": "2026-12-02T11:47+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Tezanos dimite como presidente del CIS 48 horas después de la salida de Sánchez y otro batacazo en sus encuestas",
+"url": "https://www.elconfidencial.com/espana/2026-12-02/tezanos-dimite-presidente-cis-elecciones-generales-encuestas_4477161/",
+"fecha": "2026-12-02T11:25+00:00"
 },
 {
 "medio": "El Debate",
-"titulo": "La participación en Baleares alcanza el 44,73% a las 14 horas, 7,46 puntos más que en 2023",
-"url": "https://www.eldebate.com/espana/baleares/20261129/participacion-baleares-alcanza-4473-1400-horas-746-puntos-2023_486417.html",
-"fecha": "2026-11-29T13:06+00:00"
+"titulo": "Ayuso exige saber «cómo se han pergeñado las últimas encuestas» del CIS tras la dimisión de Tezanos",
+"url": "https://www.eldebate.com/espana/madrid/20261202/ayuso-exige-saber-como-han-pergenado-ultimas-encuestas-cis-dimision-tezanos_487751.html",
+"fecha": "2026-12-02T12:28+00:00"
 },
 {
 "medio": "El Español",
-"titulo": "Participación récord a las 14 horas: alcanza el 45,7%, la cifra más alta en unas elecciones de la Democracia a esta hora",
-"url": "https://www.elespanol.com/espana/politica/20261129/participacion-record-horas-alcanza-cifra-alta-elecciones-democracia-hora/1003744476615_0.html",
-"fecha": "2026-11-29T13:14+00:00"
+"titulo": "José Félix Tezanos dimite como presidente del CIS tras advertir el PP que su primera decisión en el Gobierno sería despedirle",
+"url": "https://www.elespanol.com/espana/politica/20261202/jose-felix-tezanos-dimite-presidente-cis-advertir-pp-primera-decision-gobierno-despedirle/1003744480575_0.html",
+"fecha": "2026-12-02T11:30+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después",
+"url": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html",
+"fecha": "2026-12-02T11:51+00:00"
 },
 {
 "medio": "El País",
-"titulo": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
-"url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-"fecha": "2026-11-29T13:18+00:00"
+"titulo": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
+"url": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html",
+"fecha": "2026-12-02T12:30+00:00"
 },
 {
 "medio": "elDiario.es",
-"titulo": "La participación en las elecciones se dispara hasta un récord histórico del 45,7% a las 14:00 horas, cinco puntos más que en 2023",
-"url": "https://www.eldiario.es/politica/participacion-elecciones-generales-dispara-45-54-cinco-puntos-14-00-horas_1_13702104.html",
-"fecha": "2026-11-29T13:05+00:00"
+"titulo": "José Félix Tezanos dimite como presidente del CIS",
+"url": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
+"fecha": "2026-12-02T11:34+00:00"
 },
 {
 "medio": "Europa Press",
-"titulo": "La participación a las 14 horas alcanza un récord histórico: el 45,75%, cinco puntos más que en 2023",
-"url": "https://www.europapress.es/nacional/noticia-participacion-sube-52-puntos-14-horas-supera-45-20261129141244.html",
-"fecha": "2026-11-29T13:12+00:00"
+"titulo": "Tezanos dimite como presidente del CIS, pero dice que seguirá en el cargo hasta que llegue el nuevo Gobierno",
+"url": "https://www.europapress.es/nacional/noticia-tezanos-dimite-presidente-cis-dice-seguira-cargo-llegue-nuevo-gobierno-20261202123310.html",
+"fecha": "2026-12-02T11:33+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Tezanos presenta su dimisión como presidente del CIS tras la derrota de Sánchez",
+"url": "https://www.infolibre.es/politica/tezanos-presenta-dimision-presidente-cis-derrota-sanchez_1_2241909.html",
+"fecha": "2026-12-02T11:42+00:00"
 },
 {
 "medio": "La Razón",
-"titulo": "La participación a las 14.00 en las elecciones generales del 29N supera el 45,5%, casi cinco puntos más que en 2023",
-"url": "https://www.larazon.es/espana/participacion-1400-elecciones-generales-29n-supera-455-casi-cinco-puntos-mas-que-2023_202611296b0c23a7ff6fec29219decec.html",
-"fecha": "2026-11-29T13:07+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "La participación en las elecciones generales a las 14 horas sube al 45,74%, 5,26 puntos más que en el 2023",
-"url": "https://www.lavanguardia.com/politica/20261129/11696278/participacion-elecciones-generales-14-horas-sube-45-03-4-55-puntos-mas-2023.html",
-"fecha": "2026-11-29T13:11+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Participación récord: se dispara hasta el 67,7 por ciento a las 18 horas, 15 puntos más que en 2023",
-"url": "https://www.libertaddigital.com/espana/2026-11-29/segundo-avance-de-participacion-del-29-n-67-71-por-ciento-mas-de-15-puntos-a-las-18-00-horas-respecto-a-2023-7499233/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-29T17:20+00:00"
+"titulo": "Tezanos dimite como presidente del CIS tras la salida de Sánchez y la derrota del PSOE",
+"url": "https://www.larazon.es/espana/tezanos-dimite-como-presidente-cis-salida-sanchez-derrota-psoe_202612026b10039ff6da642efe002432.html",
+"fecha": "2026-12-02T11:40+00:00"
 },
 {
 "medio": "OKdiario",
-"titulo": "Máximo histórico de participación en democracia: A las 14:00h ya ha votado un 45,75%, 5 puntos más que en 2023",
-"url": "https://okdiario.com/espana/participacion-14-h-del-4566-518-puntos-mas-que-2023-21298909",
-"fecha": "2026-11-29T13:13+00:00"
+"titulo": "Tezanos dimite como presidente del CIS tras 8 años manipulando las encuestas en beneficio de Sánchez",
+"url": "https://okdiario.com/espana/tezanos-dimite-como-presidente-del-cis-8-anos-manipulando-encuestas-beneficio-sanchez-21325060",
+"fecha": "2026-12-02T11:30+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "Elecciones generales del 29-N, en directo | La participación alcanza el 45,7% a las 14 horas, cinco puntos más que en 2023",
-"url": "https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/",
-"fecha": "2026-11-29T14:42+00:00"
+"titulo": "Tezanos dimite como presidente del CIS",
+"url": "https://theobjective.com/espana/2026-12-02/tezanos-dimite/",
+"fecha": "2026-12-02T11:28+00:00"
+}
+]
+},
+{
+"medios": 13,
+"desde": "2026-12-02T11:19+00:00",
+"hasta": "2026-12-02T12:27+00:00",
+"temas": [],
+"comunes": [
+"zapatero",
+"joyas",
+"juez",
+"cita",
+"febrero",
+"declarar",
+"bolivia"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El juez cita a Zapatero y a su secretaria Gertrudis Alcázar el 26 de febrero e interrogará al expresidente sobre las joyas",
+"url": "https://www.20minutos.es/nacional/juez-cita-zapatero-su-secretaria-gertrudis-alcazar-26-febrero-interrogara-expresidente-sobre-las-joyas_7068660_0.html",
+"fecha": "2026-12-02T11:27+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "El juez cita a declarar a Zapatero el 26 de febrero por las joyas halladas en su oficina",
+"url": "https://www.cope.es/actualidad/espana/noticias/juez-cita-declarar-zapatero-26-febrero-joyas-halladas-oficina-20261202_3486510.html",
+"fecha": "2026-12-02T11:43+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "El juez interrogará por segunda vez a Zapatero en febrero acerca de sus joyas y su intermediación ante el Gobierno de Bolivia",
+"url": "https://www.elespanol.com/espana/tribunales/20261202/juez-interrogara-segunda-vez-zapatero-febrero-acerca-joyas-intermediacion-gobierno-bolivia/1003744480536_0.html",
+"fecha": "2026-12-02T11:19+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El juez Calama cita a declarar a Zapatero como investigado para que dé explicaciones sobre las joyas y sobre sus negocios en Bolivia",
+"url": "https://www.elmundo.es/espana/2026/12/02/6b0ffe9be9cf4af2608b457c.html",
+"fecha": "2026-12-02T11:52+00:00"
+},
+{
+"medio": "El País",
+"titulo": "El juez del ‘caso Plus Ultra’ cita de nuevo a declarar a Zapatero",
+"url": "https://elpais.com/espana/2026-12-02/el-juez-del-caso-plus-ultra-cita-de-nuevo-a-declarar-a-zapatero.html",
+"fecha": "2026-12-02T12:27+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El juez cita a declarar de nuevo a Zapatero en febrero por las joyas y los negocios en Bolivia",
+"url": "https://www.eldiario.es/politica/juez-cita-declarar-nuevo-zapatero-febrero-joyas-negocios-bolivia_1_13710688.html",
+"fecha": "2026-12-02T11:28+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "El juez cita a Zapatero el 26 de febrero por las joyas incautadas y cobros por gestiones en Bolivia",
+"url": "https://www.europapress.es/nacional/noticia-juez-cita-zapatero-26-febrero-joyas-incautadas-cobros-gestiones-bolivia-20261202122905.html",
+"fecha": "2026-12-02T11:29+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "El juez Calama cita a declarar a Zapatero el próximo 26 de febrero por las joyas halladas en su oficina",
+"url": "https://www.infolibre.es/politica/juez-calama-cita-declarar-zapatero-proximo-26-febrero-joyas-halladas-oficina_1_2241908.html",
+"fecha": "2026-12-02T11:28+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "El juez cita a Zapatero el 26 de febrero por sus negocios en Bolivia y por las joyas",
+"url": "https://www.larazon.es/espana/juez-cita-zapatero-26-febrero-sus-negocios-bolivia-joyas_202612026b10003e5cb1082f89ba384f.html",
+"fecha": "2026-12-02T11:25+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El juez cita a Zapatero para que declare por las joyas guardadas en su caja fuerte",
+"url": "https://www.lavanguardia.com/politica/20261202/11698946/juez-cita-zapatero-declare-joyas-guardadas-caja-fuerte.html",
+"fecha": "2026-12-02T11:32+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Calama llama a declarar el 26 de febrero a Zapatero por sus negocios en Bolivia y las joyas de su despacho",
+"url": "https://www.libertaddigital.com/espana/2026-12-02/calama-llama-a-declarar-el-26-de-febrero-a-zapatero-por-sus-negocios-en-bolivia-y-las-joyas-de-su-despacho-7500866/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-02T11:42+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El juez cita a Zapatero el 26 de febrero para que declare por las joyas y los cobros de un grupo peruano",
+"url": "https://okdiario.com/espana/juez-cita-zapatero-26-febrero-que-declare-joyas-cobros-grupo-peruano-21325021",
+"fecha": "2026-12-02T11:35+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El juez cita a declarar a Zapatero el 26 de febrero por las joyas en su oficina",
+"url": "https://theobjective.com/espana/tribunales/2026-12-02/juez-zapatero-joyas-2/",
+"fecha": "2026-12-02T11:21+00:00"
+}
+]
+},
+{
+"medios": 13,
+"desde": "2026-12-02T13:56+00:00",
+"hasta": "2026-12-02T15:42+00:00",
+"temas": [
+"inmigracion",
+"impuestos"
+],
+"comunes": [
+"pide",
+"ceuta",
+"fiscalia",
+"imputacion",
+"numero",
+"marlaska"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "La Fiscalía pide imputar a la 'número dos' de Marlaska por la gestión de la entrada masiva de inmigrantes a Ceuta",
+"url": "https://www.20minutos.es/nacional/fiscalia-pide-imputar-numero-dos-marlaska-por-gestion-entrada-masiva-inmigrantes-ceuta_7068755_0.html",
+"fecha": "2026-12-02T14:06+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Fiscalía pide imputar a Aina Calvo por la gestión de la invasión de Ceuta",
+"url": "https://www.eldebate.com/espana/baleares/20261202/fiscalia-pide-imputar-aina-calvo-gestion-invasion-ceuta_487822.html",
+"fecha": "2026-12-02T14:16+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "El fiscal pide investigar a la nº2 de Marlaska por las alertas que recibió de la situación de Ceuta los días previos a la invasión",
+"url": "https://www.elespanol.com/espana/tribunales/20261202/fiscal-pide-investigar-no2-marlaska-alertas-recibio-situacion-ceuta-dias-previos-invasion/1003744481016_0.html",
+"fecha": "2026-12-02T13:56+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La Fiscalía pide la imputación de la secretaria de Estado de Seguridad por la gestión del asalto a Ceuta",
+"url": "https://www.elmundo.es/espana/2026/12/02/6b1023efe9cf4acf358b4584.html",
+"fecha": "2026-12-02T14:32+00:00"
+},
+{
+"medio": "El País",
+"titulo": "La Fiscalía pide la imputación de la ‘número dos’ de Marlaska por la gestión de la crisis migratoria de Ceuta",
+"url": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html",
+"fecha": "2026-12-02T15:42+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "La Fiscalía pide la imputación de la secretaria de Estado de Seguridad por la entrada masiva de migrantes en Ceuta",
+"url": "https://www.eldiario.es/politica/fiscalia-pide-imputacion-secretaria-seguridad-entrada-masiva-migrantes-ceuta_1_13711552.html",
+"fecha": "2026-12-02T14:07+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La Fiscalía pide imputar a la 'número dos' de Interior por la gestión de la crisis migratoria de Ceuta",
+"url": "https://www.europapress.es/nacional/noticia-fiscalia-pide-imputar-numero-dos-interior-gestion-crisis-migratoria-ceuta-20261202150235.html",
+"fecha": "2026-12-02T14:02+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La Fiscalía pide la imputación de la 'número dos' de Interior en la causa de Ceuta",
+"url": "https://www.infolibre.es/justicia/fiscalia-pide-imputacion-numero-interior-causa-ceuta_1_2241919.html",
+"fecha": "2026-12-02T14:15+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "La Fiscalía pide la imputación de la \"número dos\" de Interior por la entrada masiva en Ceuta",
+"url": "https://www.larazon.es/espana/fiscalia-pide-imputacion-numero-dos-interior-entrada-masiva-ceuta_202612026b102add5cb1082f89ba5f36.html",
+"fecha": "2026-12-02T14:27+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "La Fiscalía pide la imputación de la número dos de Marlaska por la entrada masiva en Ceuta",
+"url": "https://www.lavanguardia.com/politica/20261202/11699150/fiscalia-pide-imputacion-numero-dos-marlaska-entrada-masiva-ceuta.html",
+"fecha": "2026-12-02T14:15+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "La Fiscalía pide la imputación de la Secretaria de Estado de Seguridad por la invasión de Ceuta",
+"url": "https://www.libertaddigital.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-secretaria-de-estado-de-seguridad-en-la-causa-de-la-invasion-de-ceuta-7500986/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-02T14:12+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La Fiscalía pide la imputación de la nº 2 de Marlaska por la invasión de Ceuta",
+"url": "https://okdiario.com/espana/fiscalia-pide-que-secretaria-estado-seguridad-declare-como-imputada-invasion-ceuta-21327064",
+"fecha": "2026-12-02T13:57+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La Fiscalía pide investigar a la número dos de Marlaska en Interior por la crisis de Ceuta",
+"url": "https://theobjective.com/espana/tribunales/2026-12-02/fiscalia-investigar-secretaria-estado-interior-ceuta/",
+"fecha": "2026-12-02T14:01+00:00"
 }
 ]
 },
@@ -203,95 +405,19 @@
 ]
 },
 {
-"medios": 10,
-"desde": "2026-12-02T11:27+00:00",
-"hasta": "2026-12-02T11:51+00:00",
-"temas": [],
-"comunes": [
-"cis",
-"tezanos",
-"presidente",
-"dimite",
-"felix",
-"jose"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Tezanos presenta su dimisión como presidente del CIS",
-"url": "https://www.abc.es/espana/tezanos-presenta-dimision-presidente-cis-20261202122447-nt.html",
-"fecha": "2026-12-02T11:35+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Dimite José Félix Tezanos, presidente del CIS desde 2018",
-"url": "https://www.cope.es/actualidad/espana/noticias/dimite-jose-felix-tezanos-presidente-cis-2018-20261202_3486518.html",
-"fecha": "2026-12-02T11:47+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "José Félix Tezanos dimite como presidente del CIS tras advertir el PP que su primera decisión en el Gobierno sería despedirle",
-"url": "https://www.elespanol.com/espana/politica/20261202/jose-felix-tezanos-dimite-presidente-cis-advertir-pp-primera-decision-gobierno-despedirle/1003744480575_0.html",
-"fecha": "2026-12-02T11:30+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después",
-"url": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html",
-"fecha": "2026-12-02T11:51+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "José Félix Tezanos dimite como presidente del CIS",
-"url": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
-"fecha": "2026-12-02T11:34+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Tezanos dimite como presidente del CIS, pero dice que seguirá en el cargo hasta que llegue el nuevo Gobierno",
-"url": "https://www.europapress.es/nacional/noticia-tezanos-dimite-presidente-cis-dice-seguira-cargo-llegue-nuevo-gobierno-20261202123310.html",
-"fecha": "2026-12-02T11:33+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "Tezanos presenta su dimisión como presidente del CIS tras la derrota de Sánchez",
-"url": "https://www.infolibre.es/politica/tezanos-presenta-dimision-presidente-cis-derrota-sanchez_1_2241909.html",
-"fecha": "2026-12-02T11:42+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "José Félix Tezanos cursa su carta de dimisión como presidente del CIS",
-"url": "https://www.lavanguardia.com/politica/20261202/11698942/jose-felix-tezanos-cursa-carta-dimision-presidente-cis.html",
-"fecha": "2026-12-02T11:27+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Tezanos dimite como presidente del CIS tras 8 años manipulando las encuestas en beneficio de Sánchez",
-"url": "https://okdiario.com/espana/tezanos-dimite-como-presidente-del-cis-8-anos-manipulando-encuestas-beneficio-sanchez-21325060",
-"fecha": "2026-12-02T11:30+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Tezanos dimite como presidente del CIS",
-"url": "https://theobjective.com/espana/2026-12-02/tezanos-dimite/",
-"fecha": "2026-12-02T11:28+00:00"
-}
-]
-},
-{
 "medios": 9,
 "desde": "2026-11-29T22:00+00:00",
 "hasta": "2026-11-30T12:04+00:00",
 "temas": [],
 "comunes": [
-"cumplida",
 "mision",
+"cumplida",
 "abascal",
 "euforico",
 "sanchez",
+"hemos",
 "echado",
-"vox",
-"hemos"
+"vox"
 ],
 "titulares": [
 {
@@ -423,33 +549,37 @@
 },
 {
 "medios": 9,
-"desde": "2026-11-29T13:47+00:00",
-"hasta": "2026-12-02T07:24+00:00",
-"temas": [
-"empleo"
-],
+"desde": "2026-11-29T21:07+00:00",
+"hasta": "2026-12-02T13:59+00:00",
+"temas": [],
 "comunes": [
 "ultima",
 "hora",
 "elecciones",
-"generales",
 "directo",
-"resultados",
+"generales",
 "sanchez",
-"participacion"
+"resultados",
+"29n"
 ],
 "titulares": [
 {
 "medio": "20minutos",
-"titulo": "Elecciones generales 29N, en directo | Última hora de la participación y resultados",
-"url": "https://www.20minutos.es/nacional/elecciones-generales-2026-resultados-directo-escrutinio-voto-ganador-participacion-reacciones-ultima-hora-29n_7067135_6.html",
-"fecha": "2026-11-29T19:58+00:00"
+"titulo": "Última hora tras la dimisión de Sánchez y las elecciones generales, en directo | Otegi extiende al PNV y a Junts su convocatoria de Gernika contra el PP y Vox",
+"url": "https://www.20minutos.es/nacional/directo-politica-elecciones-negociaciones-pp-vox-dimision-pedro-sanchez-gestora-psoe-ultimas-noticias_7067914_6.html",
+"fecha": "2026-12-01T06:46+00:00"
 },
 {
 "medio": "ABC",
-"titulo": "Elecciones generales en España, en directo: datos de participación, votaciones, jornada electoral 19N y última hora de Feijóo, Sánchez, Abascal, Rufián, Colau y el resto de candidatos",
-"url": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
-"fecha": "2026-11-29T13:47+00:00"
+"titulo": "Resultados elecciones generales 29N en Andalucía, en directo: escrutinio y última hora en Sevilla, Málaga, Cádiz y el resto de provincias",
+"url": "https://www.abc.es/espana/andalucia/resultados-elecciones-generales-andalucia-directo-29N-20261129142805-dis.html",
+"fecha": "2026-11-29T21:07+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Sánchez da la cara ante su Ejecutiva del PSOE: sigue en directo las reacciones y la última hora",
+"url": "https://www.cope.es/actualidad/espana/al-minuto/sanchez-da-cara-ejecutiva-psoe-sigue-directo-reacciones-ultima-hora-20261130_3484848.html",
+"fecha": "2026-11-30T13:46+00:00"
 },
 {
 "medio": "El Español",
@@ -471,9 +601,9 @@
 },
 {
 "medio": "La Razón",
-"titulo": "Elecciones generales 29N en España, en directo: votaciones, participación, resultados y última hora",
-"url": "https://www.larazon.es/espana/elecciones-generales-29n-espana-directo-votaciones-participacion-resultados-ultima-hora_202611296b0b681ff6da642efefd6ee8.html",
-"fecha": "2026-11-29T14:00+00:00"
+"titulo": "Dimite Pedro Sánchez, en directo: reacciones y última hora de las elecciones generales del 29N",
+"url": "https://www.larazon.es/espana/resultados-elecciones-generales-29n-directo-gana-comicios-reacciones-ultima-hora_202611306b0d09ed50b7057c6d19e170.html",
+"fecha": "2026-11-30T16:40+00:00"
 },
 {
 "medio": "La Vanguardia",
@@ -482,87 +612,10 @@
 "fecha": "2026-11-30T15:30+00:00"
 },
 {
-"medio": "Libertad Digital",
-"titulo": "ESPECIAL ELECCIONES GENERALES 2026, EN DIRECTO | Sigue el escrutinio, resultados y la última hora",
-"url": "https://www.libertaddigital.com/espana/politica/2026-11-29/especial-elecciones-generales-2026-en-directo-sigue-el-escrutinio-resultados-y-la-ultima-hora-7499200/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-29T15:07+00:00"
-},
-{
 "medio": "OKdiario",
-"titulo": "Cómo van las Elecciones generales 29-N, en directo: últimas encuestas, como van la elecciones, resultado en tiempo real, primeros sondeos, datos de participación, quien va ganando las elecciones en España y a qué hora se conocen los resultados y última hora de Feijóo, Sánchez, Abascal, Rufián y Colau en vivo",
-"url": "https://okdiario.com/espana/elecciones-generales-29n-directo-como-van-elecciones-espana-ultima-hora-horario-colegios-electorales-donde-votar-que-hora-conocen-resultados-21297131",
-"fecha": "2026-11-29T13:55+00:00"
-}
-]
-},
-{
-"medios": 9,
-"desde": "2026-12-02T11:19+00:00",
-"hasta": "2026-12-02T11:52+00:00",
-"temas": [],
-"comunes": [
-"joyas",
-"zapatero",
-"juez",
-"cita",
-"febrero",
-"bolivia",
-"declarar"
-],
-"titulares": [
-{
-"medio": "COPE",
-"titulo": "El juez cita a declarar a Zapatero el 26 de febrero por las joyas halladas en su oficina",
-"url": "https://www.cope.es/actualidad/espana/noticias/juez-cita-declarar-zapatero-26-febrero-joyas-halladas-oficina-20261202_3486510.html",
-"fecha": "2026-12-02T11:43+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "El juez interrogará por segunda vez a Zapatero en febrero acerca de sus joyas y su intermediación ante el Gobierno de Bolivia",
-"url": "https://www.elespanol.com/espana/tribunales/20261202/juez-interrogara-segunda-vez-zapatero-febrero-acerca-joyas-intermediacion-gobierno-bolivia/1003744480536_0.html",
-"fecha": "2026-12-02T11:19+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "El juez Calama cita a declarar a Zapatero como investigado para que dé explicaciones sobre las joyas y sobre sus negocios en Bolivia",
-"url": "https://www.elmundo.es/espana/2026/12/02/6b0ffe9be9cf4af2608b457c.html",
-"fecha": "2026-12-02T11:52+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "El juez cita a declarar de nuevo a Zapatero en febrero por las joyas y los negocios en Bolivia",
-"url": "https://www.eldiario.es/politica/juez-cita-declarar-nuevo-zapatero-febrero-joyas-negocios-bolivia_1_13710688.html",
-"fecha": "2026-12-02T11:28+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "El juez cita a Zapatero el 26 de febrero por las joyas incautadas y cobros por gestiones en Bolivia",
-"url": "https://www.europapress.es/nacional/noticia-juez-cita-zapatero-26-febrero-joyas-incautadas-cobros-gestiones-bolivia-20261202122905.html",
-"fecha": "2026-12-02T11:29+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "El juez Calama cita a declarar a Zapatero el próximo 26 de febrero por las joyas halladas en su oficina",
-"url": "https://www.infolibre.es/politica/juez-calama-cita-declarar-zapatero-proximo-26-febrero-joyas-halladas-oficina_1_2241908.html",
-"fecha": "2026-12-02T11:28+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El juez cita a Zapatero el 26 de febrero por sus negocios en Bolivia y por las joyas",
-"url": "https://www.larazon.es/espana/juez-cita-zapatero-26-febrero-sus-negocios-bolivia-joyas_202612026b10003e5cb1082f89ba384f.html",
-"fecha": "2026-12-02T11:25+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El juez cita a Zapatero para que declare por las joyas guardadas en su caja fuerte",
-"url": "https://www.lavanguardia.com/politica/20261202/11698946/juez-cita-zapatero-declare-joyas-guardadas-caja-fuerte.html",
-"fecha": "2026-12-02T11:32+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El juez cita a declarar a Zapatero el 26 de febrero por las joyas en su oficina",
-"url": "https://theobjective.com/espana/tribunales/2026-12-02/juez-zapatero-joyas-2/",
-"fecha": "2026-12-02T11:21+00:00"
+"titulo": "Dimite Pedro Sánchez y resultados elecciones generales 29N, en directo: comicios, voto por correo, CERA, reacciones y última hora del PP, PSOE, Vox y Frente Amplio hoy",
+"url": "https://okdiario.com/espana/resultado-elecciones-generales-2026-directo-ganadores-pactos-escanos-del-pp-psoe-vox-frente-amplio-ultimas-noticias-hoy-vivo-online-21305365",
+"fecha": "2026-11-30T16:29+00:00"
 }
 ]
 },
@@ -572,8 +625,8 @@
 "hasta": "2026-12-02T11:50+00:00",
 "temas": [],
 "comunes": [
-"gestora",
 "armengol",
+"gestora",
 "presidir",
 "psoe",
 "francina",
@@ -633,168 +686,120 @@
 },
 {
 "medios": 7,
-"desde": "2026-11-29T13:17+00:00",
-"hasta": "2026-12-01T03:30+00:00",
-"temas": [],
-"comunes": [
-"municipio",
-"elecciones",
-"2026",
-"mapa",
-"consulta",
-"ganado",
-"generales",
-"resultados"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Mapa | Los resultados en tiempo real de las elecciones del 29N, municipio a municipio",
-"url": "https://www.abc.es/espana/mapa-resultados-tiempo-real-elecciones-29n-municipio-20261129210420-nt.html",
-"fecha": "2026-11-29T21:04+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Buscador de municipios: consulta aquí qué partido ha ganado en tu municipio en las elecciones generales del 29 de noviembre de 2026 en España",
-"url": "https://www.cope.es/actualidad/elecciones/noticias/buscador-municipios-consulta-partido-ganado-municipio-elecciones-generales-29-noviembre-2026-espana-20261129_3484588.html",
-"fecha": "2026-11-30T00:49+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Mapa | ¿Quién ha ganado las elecciones generales 2026? Consulta los resultados de tu municipio",
-"url": "https://www.eldebate.com/espana/20261129/mapa-quien-ganado-elecciones-generales-2026-consulta-resultados-municipio-cns_484028.html",
-"fecha": "2026-11-29T21:34+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "MAPA | Consulta los datos de participación en las elecciones de 2026 a las 14.00, municipio a municipio",
-"url": "https://www.eldiario.es/politica/mapa-consulta-datos-participacion-elecciones-2026-14-00-municipio-municipio_1_13700093.html",
-"fecha": "2026-11-29T13:17+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Resultados de las elecciones generales 2026 por municipios: consulta el mapa y quién gana en cada localidad",
-"url": "https://www.europapress.es/nacional/noticia-resultados-elecciones-generales-2026-municipios-consulta-mapa-quien-gana-cada-localidad-20261129211733.html",
-"fecha": "2026-11-29T20:17+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "¿Quién ha ganado en tu municipio?",
-"url": "https://www.lavanguardia.com/politica/20261129/11696405/ganado-municipio.html",
-"fecha": "2026-11-29T21:57+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Así queda el mapa de las elecciones generales 2026 en España: quién ha ganado en cada comunidad autónoma, provincia y municipio",
-"url": "https://okdiario.com/espana/asi-queda-mapa-elecciones-generales-2026-espana-quien-ganado-cada-comunidad-autonoma-provincia-municipio-21296335",
-"fecha": "2026-11-29T19:00+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-11-29T12:07+00:00",
-"hasta": "2026-11-29T14:02+00:00",
-"temas": [],
-"comunes": [
-"denuncia",
-"orden",
-"policial",
-"retirar",
-"toledo",
-"supuesta",
-"votos",
-"electoral"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "El PP denuncia ante la Junta Electoral Central una supuesta orden policial para retirar votos en dos colegios de Toledo",
-"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pp-denuncia-ante-junta-electoral-central-supuesta-20261129131715-nt.html",
-"fecha": "2026-11-29T12:33+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "El PP denuncia ante la JEC una \"supuesta\" orden policial para retirar votos en Toledo y exige explicaciones a Interior",
-"url": "https://www.elconfidencial.com/espana/2026-11-29/pp-jec-orden-policial-retirar-votos-toledo_4475023/",
-"fecha": "2026-11-29T12:37+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El PP denuncia a la Junta Electoral una «supuesta» orden policial para retirar votos de 5 mesas electorales de Toledo",
-"url": "https://www.eldebate.com/espana/20261129/pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-5-mesas-electorales-toledo_486401.html",
-"fecha": "2026-11-29T12:07+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "El PP denuncia ante la Junta Electoral una supuesta orden policial para retirar votos en cinco mesas de Toledo",
-"url": "https://www.europapress.es/nacional/noticia-pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-cinco-mesas-toledo-20261129133202.html",
-"fecha": "2026-11-29T12:32+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Alerta de pucherazo: el PP denuncia ante la JEC una supuesta orden policial para retirar votos en cinco mesas de Toledo",
-"url": "https://www.libertaddigital.com/espana/politica/2026-11-29/el-pp-denuncia-ante-la-jec-una-supuesta-orden-policial-para-retirar-votos-en-cinco-mesas-de-toledo-7499166/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-29T12:24+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "El PP denuncia ante la Junta Electoral una «supuesta» orden policial para retirar votos de cinco mesas de Toledo",
-"url": "https://okdiario.com/espana/pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-cinco-mesas-toledo-21299499",
-"fecha": "2026-11-29T14:02+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-11-29T12:04+00:00",
-"hasta": "2026-11-29T17:02+00:00",
+"desde": "2026-11-29T17:05+00:00",
+"hasta": "2026-11-29T22:05+00:00",
 "temas": [
-"empleo",
 "territorio"
 ],
 "comunes": [
-"imagenes",
-"jornada",
-"electoral",
-"politicos"
+"participacion",
+"puntos",
+"2023",
+"dispara",
+"record",
+"horas"
 ],
 "titulares": [
 {
+"medio": "20minutos",
+"titulo": "Se dispara la participación en Madrid, Cataluña y País Vasco con subidas de más de 16 puntos a las 18 h",
+"url": "https://www.20minutos.es/nacional/se-dispara-participacion-madrid-cataluna-pais-vasco-con-subidas-mas-16-puntos-las-18-h_7067268_0.html",
+"fecha": "2026-11-29T17:39+00:00"
+},
+{
 "medio": "El Debate",
-"titulo": "El 29-N, en imágenes: así han votado los principales líderes políticos en Galicia",
-"url": "https://www.eldebate.com/espana/galicia/20261129/29n-imagenes-asi-han-votado-principales-lideres-politicos-galicia_486406.html",
-"fecha": "2026-11-29T15:31+00:00"
+"titulo": "La participación se dispara en Galicia: el 68,21 % del electorado ya ha votado, 12,25 puntos por encima de 2023",
+"url": "https://www.eldebate.com/espana/galicia/20261129/participacion-dispara-galicia-6820-electorado-votado-1225-puntos-encima-2023_486489.html",
+"fecha": "2026-11-29T18:02+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Participación histórica a las 18 horas: se dispara al 68%, la más alta en Democracia y 15 puntos más que en 2023",
+"url": "https://www.elespanol.com/espana/politica/20261129/participacion-historica-horas-dispara-alta-democracia-puntos/1003744476878_0.html",
+"fecha": "2026-11-29T17:16+00:00"
 },
 {
 "medio": "elDiario.es",
-"titulo": "FOTOS | La jornada de elecciones generales, en imágenes",
-"url": "https://www.eldiario.es/politica/fotos-jornada-elecciones-generales-imagenes_3_13702337.html",
-"fecha": "2026-11-29T12:04+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Las mejores imágenes de las elecciones generales del 29N",
-"url": "https://www.larazon.es/espana/mejores-imagenes-elecciones-generales-29n_202611296b0c3ea6ff6fec29219dfddc.html",
-"fecha": "2026-11-29T15:03+00:00"
+"titulo": "La participación en las elecciones se dispara hasta un récord histórico del 68% a las 18 horas, 15 puntos más que en 2023",
+"url": "https://www.eldiario.es/politica/participacion-elecciones-dispara-record-historico-68-18-00-horas-15-puntos-2023_1_13702947.html",
+"fecha": "2026-11-29T17:05+00:00"
 },
 {
 "medio": "La Vanguardia",
-"titulo": "Las imágenes de la jornada electoral",
-"url": "https://www.lavanguardia.com/politica/elecciones/20261129/11696267/imagenes-jornada-electoral.html",
-"fecha": "2026-11-29T12:35+00:00"
+"titulo": "La participación escala hasta el 79%, 12 puntos más que en las elecciones del 2023",
+"url": "https://www.lavanguardia.com/politica/20261129/11696327/participacion-escala-68-18h.html",
+"fecha": "2026-11-29T17:06+00:00"
 },
 {
 "medio": "Libertad Digital",
-"titulo": "Así han votado los principales líderes políticos en la jornada electoral del 29-N",
-"url": "https://www.libertaddigital.com/espana/politica/2026-11-29/todos-los-politicos-votando-7499218/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-29T17:02+00:00"
+"titulo": "Participación récord: se dispara hasta el 67,7 por ciento a las 18 horas, 15 puntos más que en 2023",
+"url": "https://www.libertaddigital.com/espana/2026-11-29/segundo-avance-de-participacion-del-29-n-67-71-por-ciento-mas-de-15-puntos-a-las-18-00-horas-respecto-a-2023-7499233/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-29T17:20+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Récord histórico de participación a las 18:00 h: el 68,15% del censo ya ha votado, 15 puntos más que en 2023",
+"url": "https://okdiario.com/espana/participacion-historica-1800-h-6771-del-censo-ya-votado-21300669",
+"fecha": "2026-11-29T17:05+00:00"
+}
+]
+},
+{
+"medios": 7,
+"desde": "2026-11-29T21:03+00:00",
+"hasta": "2026-12-02T15:52+00:00",
+"temas": [
+"territorio"
+],
+"comunes": [
+"vasco",
+"pais",
+"bildu",
+"pnv",
+"gana"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Bildu dobla en escaños al PNV, que pierde el grupo en el Congreso al 90% en el País Vasco",
+"url": "https://www.abc.es/espana/pais-vasco/bildu-dobla-escanos-pnv-pierde-grupo-congreso-20261129213306-nt.html",
+"fecha": "2026-11-29T21:03+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "El mapa político vasco",
+"url": "https://www.cope.es/actualidad/linea-editorial/audios/mapa-politico-vasco-20261201_3486128.html",
+"fecha": "2026-12-01T18:02+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Bildu arrasa al PNV y encarrila su asalto al Gobierno Vasco",
+"url": "https://www.eldebate.com/espana/20261129/bildu-arrasa-pnv-encarrila-asalto-gobierno-vasco_486547.html",
+"fecha": "2026-11-29T21:07+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Las elecciones en el País Vasco en 8 claves: Del auge de Bildu a la pujanza del PP entre las rentas altas",
+"url": "https://www.lavanguardia.com/local/paisvasco/20261202/11698974/elecciones-pais-vasco-8-claves-auge-bildu-pujanza-pp-rentas-altas.html",
+"fecha": "2026-12-02T12:23+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El PSOE gana en escaños el País Vasco y el PNV se da un batacazo histórico y saca su peor resultado",
+"url": "https://www.libertaddigital.com/espana/2026-11-30/el-psoe-gana-en-escanos-el-pais-vasco-y-el-pnv-se-da-un-batacazo-historico-y-saca-el-peor-resultado-de-su-historia-7499377/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-29T23:02+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Bildu gana en Guipúzcoa y el PP mantiene sus dos diputados en el País Vasco, pero Jon Echeverría no logra escaño",
+"url": "https://okdiario.com/espana/bildu-gana-guipuzcoa-pp-mantiene-sus-dos-diputados-pais-vasco-pero-jon-echeverria-no-logra-escano-21301546",
+"fecha": "2026-11-29T21:58+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "La jornada electoral del 29-N: los políticos españoles acuden a las urnas, en imágenes",
-"url": "https://theobjective.com/galerias/espana/politica/2026-11-29/candidatos-portavoces-presidencia-votan-gobierno-espana/",
-"fecha": "2026-11-29T13:14+00:00"
+"titulo": "EH Bildu aprovecha el hundimiento del PNV y gana en votos las elecciones en el País Vasco",
+"url": "https://theobjective.com/espana/pais-vasco/2026-11-29/eh-bildu-hundimiento-pnv-elecciones-pais-vasco/",
+"fecha": "2026-11-29T21:07+00:00"
 }
 ]
 },
@@ -806,8 +811,8 @@
 "defensa"
 ],
 "comunes": [
-"sanchez",
 "trump",
+"sanchez",
 "celebra",
 "derrota",
 "trabajo",
@@ -856,15 +861,69 @@
 },
 {
 "medios": 6,
+"desde": "2026-11-29T19:00+00:00",
+"hasta": "2026-11-30T00:49+00:00",
+"temas": [],
+"comunes": [
+"2026",
+"elecciones",
+"generales",
+"ganado",
+"mapa",
+"cada",
+"municipio",
+"espana"
+],
+"titulares": [
+{
+"medio": "COPE",
+"titulo": "Buscador de municipios: consulta aquí qué partido ha ganado en tu municipio en las elecciones generales del 29 de noviembre de 2026 en España",
+"url": "https://www.cope.es/actualidad/elecciones/noticias/buscador-municipios-consulta-partido-ganado-municipio-elecciones-generales-29-noviembre-2026-espana-20261129_3484588.html",
+"fecha": "2026-11-30T00:49+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Mapa | ¿Quién ha ganado las elecciones generales 2026? Consulta los resultados de tu municipio",
+"url": "https://www.eldebate.com/espana/20261129/mapa-quien-ganado-elecciones-generales-2026-consulta-resultados-municipio-cns_484028.html",
+"fecha": "2026-11-29T21:34+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "¿Qué candidato ha ganado en tu provincia?: los resultados de las elecciones generales del 29-N en 2026",
+"url": "https://www.elespanol.com/espana/20261129/candidato-ganado-provincia-resultados-elecciones-generales/1003744477179_0.html",
+"fecha": "2026-11-29T22:29+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El mapa de la España de cada partido en las elecciones de 2026",
+"url": "https://www.eldiario.es/politica/mapa-espana-partido-elecciones-2026_1_13695867.html",
+"fecha": "2026-11-29T19:23+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Resultados de las elecciones generales 2026 por municipios: consulta el mapa y quién gana en cada localidad",
+"url": "https://www.europapress.es/nacional/noticia-resultados-elecciones-generales-2026-municipios-consulta-mapa-quien-gana-cada-localidad-20261129211733.html",
+"fecha": "2026-11-29T20:17+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Así queda el mapa de las elecciones generales 2026 en España: quién ha ganado en cada comunidad autónoma, provincia y municipio",
+"url": "https://okdiario.com/espana/asi-queda-mapa-elecciones-generales-2026-espana-quien-ganado-cada-comunidad-autonoma-provincia-municipio-21296335",
+"fecha": "2026-11-29T19:00+00:00"
+}
+]
+},
+{
+"medios": 6,
 "desde": "2026-11-30T11:24+00:00",
 "hasta": "2026-11-30T13:06+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
 "dimision",
+"sanchez",
 "pasa",
-"respeto",
 "feijoo",
+"respeto",
 "pagina",
 "espana",
 "pide"
@@ -966,57 +1025,6 @@
 },
 {
 "medios": 6,
-"desde": "2026-11-30T02:00+00:00",
-"hasta": "2026-11-30T21:51+00:00",
-"temas": [],
-"comunes": [
-"gonzalez",
-"felipe",
-"sanchez",
-"coherente",
-"dimision"
-],
-"titulares": [
-{
-"medio": "El Mundo",
-"titulo": "Felipe González cataloga de \"lógica y coherente\" la dimisión de Pedro Sánchez y habla de la necesidad de \"desbunkerizar el partido\"",
-"url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0de12b21efa036388b45a7.html",
-"fecha": "2026-11-30T21:31+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Felipe González cree que la dimisión de Sánchez es \"lógica y coherente\" y pide \"salir del búnker\"",
-"url": "https://www.eldiario.es/politica/felipe-gonzalez-describe-dimision-sanchez-logica-coherente-pide-salir-bunker_1_13706757.html",
-"fecha": "2026-11-30T20:47+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "La movilización más alta desde el triunfo de Felipe González",
-"url": "https://www.larazon.es/espana/movilizacion-mas-alta-triunfo-felipe-gonzalez_202611306b0cc15350b7057c6d19c108.html",
-"fecha": "2026-11-30T02:00+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Felipe González califica de \"coherente\" el adiós de Pedro Sánchez tras el revés electoral",
-"url": "https://www.libertaddigital.com/espana/politica/2026-11-30/felipe-gonzalez-califica-de-coherente-el-adios-de-pedro-sanchez-tras-el-reves-electoral-7500032/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-30T20:20+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Felipe González urge «desbunkerizar» al PSOE tras la dimisión de Sánchez",
-"url": "https://okdiario.com/espana/felipe-gonzalez-urge-desbunkerizar-psoe-dimision-sanchez-21312714",
-"fecha": "2026-11-30T21:51+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Felipe González ve «coherente» la dimisión de Sánchez tras la derrota electoral",
-"url": "https://theobjective.com/espana/politica/2026-11-30/felipe-gonzalez-coherente-dimision-sanchez/",
-"fecha": "2026-11-30T19:05+00:00"
-}
-]
-},
-{
-"medios": 6,
 "desde": "2026-11-29T23:23+00:00",
 "hasta": "2026-12-01T03:25+00:00",
 "temas": [],
@@ -1026,8 +1034,8 @@
 "absoluta",
 "quintos",
 "tres",
-"revalida",
 "queda",
+"revalida",
 "vox"
 ],
 "titulares": [
@@ -1071,111 +1079,6 @@
 },
 {
 "medios": 6,
-"desde": "2026-11-29T13:00+00:00",
-"hasta": "2026-12-01T08:16+00:00",
-"temas": [],
-"comunes": [
-"mayoria",
-"absoluta",
-"cuantos",
-"escanos",
-"elecciones",
-"generales"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Cuántos escaños se necesitan para lograr la mayoría absoluta en el Congreso de los diputados",
-"url": "https://www.20minutos.es/nacional/cuantos-escanos-necesitan-mayoria-absoluta-congreso-diputados_5149413_0.html",
-"fecha": "2026-11-29T13:00+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "El PP rozaría la mayoría absoluta en Toledo con los resultados de las generales",
-"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pp-rozaria-mayoria-absoluta-toledo-resultados-generales-20261130070019-nt.html",
-"fecha": "2026-12-01T08:16+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "¿Cuántos escaños son necesarios para lograr la mayoría absoluta en las elecciones generales?",
-"url": "https://www.elconfidencial.com/espana/2026-11-29/ganador-elecciones-numero-escanos-mayoria-absoluta-1qrt_4475266/",
-"fecha": "2026-11-29T21:20+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El PP refuerza su mayoría absoluta en el Senado",
-"url": "https://www.eldebate.com/espana/20261130/pp-refuerza-mayoria-absoluta-senado_486494.html",
-"fecha": "2026-11-29T23:14+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "¿Cuántos diputados hacen falta para la mayoría absoluta en el Congreso tras las elecciones del 29N?",
-"url": "https://www.larazon.es/espana/cuantos-diputados-hacen-falta-mayoria-absoluta-congreso-elecciones-29n_202611296b0c8ca5ff6fec29219e2fe5.html",
-"fecha": "2026-11-29T20:35+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Elecciones generales en España: ¿Cuántos escaños se necesitan para obtener la mayoría absoluta?",
-"url": "https://okdiario.com/espana/elecciones-generales-espana-cuantos-escanos-necesitan-obtener-mayoria-absoluta-21260490",
-"fecha": "2026-11-29T19:00+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-11-29T21:03+00:00",
-"hasta": "2026-12-01T18:02+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"vasco",
-"bildu",
-"pnv",
-"pais",
-"gana"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Bildu dobla en escaños al PNV, que pierde el grupo en el Congreso al 90% en el País Vasco",
-"url": "https://www.abc.es/espana/pais-vasco/bildu-dobla-escanos-pnv-pierde-grupo-congreso-20261129213306-nt.html",
-"fecha": "2026-11-29T21:03+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "El mapa político vasco",
-"url": "https://www.cope.es/actualidad/linea-editorial/audios/mapa-politico-vasco-20261201_3486128.html",
-"fecha": "2026-12-01T18:02+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Bildu arrasa al PNV y encarrila su asalto al Gobierno Vasco",
-"url": "https://www.eldebate.com/espana/20261129/bildu-arrasa-pnv-encarrila-asalto-gobierno-vasco_486547.html",
-"fecha": "2026-11-29T21:07+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El PSOE gana en escaños el País Vasco y el PNV se da un batacazo histórico y saca su peor resultado",
-"url": "https://www.libertaddigital.com/espana/2026-11-30/el-psoe-gana-en-escanos-el-pais-vasco-y-el-pnv-se-da-un-batacazo-historico-y-saca-el-peor-resultado-de-su-historia-7499377/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-29T23:02+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Bildu gana en Guipúzcoa y el PP mantiene sus dos diputados en el País Vasco, pero Jon Echeverría no logra escaño",
-"url": "https://okdiario.com/espana/bildu-gana-guipuzcoa-pp-mantiene-sus-dos-diputados-pais-vasco-pero-jon-echeverria-no-logra-escano-21301546",
-"fecha": "2026-11-29T21:58+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "EH Bildu aprovecha el hundimiento del PNV y gana en votos las elecciones en el País Vasco",
-"url": "https://theobjective.com/espana/pais-vasco/2026-11-29/eh-bildu-hundimiento-pnv-elecciones-pais-vasco/",
-"fecha": "2026-11-29T21:07+00:00"
-}
-]
-},
-{
-"medios": 6,
 "desde": "2026-12-01T08:42+00:00",
 "hasta": "2026-12-02T11:02+00:00",
 "temas": [
@@ -1183,12 +1086,12 @@
 "defensa"
 ],
 "comunes": [
-"ceuta",
-"denegado",
 "asilo",
-"400",
-"policia",
+"denegado",
+"ceuta",
 "agentes",
+"policia",
+"400",
 "migrantes"
 ],
 "titulares": [
@@ -1227,6 +1130,113 @@
 "titulo": "Unos 400 agentes de la Policía buscan en Ceuta a inmigrantes con asilo denegado",
 "url": "https://theobjective.com/espana/2026-12-01/400-agentes-policia-nacional-ceuta-inmigrantes/",
 "fecha": "2026-12-01T08:42+00:00"
+}
+]
+},
+{
+"medios": 6,
+"desde": "2026-12-01T16:12+00:00",
+"hasta": "2026-12-02T15:38+00:00",
+"temas": [
+"inmigracion",
+"territorio"
+],
+"comunes": [
+"canarias",
+"cayuco",
+"dirigia",
+"muertos",
+"200",
+"senegal"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "El vuelco de un cayuco con destino Canarias en aguas de Mauritania podría dejar un balance de más de 220 muertos",
+"url": "https://www.abc.es/espana/canarias/100-muertos-aguas-mauritania-naufragar-cayuco-iba-20261201171055-nt.html",
+"fecha": "2026-12-01T21:36+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Al menos 100 personas mueren en Mauritania al naufragar un cayuco que se dirigía a Canarias",
+"url": "https://www.eldebate.com/espana/20261201/menos-100-personas-mueren-mauritania-naufragar-cayuco-dirigia-canarias_487447.html",
+"fecha": "2026-12-01T16:45+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Mueren más de 200 personas en el naufragio de un cayuco que partió desde Senegal",
+"url": "https://www.infolibre.es/economia-y-sociedad/mueren-200-personas-naufragio-cayuco-partio-senegal_1_2241894.html",
+"fecha": "2026-12-02T07:36+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Al menos cien migrantes muertos tras naufragar un cayuco que se dirigía a Canarias",
+"url": "https://www.lavanguardia.com/politica/20261201/11698278/cien-migrantes-muertos-naufragar-cayuco-dirigia-canarias.html",
+"fecha": "2026-12-01T16:12+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Más de 200 muertos al hundirse un cayuco que se dirigía a Canarias desde Senegal",
+"url": "https://www.libertaddigital.com/canarias/2026-12-01/mas-de-200-muertos-al-hundirse-un-cayuco-que-se-dirigia-a-canarias-desde-senegal-7500516/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-01T17:12+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Senegal cifra en más de 200 los muertos en un naufragio que se dirigía a Canarias",
+"url": "https://theobjective.com/internacional/2026-12-02/senegal-200-muertos-naufragio-dirigia-canarias/",
+"fecha": "2026-12-02T15:38+00:00"
+}
+]
+},
+{
+"medios": 6,
+"desde": "2026-12-02T12:35+00:00",
+"hasta": "2026-12-02T16:02+00:00",
+"temas": [],
+"comunes": [
+"uco",
+"sanchez",
+"investigar",
+"cloacas",
+"pide",
+"psoe"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Moncloa guarda silencio ante la petición de la UCO de investigar a Sánchez por las cloacas y el PSOE muestra \"absoluta tranquilidad\"",
+"url": "https://www.20minutos.es/nacional/psoe-absolutamente-tranquilo-tras-informe-uco-sobre-sanchez-caso-leire_7068740_0.html",
+"fecha": "2026-12-02T13:42+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "La UCO pide investigar a Pedro Sánchez por su \"papel relevante en la organización criminal\" de las cloacas de Ferraz: sigue en directo la última hora",
+"url": "https://www.cope.es/actualidad/espana/al-minuto/uco-pide-investigar-pedro-sanchez-papel-relevante-organizacion-criminal-cloacas-ferraz-sigue-directo-ultima-hora-20261202_3486661.html",
+"fecha": "2026-12-02T16:02+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE",
+"url": "https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html",
+"fecha": "2026-12-02T12:57+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "La UCO aúna hasta 22 secuencias de hechos que ponen de manifiesto el papel de Sánchez en las cloacas del PSOE",
+"url": "https://www.elespanol.com/espana/20261202/uco-auna-secuencias-hechos-ponen-manifiesto-papel-sanchez-cloacas-psoe/1003744480976_0.html",
+"fecha": "2026-12-02T13:59+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La UCO pide investigar la relación de Pedro Sánchez con la trama del 'caso Leire'",
+"url": "https://www.infolibre.es/politica/uco-pide-investigar-relacion-pedro-sanchez-trama-caso-leire_1_2241916.html",
+"fecha": "2026-12-02T12:35+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "La UCO pide a Pedraz investigar a Sánchez como beneficiario de las cloacas del PSOE",
+"url": "https://www.libertaddigital.com/espana/2026-12-02/la-uco-pide-a-pedraz-investgar-a-sanchez-como-benficiario-de-las-cloacas-del-psoe-7500929/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-02T12:59+00:00"
 }
 ]
 },
@@ -1278,52 +1288,6 @@
 },
 {
 "medios": 5,
-"desde": "2026-11-29T15:04+00:00",
-"hasta": "2026-11-29T21:34+00:00",
-"temas": [],
-"comunes": [
-"urda",
-"ferroviaria",
-"tragedia",
-"mes",
-"despues",
-"psoe"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El PSOE pierde hasta seis puntos en Adamuz y Urda mientras el PP gana en los dos pueblos marcados por la tragedia ferroviaria",
-"url": "https://www.20minutos.es/nacional/psoe-pierde-hasta-seis-puntos-adamuz-urda-mientras-pp-gana-los-dos-pueblos-marcados-por-tragedia-ferroviaria_7067326_0.html",
-"fecha": "2026-11-29T21:34+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "El PP revalida victoria en Urda un mes después de la tragedia ferroviaria: «No se puede olvidar»",
-"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/pp-gana-urda-mes-despues-tragedia-ferroviaria-20261129220043-nt.html",
-"fecha": "2026-11-29T21:00+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Vox arrebata un escaño a Page, que paga la pésima gestión de Sánchez en la tragedia ferroviaria de Urda",
-"url": "https://www.larazon.es/espana/vox-arrebata-escano-page-que-paga-pesima-gestion-sanchez-tragedia-ferroviaria-urda_202611296b0c93c2f6da642efefe1045.html",
-"fecha": "2026-11-29T21:06+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Urda dispara su participación un mes después de la tragedia ferroviaria y alcanza el 53,92%",
-"url": "https://okdiario.com/espana/urda-dispara-participacion-mes-despues-tragedia-ferroviaria-alcanza-5392-21299791",
-"fecha": "2026-11-29T15:04+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El PP amplía su ventaja sobre el PSOE en Urda un mes después de la tragedia ferroviaria",
-"url": "https://theobjective.com/espana/politica/2026-11-29/pp-amplia-ventaja-psoe-urda-tragedia-ferroviaria/",
-"fecha": "2026-11-29T21:20+00:00"
-}
-]
-},
-{
-"medios": 5,
 "desde": "2026-11-29T18:53+00:00",
 "hasta": "2026-11-30T11:54+00:00",
 "temas": [],
@@ -1333,8 +1297,8 @@
 "frente",
 "denuncia",
 "amplio",
-"hacer",
-"propaganda"
+"propaganda",
+"hacer"
 ],
 "titulares": [
 {
@@ -1376,13 +1340,13 @@
 "temas": [],
 "comunes": [
 "psoe",
-"sanchez",
-"dimite",
-"acta",
 "recogera",
+"sanchez",
+"acta",
+"dimite",
 "gestora",
-"general",
-"secretario"
+"secretario",
+"general"
 ],
 "titulares": [
 {
@@ -1419,19 +1383,159 @@
 },
 {
 "medios": 5,
+"desde": "2026-11-30T19:05+00:00",
+"hasta": "2026-11-30T21:51+00:00",
+"temas": [],
+"comunes": [
+"felipe",
+"gonzalez",
+"sanchez",
+"dimision",
+"coherente",
+"electoral",
+"pedro",
+"logica"
+],
+"titulares": [
+{
+"medio": "El Mundo",
+"titulo": "Felipe González cataloga de \"lógica y coherente\" la dimisión de Pedro Sánchez y habla de la necesidad de \"desbunkerizar el partido\"",
+"url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0de12b21efa036388b45a7.html",
+"fecha": "2026-11-30T21:31+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Felipe González cree que la dimisión de Sánchez es \"lógica y coherente\" y pide \"salir del búnker\"",
+"url": "https://www.eldiario.es/politica/felipe-gonzalez-describe-dimision-sanchez-logica-coherente-pide-salir-bunker_1_13706757.html",
+"fecha": "2026-11-30T20:47+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Felipe González califica de \"coherente\" el adiós de Pedro Sánchez tras el revés electoral",
+"url": "https://www.libertaddigital.com/espana/politica/2026-11-30/felipe-gonzalez-califica-de-coherente-el-adios-de-pedro-sanchez-tras-el-reves-electoral-7500032/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-11-30T20:20+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Felipe González urge «desbunkerizar» al PSOE tras la dimisión de Sánchez",
+"url": "https://okdiario.com/espana/felipe-gonzalez-urge-desbunkerizar-psoe-dimision-sanchez-21312714",
+"fecha": "2026-11-30T21:51+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Felipe González ve «coherente» la dimisión de Sánchez tras la derrota electoral",
+"url": "https://theobjective.com/espana/politica/2026-11-30/felipe-gonzalez-coherente-dimision-sanchez/",
+"fecha": "2026-11-30T19:05+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-11-29T19:23+00:00",
+"hasta": "2026-12-01T03:30+00:00",
+"temas": [],
+"comunes": [
+"municipio",
+"elecciones",
+"2026",
+"generales",
+"izquierda",
+"resultados"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Mapa | Los resultados en tiempo real de las elecciones del 29N, municipio a municipio",
+"url": "https://www.abc.es/espana/mapa-resultados-tiempo-real-elecciones-29n-municipio-20261129210420-nt.html",
+"fecha": "2026-11-29T21:04+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El municipio de León donde la izquierda no ha conseguido ni un solo voto",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261201/municipio-leon-donde-izquierda-no-conseguido-solo-voto_486936.html",
+"fecha": "2026-12-01T03:30+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "El municipio donde ha arrasado Vox en las elecciones generales de 2026: 74 nacionalidades en sus casi 30.000 habitantes",
+"url": "https://www.elespanol.com/espana/20261130/pueblo-arrasado-vox-elecciones-generales-nacionalidades-habitantes/1003744477478_0.html",
+"fecha": "2026-11-30T13:54+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "De izquierda o derecha: los resultados de las elecciones generales 2026 por bloques, municipio a municipio",
+"url": "https://www.eldiario.es/politica/izquierda-derecha-resultados-elecciones-generales-2026-bloques-municipio-municipio_1_13695820.html",
+"fecha": "2026-11-29T19:23+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "¿Quién ha ganado en tu municipio?",
+"url": "https://www.lavanguardia.com/politica/20261129/11696405/ganado-municipio.html",
+"fecha": "2026-11-29T21:57+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-11-29T19:00+00:00",
+"hasta": "2026-12-01T08:16+00:00",
+"temas": [],
+"comunes": [
+"absoluta",
+"mayoria",
+"generales",
+"elecciones",
+"cuantos",
+"escanos"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "El PP rozaría la mayoría absoluta en Toledo con los resultados de las generales",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pp-rozaria-mayoria-absoluta-toledo-resultados-generales-20261130070019-nt.html",
+"fecha": "2026-12-01T08:16+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "¿Cuántos escaños son necesarios para lograr la mayoría absoluta en las elecciones generales?",
+"url": "https://www.elconfidencial.com/espana/2026-11-29/ganador-elecciones-numero-escanos-mayoria-absoluta-1qrt_4475266/",
+"fecha": "2026-11-29T21:20+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El PP refuerza su mayoría absoluta en el Senado",
+"url": "https://www.eldebate.com/espana/20261130/pp-refuerza-mayoria-absoluta-senado_486494.html",
+"fecha": "2026-11-29T23:14+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "¿Cuántos diputados hacen falta para la mayoría absoluta en el Congreso tras las elecciones del 29N?",
+"url": "https://www.larazon.es/espana/cuantos-diputados-hacen-falta-mayoria-absoluta-congreso-elecciones-29n_202611296b0c8ca5ff6fec29219e2fe5.html",
+"fecha": "2026-11-29T20:35+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Elecciones generales en España: ¿Cuántos escaños se necesitan para obtener la mayoría absoluta?",
+"url": "https://okdiario.com/espana/elecciones-generales-espana-cuantos-escanos-necesitan-obtener-mayoria-absoluta-21260490",
+"fecha": "2026-11-29T19:00+00:00"
+}
+]
+},
+{
+"medios": 5,
 "desde": "2026-12-01T06:03+00:00",
 "hasta": "2026-12-01T08:24+00:00",
 "temas": [
 "energia"
 ],
 "comunes": [
+"agentes",
 "madrid",
 "barcelona",
-"agentes",
 "macrooperacion",
+"civil",
 "mossos",
 "guardia",
-"civil",
 "narcotrafico"
 ],
 "titulares": [
@@ -1523,12 +1627,12 @@
 "hasta": "2026-12-02T03:30+00:00",
 "temas": [],
 "comunes": [
-"elegir",
 "sucesor",
+"elegir",
 "sanchez",
 "psoe",
-"despues",
 "mayo",
+"despues",
 "lopez",
 "oscar"
 ],
@@ -1566,46 +1670,190 @@
 ]
 },
 {
-"medios": 4,
-"desde": "2026-11-29T13:10+00:00",
-"hasta": "2026-11-29T17:55+00:00",
-"temas": [
-"sanidad"
-],
+"medios": 5,
+"desde": "2026-12-01T08:47+00:00",
+"hasta": "2026-12-02T09:05+00:00",
+"temas": [],
 "comunes": [
-"cabina",
-"caerle",
-"mujer",
-"electoral",
-"cabra",
-"herida",
-"votaba",
-"votar"
+"policia",
+"local",
+"mijas",
+"civil",
+"guardia",
+"registra",
+"sede",
+"jefe"
 ],
 "titulares": [
 {
 "medio": "ABC",
-"titulo": "Evacuada al hospital una mujer en Cabra tras caerle encima una cabina electoral cuando iba a votar",
-"url": "https://www.abc.es/espana/andalucia/cordoba/evacuada-hospital-mujer-cabra-tras-caerle-encima-20261129125140-nts.html",
-"fecha": "2026-11-29T15:11+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Mueren dos personas que acudían a votar y una mujer resulta herida al caerle una cabina en Cabra (Córdoba)",
-"url": "https://www.elconfidencial.com/espana/2026-11-29/mujer-herida-cabina-electoral-cabra-1tna-1tps_4475071/",
-"fecha": "2026-11-29T15:22+00:00"
+"titulo": "La Guardia civil registra la sede de la Policía Local de Mijas",
+"url": "https://www.abc.es/espana/andalucia/malaga/guardia-civil-registra-sede-policia-local-mijas-20261201092844-nts.html",
+"fecha": "2026-12-01T08:47+00:00"
 },
 {
 "medio": "El Debate",
-"titulo": "Herida una mujer en Cabra tras caerle una cabina electoral mientras votaba",
-"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/provincia/20261129/herida-mujer-cabra-caerle-cabina-electoral-mientras-votaba_486418.html",
-"fecha": "2026-11-29T13:10+00:00"
+"titulo": "La redada en la Policía Local de Mijas investiga retiradas masivas e irregulares de coches con la grúa",
+"url": "https://www.eldebate.com/espana/andalucia/malaga/20261202/redada-policia-local-mijas-investigan-retiradas-irregulares-coches-grua_487570.html",
+"fecha": "2026-12-02T09:05+00:00"
 },
 {
 "medio": "La Vanguardia",
-"titulo": "Herida una mujer en Córdoba tras caerle una cabina electoral mientras votaba",
-"url": "https://www.lavanguardia.com/local/andalucia/20261129/11696353/herida-mujer-cordoba-caerle-cabina-electoral-votaba.html",
-"fecha": "2026-11-29T17:55+00:00"
+"titulo": "La Guardia Civil registra la sede de la Policía Local de Mijas y varias empresas",
+"url": "https://www.lavanguardia.com/politica/20261201/11698058/guardia-civil-registra-sede-policia-local-mijas-empresas.html",
+"fecha": "2026-12-01T12:04+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Detenido el jefe de la Policía Local de Mijas por presuntas irregularidades en contratos públicos",
+"url": "https://www.libertaddigital.com/andalucia/2026-12-01/detenido-el-jefe-de-la-policia-local-de-mijas-por-presuntas-irregularidades-en-contratos-publicos-7500485/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-01T16:26+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La Guardia Civil detiene al jefe de la Policía Local de Mijas (Málaga)",
+"url": "https://okdiario.com/andalucia/guardia-civil-detiene-jefe-policia-local-mijas-malaga-21318366",
+"fecha": "2026-12-01T15:56+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-12-02T13:17+00:00",
+"hasta": "2026-12-02T15:27+00:00",
+"temas": [
+"territorio"
+],
+"comunes": [
+"habra",
+"amnistia",
+"uco",
+"sanchez",
+"avisa",
+"informe",
+"indulto",
+"adelanto"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "El PP avisa a Sánchez tras la petición de investigación de la UCO: «No habrá amnistía»",
+"url": "https://www.abc.es/espana/pp-avisa-sanchez-tras-peticion-investigacion-uco-20261202143632-nt.html",
+"fecha": "2026-12-02T15:27+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "El PP: \"El informe de la UCO tal vez explique el adelanto electoral. Sánchez responderá de lo hecho y no habrá amnistía\"",
+"url": "https://www.elespanol.com/espana/politica/20261202/tellado-informe-uco-vez-explique-adelanto-electoral-sanchez-respondera-hecho-no-amnistia/1003744480975_0.html",
+"fecha": "2026-12-02T13:41+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez",
+"url": "https://www.elmundo.es/espana/2026/12/02/6b1023f0fdddff2d188b45b5.html",
+"fecha": "2026-12-02T14:05+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El PP avisa a Sánchez tras el informe de la UCO por el caso Leire: “No habrá amnistía”",
+"url": "https://www.lavanguardia.com/politica/20261202/11699112/pp-avisa-sanchez-informe-uco-caso-leire-habra-amnistia.html",
+"fecha": "2026-12-02T13:17+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El PP avisa a Sánchez tras implicarle la UCO en la organización criminal de las cloacas: «No habrá indulto ni amnistía»",
+"url": "https://okdiario.com/espana/pp-implicar-uco-sanchez-organizacion-criminal-cloacas-no-habra-indulto-ni-amnistia-21326660",
+"fecha": "2026-12-02T13:28+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-12-02T14:35+00:00",
+"hasta": "2026-12-02T15:27+00:00",
+"temas": [
+"justicia"
+],
+"comunes": [
+"bolanos",
+"leire",
+"diga",
+"uco",
+"dolset",
+"sanchez",
+"aseguro",
+"haz"
+],
+"titulares": [
+{
+"medio": "El Español",
+"titulo": "La UCO apunta al ministro de Justicia: \"El presidente le dijo a Bolaños: 'haz lo que te diga Leire'\", aseguró Dolset",
+"url": "https://www.elespanol.com/espana/tribunales/20261202/uco-apunta-ministro-justicia-presidente-dijo-bolanos-haz-diga-leire-aseguro-dolset/1003744481005_0.html",
+"fecha": "2026-12-02T14:35+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La UCO cree que Bolaños pudo participar en \"acciones\" del 'caso Leire' porque un imputado dijo que Sánchez se lo ordenó",
+"url": "https://www.europapress.es/nacional/noticia-uco-cree-bolanos-pudo-participar-acciones-caso-leire-porque-imputado-dijo-sanchez-ordeno-20261202162701.html",
+"fecha": "2026-12-02T15:27+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "La UCO señala una conversación de Dolset con instrucciones de Sánchez a Bolaños: \"Lo que te diga Leire lo ejecutáis\"",
+"url": "https://www.libertaddigital.com/espana/2026-12-02/la-uco-senala-una-conversacion-que-refleja-a-las-instrucciones-de-pedro-sanchez-a-bolanos-haz-lo-que-te-diga-leire-7500994/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-02T14:43+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La UCO también rescata audios que sitúan a Bolaños a las órdenes de Leire Díez en la cloaca: «Haz lo que te diga»",
+"url": "https://okdiario.com/espana/uco-tambien-rescata-audios-que-situan-bolanos-ordenes-leire-diez-cloaca-haz-lo-que-te-diga-21327541",
+"fecha": "2026-12-02T15:21+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Dolset aseguró en una reunión que Sánchez ordenó a Bolaños hacer «lo que te diga Leire»",
+"url": "https://theobjective.com/espana/tribunales/2026-12-02/dolset-reunion-sanchez-bolanos-leire/",
+"fecha": "2026-12-02T14:53+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-11-29T21:00+00:00",
+"hasta": "2026-11-29T21:34+00:00",
+"temas": [],
+"comunes": [
+"ferroviaria",
+"tragedia",
+"urda",
+"mes",
+"despues",
+"psoe"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El PSOE pierde hasta seis puntos en Adamuz y Urda mientras el PP gana en los dos pueblos marcados por la tragedia ferroviaria",
+"url": "https://www.20minutos.es/nacional/psoe-pierde-hasta-seis-puntos-adamuz-urda-mientras-pp-gana-los-dos-pueblos-marcados-por-tragedia-ferroviaria_7067326_0.html",
+"fecha": "2026-11-29T21:34+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El PP revalida victoria en Urda un mes después de la tragedia ferroviaria: «No se puede olvidar»",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/pp-gana-urda-mes-despues-tragedia-ferroviaria-20261129220043-nt.html",
+"fecha": "2026-11-29T21:00+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Vox arrebata un escaño a Page, que paga la pésima gestión de Sánchez en la tragedia ferroviaria de Urda",
+"url": "https://www.larazon.es/espana/vox-arrebata-escano-page-que-paga-pesima-gestion-sanchez-tragedia-ferroviaria-urda_202611296b0c93c2f6da642efefe1045.html",
+"fecha": "2026-11-29T21:06+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El PP amplía su ventaja sobre el PSOE en Urda un mes después de la tragedia ferroviaria",
+"url": "https://theobjective.com/espana/politica/2026-11-29/pp-amplia-ventaja-psoe-urda-tragedia-ferroviaria/",
+"fecha": "2026-11-29T21:20+00:00"
 }
 ]
 },
@@ -1615,11 +1863,11 @@
 "hasta": "2026-11-29T22:30+00:00",
 "temas": [],
 "comunes": [
-"elecciones",
 "generales",
+"elecciones",
+"29n",
 "resultados",
-"2026",
-"29n"
+"2026"
 ],
 "titulares": [
 {
@@ -1629,16 +1877,16 @@
 "fecha": "2026-11-29T18:50+00:00"
 },
 {
+"medio": "ABC",
+"titulo": "El programa electoral del PP y Feijóo para las elecciones generales del 29N",
+"url": "https://www.abc.es/espana/programa-electoral-feijoo-pp-elecciones-generales-29n-20261129060000-nt.html",
+"fecha": "2026-11-29T21:04+00:00"
+},
+{
 "medio": "El Debate",
 "titulo": "Resultados Elecciones Generales 29N en La Rioja",
 "url": "https://www.eldebate.com/espana/20261129/resultados-elecciones-generales-29n-rioja-cns_481446.html",
 "fecha": "2026-11-29T17:50+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "¿Qué candidato ha ganado en tu provincia?: los resultados de las elecciones generales del 29-N en 2026",
-"url": "https://www.elespanol.com/espana/20261129/candidato-ganado-provincia-resultados-elecciones-generales/1003744477179_0.html",
-"fecha": "2026-11-29T22:29+00:00"
 },
 {
 "medio": "OKdiario",
@@ -1654,10 +1902,10 @@
 "hasta": "2026-11-29T23:58+00:00",
 "temas": [],
 "comunes": [
-"escano",
-"irene",
 "montero",
+"irene",
 "politica",
+"escano",
 "institucional",
 "abandona",
 "europa"
@@ -1697,9 +1945,9 @@
 "comunes": [
 "hijas",
 "zapatero",
-"ultra",
-"plus",
 "caso",
+"plus",
+"ultra",
 "audiencia",
 "nacional"
 ],
@@ -1736,11 +1984,11 @@
 "hasta": "2026-11-30T13:27+00:00",
 "temas": [],
 "comunes": [
-"fechas",
-"clave",
 "investidura",
-"constitucion",
+"clave",
+"fechas",
 "gobierno",
+"constitucion",
 "cortes",
 "feijoo"
 ],
@@ -1816,14 +2064,14 @@
 "hasta": "2026-11-30T15:44+00:00",
 "temas": [],
 "comunes": [
-"montavez",
-"sanchez",
 "congreso",
 "vicente",
-"ocupara",
-"escano",
+"sanchez",
+"montavez",
 "pedro",
-"socialista"
+"ocupara",
+"socialista",
+"escano"
 ],
 "titulares": [
 {
@@ -1860,11 +2108,11 @@
 "comunes": [
 "hijas",
 "zapatero",
-"trabajos",
 "padre",
-"defiende",
+"trabajos",
 "testaferro",
-"mercado",
+"defiende",
+"reales",
 "precio"
 ],
 "titulares": [
@@ -1901,11 +2149,11 @@
 "temas": [],
 "comunes": [
 "illa",
-"sanchez",
 "descarta",
-"frente",
 "psoe",
-"psc"
+"sanchez",
+"psc",
+"frente"
 ],
 "titulares": [
 {
@@ -1916,9 +2164,9 @@
 },
 {
 "medio": "El Confidencial",
-"titulo": "Salvador Illa descarta tomar las riendas del partido tras la salida de Sánchez",
-"url": "https://www.elconfidencial.com/espana/2026-11-30/illa-descarta-liderar-psoe-1tps_4475761/",
-"fecha": "2026-11-30T13:52+00:00"
+"titulo": "El PSC descarta \"absolutamente\" que Illa se postule a liderar el PSOE y presidir la gestora",
+"url": "https://www.elconfidencial.com/espana/2026-11-30/illa-descarta-suceder-sanchez-psoe-1tna-1tps_4475972/",
+"fecha": "2026-11-30T17:20+00:00"
 },
 {
 "medio": "El Debate",
@@ -1936,93 +2184,12 @@
 },
 {
 "medios": 4,
-"desde": "2026-11-29T16:00+00:00",
-"hasta": "2026-11-30T17:55+00:00",
-"temas": [
-"empleo"
-],
-"comunes": [
-"frente",
-"amplio",
-"obrero",
-"confusion",
-"papeletas"
-],
-"titulares": [
-{
-"medio": "El Confidencial",
-"titulo": "Frente Amplio o Frente Obrero: la confusión de papeletas que se cuela en la jornada del 29-N",
-"url": "https://www.elconfidencial.com/espana/2026-11-29/frente-amplio-frente-obrero-confusion-papeletas-29n-1hms_4475080/",
-"fecha": "2026-11-29T16:00+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Frente Amplio revisará las actas ante la \"gran confusión\" de sus papeletas con las de Frente Obrero tras quedarse a 122 votos de un escaño en Asturias",
-"url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d9aeafdddff88178b457d.html",
-"fecha": "2026-11-30T16:00+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Alerta de los interventores de Frente Amplio: hay \"confusión\" con las papeletas del Frente Obrero",
-"url": "https://www.libertaddigital.com/espana/politica/2026-11-29/confusion-en-las-urnas-algunos-votantes-no-distinguen-las-papeletas-de-frente-amplio-y-frente-obrero-7499270/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-29T18:54+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Frente Amplio y Frente Obrero: las diferencias entre sus programas, ideología y candidatos",
-"url": "https://okdiario.com/espana/frente-amplio-frente-obrero-diferencias-sus-programas-ideologia-candidatos-21301724",
-"fecha": "2026-11-29T19:47+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-11-29T13:59+00:00",
-"hasta": "2026-12-01T03:00+00:00",
-"temas": [],
-"comunes": [
-"comunidad",
-"valenciana",
-"espana",
-"participacion",
-"29n",
-"mayor"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "La participación el 29N en la Comunidad Valenciana roza el 51%, la mayor de España",
-"url": "https://www.abc.es/espana/comunidad-valenciana/participacion-29n-comunidad-valenciana-sube-468-comparada-20261129150514-nt.html",
-"fecha": "2026-11-29T14:34+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Comunidad Valenciana registra la participación más alta de toda España en el 29N hasta las 14:00",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261129/comunidad-valenciana-registra-participacion-alta-toda-espana-29n-hasta-1400_486424.html",
-"fecha": "2026-11-29T13:59+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Más de un millón de valencianos apoyan el proyecto del PP en la Comunidad Valenciana",
-"url": "https://www.libertaddigital.com/valencia/2026-11-30/mas-de-un-millon-de-valencianos-apoyan-el-proyecto-del-pp-valenciano-7499924/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-30T16:21+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La participación alcanza el 50,94% en la Comunidad Valenciana: la mayor de España",
-"url": "https://okdiario.com/comunidad-valenciana/participacion-alcanza-5094-comunidad-valenciana-mayor-espana-21298929",
-"fecha": "2026-11-29T14:03+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-11-30T02:00+00:00",
 "hasta": "2026-12-01T04:00+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
 "adios",
+"sanchez",
 "feijoo"
 ],
 "titulares": [
@@ -2051,91 +2218,7 @@
 "fecha": "2026-11-30T17:33+00:00"
 }
 ]
-},
-{
-"medios": 4,
-"desde": "2026-12-01T08:47+00:00",
-"hasta": "2026-12-01T18:38+00:00",
-"temas": [],
-"comunes": [
-"local",
-"policia",
-"mijas",
-"guardia",
-"civil",
-"registra",
-"sede",
-"jefe"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "La Guardia civil registra la sede de la Policía Local de Mijas",
-"url": "https://www.abc.es/espana/andalucia/malaga/guardia-civil-registra-sede-policia-local-mijas-20261201092844-nts.html",
-"fecha": "2026-12-01T08:47+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "La Guardia Civil registra la sede de la Policía Local de Mijas y varias empresas",
-"url": "https://www.lavanguardia.com/politica/20261201/11698058/guardia-civil-registra-sede-policia-local-mijas-empresas.html",
-"fecha": "2026-12-01T12:04+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Detenido el jefe de la Policía Local de Mijas por presuntas irregularidades en contratos públicos",
-"url": "https://www.libertaddigital.com/andalucia/2026-12-01/detenido-el-jefe-de-la-policia-local-de-mijas-por-presuntas-irregularidades-en-contratos-publicos-7500485/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-01T16:26+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La Guardia Civil detiene al jefe de la Policía Local de Mijas (Málaga)",
-"url": "https://okdiario.com/andalucia/guardia-civil-detiene-jefe-policia-local-mijas-malaga-21318366",
-"fecha": "2026-12-01T15:56+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-12-01T13:02+00:00",
-"hasta": "2026-12-01T19:46+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"poderes",
-"sanchez",
-"feijoo",
-"traspaso",
-"preve",
-"hablar"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Los equipos de Sánchez y Feijóo contactan para empezar a hablar del traspaso de poderes y del Consejo Europeo",
-"url": "https://www.20minutos.es/nacional/los-equipos-sanchez-feijoo-contactan-para-empezar-hablar-traspaso-poderes-consejo-europeo_7068409_0.html",
-"fecha": "2026-12-01T19:35+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Sánchez prevé un contacto con Feijóo en los próximos días para iniciar el traspaso de poderes",
-"url": "https://www.abc.es/espana/moncloa-preve-contacto-sanchez-feijoo-proximos-dias-20261201151203-nt.html",
-"fecha": "2026-12-01T19:46+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Sánchez prevé contactar con Feijóo antes del 18 de diciembre para hablar del traspaso de poderes",
-"url": "https://www.eldebate.com/espana/20261201/sanchez-preve-contactar-feijoo-antes-18-diciembre-hablar-traspaso-poderes_487370.html",
-"fecha": "2026-12-01T15:14+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Sánchez prevé una cita con Feijóo para llevar a Bruselas su posición y un traspaso de poderes “elegante”",
-"url": "https://www.lavanguardia.com/politica/20261201/11698128/sanchez-preve-cita-feijoo-llevar-bruselas-posicion-traspaso-poderes-elegante.html",
-"fecha": "2026-12-01T13:02+00:00"
-}
-]
 }
 ],
-"recogidas": 2627
+"recogidas": 2738
 }

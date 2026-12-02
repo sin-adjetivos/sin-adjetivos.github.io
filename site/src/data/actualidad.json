@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-01T23:42+00:00",
+"actualizado": "2026-12-02T03:38+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
@@ -17,7 +17,7 @@
 "RTVE": 180,
 "The Objective": 20,
 "20minutos": 31,
-"El Debate": 116,
+"El Debate": 113,
 "La Razón": 15
 },
 "sin_feed": [
@@ -120,9 +120,9 @@
 "inmigracion"
 ],
 "comunes": [
-"gomez",
 "pasaporte",
 "begona",
+"gomez",
 "sanchez",
 "dimision"
 ],
@@ -212,11 +212,11 @@
 "comunes": [
 "generales",
 "elecciones",
-"hora",
 "directo",
-"ultima",
+"hora",
 "participacion",
-"espana",
+"ultima",
+"29n",
 "2026"
 ],
 "titulares": [
@@ -299,8 +299,8 @@
 "abascal",
 "euforico",
 "sanchez",
-"hemos",
 "vox",
+"hemos",
 "echado"
 ],
 "titulares": [
@@ -437,13 +437,13 @@
 "hasta": "2026-12-01T03:30+00:00",
 "temas": [],
 "comunes": [
-"municipio",
 "elecciones",
-"mapa",
+"municipio",
 "2026",
+"mapa",
 "consulta",
-"generales",
 "ganado",
+"generales",
 "resultados"
 ],
 "titulares": [
@@ -499,13 +499,13 @@
 "justicia"
 ],
 "comunes": [
-"cartagena",
 "emre",
+"cartagena",
 "med",
 "buque",
 "murcia",
-"jueves",
-"llegara"
+"llegara",
+"jueves"
 ],
 "titulares": [
 {
@@ -558,14 +558,14 @@
 "hasta": "2026-11-29T14:02+00:00",
 "temas": [],
 "comunes": [
-"denuncia",
 "retirar",
 "toledo",
-"orden",
 "policial",
+"orden",
 "supuesta",
+"denuncia",
 "votos",
-"mesas"
+"junta"
 ],
 "titulares": [
 {
@@ -612,9 +612,9 @@
 "hasta": "2026-11-29T14:27+00:00",
 "temas": [],
 "comunes": [
+"arrepentirse",
 "manana",
 "abascal",
-"arrepentirse",
 "haya",
 "masiva",
 "votar",
@@ -670,11 +670,11 @@
 "comunes": [
 "trump",
 "sanchez",
-"derrota",
 "celebra",
+"derrota",
 "trabajo",
-"terrible",
 "hecho",
+"terrible",
 "merece"
 ],
 "titulares": [
@@ -726,8 +726,8 @@
 "sanchez",
 "pasa",
 "respeto",
-"feijoo",
 "pagina",
+"feijoo",
 "espana",
 "pide"
 ],
@@ -779,9 +779,9 @@
 "justicia"
 ],
 "comunes": [
-"condena",
-"audiencia",
 "pujol",
+"audiencia",
+"condena",
 "jordi",
 "carcel",
 "nacional",
@@ -883,9 +883,9 @@
 "hasta": "2026-12-01T03:25+00:00",
 "temas": [],
 "comunes": [
-"mayoria",
 "senado",
 "absoluta",
+"mayoria",
 "revalida"
 ],
 "titulares": [
@@ -937,8 +937,8 @@
 "comunes": [
 "vasco",
 "pnv",
-"bildu",
 "pais",
+"bildu",
 "gana"
 ],
 "titulares": [
@@ -986,9 +986,9 @@
 "hasta": "2026-12-01T22:53+00:00",
 "temas": [],
 "comunes": [
-"armengol",
-"presidir",
 "gestora",
+"presidir",
+"armengol",
 "francina",
 "psoe",
 "ofrece",
@@ -1045,8 +1045,8 @@
 "colau",
 "juego",
 "mucho",
-"ada",
 "votar",
+"ada",
 "mujeres",
 "calladitas",
 "estar"
@@ -1095,8 +1095,8 @@
 "imagenes",
 "jornada",
 "generales",
-"electoral",
-"elecciones"
+"elecciones",
+"electoral"
 ],
 "titulares": [
 {
@@ -1138,12 +1138,12 @@
 "temas": [],
 "comunes": [
 "horario",
-"electorales",
 "colegios",
+"electorales",
 "generales",
 "elecciones",
-"hora",
 "votar",
+"hora",
 "2026"
 ],
 "titulares": [
@@ -1185,9 +1185,9 @@
 "hasta": "2026-11-29T20:40+00:00",
 "temas": [],
 "comunes": [
+"elecciones",
 "pactos",
 "calculadora",
-"elecciones",
 "generales",
 "2026",
 "necesitan"
@@ -1231,9 +1231,9 @@
 "hasta": "2026-11-29T21:34+00:00",
 "temas": [],
 "comunes": [
-"urda",
-"ferroviaria",
 "tragedia",
+"ferroviaria",
+"urda",
 "mes",
 "despues",
 "psoe"
@@ -1279,9 +1279,9 @@
 "comunes": [
 "munoz",
 "ester",
-"frente",
 "amplio",
 "denuncia",
+"frente",
 "hacer",
 "propaganda"
 ],
@@ -1324,13 +1324,13 @@
 "hasta": "2026-11-30T13:27+00:00",
 "temas": [],
 "comunes": [
-"clave",
 "fechas",
+"clave",
 "gobierno",
 "investidura",
 "nuevo",
-"constitucion",
 "cortes",
+"constitucion",
 "feijoo"
 ],
 "titulares": [
@@ -1374,8 +1374,8 @@
 "comunes": [
 "zapatero",
 "hijas",
-"ultra",
 "plus",
+"ultra",
 "caso",
 "nacional",
 "audiencia"
@@ -1420,13 +1420,13 @@
 "temas": [],
 "comunes": [
 "acta",
+"dimite",
 "recogera",
 "psoe",
-"dimite",
 "sanchez",
 "gestora",
-"general",
-"secretario"
+"secretario",
+"general"
 ],
 "titulares": [
 {
@@ -1470,12 +1470,12 @@
 ],
 "comunes": [
 "madrid",
-"agentes",
 "barcelona",
-"guardia",
+"agentes",
+"mossos",
 "macrooperacion",
 "civil",
-"mossos",
+"guardia",
 "narcotrafico"
 ],
 "titulares": [
@@ -1519,14 +1519,14 @@
 "inmigracion"
 ],
 "comunes": [
-"ceuta",
 "asilo",
+"ceuta",
 "denegado",
 "policia",
 "agentes",
 "400",
-"inmigrantes",
-"buscan"
+"buscan",
+"inmigrantes"
 ],
 "titulares": [
 {
@@ -1569,9 +1569,9 @@
 "impuestos"
 ],
 "comunes": [
-"153",
 "hidrocarburos",
 "millones",
+"153",
 "euros",
 "fraude",
 "sector",
@@ -1619,12 +1619,12 @@
 "comunes": [
 "memoria",
 "feijoo",
+"voten",
 "miedo",
 "espanoles",
-"voten",
 "pide",
-"urnas",
-"acudir"
+"acudir",
+"urnas"
 ],
 "titulares": [
 {
@@ -1655,52 +1655,15 @@
 },
 {
 "medios": 4,
-"desde": "2026-11-29T03:25+00:00",
-"hasta": "2026-11-29T11:55+00:00",
-"temas": [],
-"comunes": [
-"blanco",
-"voto",
-"elecciones"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Para quién va el voto en las elecciones si votas en blanco",
-"url": "https://www.20minutos.es/nacional/para-quien-va-voto-elecciones-si-votas-blanco-que-significa_5148879_0.html",
-"fecha": "2026-11-29T08:00+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Cómo influyen el voto en blanco, el voto nulo y la abstención en las elecciones de este 29N",
-"url": "https://www.eldebate.com/espana/20261129/como-influyen-voto-blanco-voto-nulo-abstencion-elecciones-este-29n-cns_484242.html",
-"fecha": "2026-11-29T03:25+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "La importancia del voto en blanco: estos son los partidos a los que más perjudica",
-"url": "https://www.larazon.es/espana/importancia-voto-blanco-estos-son-partidos-que-mas-perjudica_202611296b09b52fc0d5c85b96c91af3.html",
-"fecha": "2026-11-29T11:55+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "¿Qué significa el voto en blanco y cómo afecta a los resultados de las elecciones generales del 29-N en España?",
-"url": "https://okdiario.com/espana/que-significa-voto-blanco-como-afecta-resultados-elecciones-generales-del-29-n-espana-21272991",
-"fecha": "2026-11-29T06:00+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-11-29T11:44+00:00",
 "hasta": "2026-11-29T14:20+00:00",
 "temas": [
 "empleo"
 ],
 "comunes": [
+"dni",
 "garcia",
 "monica",
-"dni",
 "cobertura",
 "electronico",
 "olvida",
@@ -1742,12 +1705,12 @@
 "sanidad"
 ],
 "comunes": [
+"mujer",
 "cabina",
 "caerle",
-"mujer",
+"cabra",
 "electoral",
 "herida",
-"cabra",
 "votaba",
 "votar"
 ],
@@ -1780,18 +1743,59 @@
 },
 {
 "medios": 4,
+"desde": "2026-11-29T07:00+00:00",
+"hasta": "2026-11-29T21:03+00:00",
+"temas": [],
+"comunes": [
+"generales",
+"elecciones",
+"resultados",
+"espana",
+"ultimas",
+"fueron",
+"psoe"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "¿Cuáles fueron las elecciones generales con mayor participación en España?",
+"url": "https://www.20minutos.es/nacional/cuales-fueron-elecciones-generales-mayor-participacion-espana_7067271_0.html",
+"fecha": "2026-11-29T17:55+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Estos fueron los resultados y los votos de Pedro Sánchez y PSOE en las últimas elecciones generales en España",
+"url": "https://www.abc.es/espana/resultados-votos-pedro-sanchez-psoe-ultimas-elecciones-20261129103000-nt.html",
+"fecha": "2026-11-29T15:02+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Quién ganará las elecciones generales del 29N según las últimas encuestas: resultados de PP, PSOE y Vox hoy",
+"url": "https://www.elespanol.com/espana/20261129/ganara-elecciones-generales-ultimas-encuestas-resultados-pp-psoe-vox-hoy/1003744476336_0.html",
+"fecha": "2026-11-29T08:18+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "¿Cuándo fueron las últimas elecciones generales en España y cómo quedaron los resultados? Así fue el 23-J",
+"url": "https://okdiario.com/espana/cuando-fueron-ultimas-elecciones-generales-espana-como-quedaron-resultados-asi-fue-23-j-21269045",
+"fecha": "2026-11-29T07:00+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-11-29T13:00+00:00",
 "hasta": "2026-11-29T21:20+00:00",
 "temas": [],
 "comunes": [
-"mayoria",
 "cuantos",
+"mayoria",
 "absoluta",
 "escanos",
 "elecciones",
-"diputados",
 "congreso",
-"necesitan"
+"diputados",
+"lograr"
 ],
 "titulares": [
 {
@@ -1827,8 +1831,8 @@
 "temas": [],
 "comunes": [
 "generales",
-"resultados",
 "elecciones",
+"resultados",
 "2026",
 "29n"
 ],
@@ -1866,9 +1870,9 @@
 "temas": [],
 "comunes": [
 "escano",
-"irene",
-"montero",
 "politica",
+"montero",
+"irene",
 "institucional",
 "abandona",
 "europa"
@@ -1909,8 +1913,8 @@
 "desaparece",
 "podemos",
 "congreso",
-"batacazo",
-"votos"
+"votos",
+"batacazo"
 ],
 "titulares": [
 {
@@ -1945,14 +1949,14 @@
 "hasta": "2026-11-30T15:44+00:00",
 "temas": [],
 "comunes": [
-"montavez",
 "congreso",
+"montavez",
 "sanchez",
 "vicente",
-"escano",
-"socialista",
+"ocupara",
 "pedro",
-"ocupara"
+"escano",
+"socialista"
 ],
 "titulares": [
 {
@@ -1987,13 +1991,13 @@
 "hasta": "2026-11-30T16:39+00:00",
 "temas": [],
 "comunes": [
-"zapatero",
 "hijas",
-"padre",
+"zapatero",
 "trabajos",
-"precio",
+"padre",
 "reales",
 "defiende",
+"mercado",
 "testaferro"
 ],
 "titulares": [
@@ -2032,8 +2036,8 @@
 "illa",
 "descarta",
 "sanchez",
-"frente",
 "psoe",
+"frente",
 "psc"
 ],
 "titulares": [
@@ -2071,9 +2075,9 @@
 "empleo"
 ],
 "comunes": [
-"frente",
 "amplio",
 "obrero",
+"frente",
 "papeletas",
 "confusion"
 ],
@@ -2105,5 +2109,5 @@
 ]
 }
 ],
-"recogidas": 2503
+"recogidas": 2509
 }

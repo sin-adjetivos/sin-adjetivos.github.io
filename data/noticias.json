@@ -1,8 +1,914 @@
 [
 {
 "medio": "ABC",
+"titulo": "El Tribunal Superior de Justicia de la Unión Europea da luz verde a la amnistía de Jové y Salvadó",
+"url": "https://www.abc.es/espana/cataluna/tribunal-superior-justicia-union-europea-luz-verde-20261203212707-nt.html",
+"fecha": "2026-12-03T20:27+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El Tribunal de Cuentas rechaza avalar la contabilidad de Vox por las \"limitaciones\" de la información que ha entregado",
+"url": "https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html",
+"fecha": "2026-12-03T20:24+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Guijarro pregunta a PP y Vox si mantendrán las inversiones del 'Plan X Cuenca'",
+"url": "https://www.abc.es/espana/castilla-la-mancha/guijarro-pregunta-pp-vox-mantendran-inversiones-plan-20261203212312-nt.html",
+"fecha": "2026-12-03T20:23+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Mirando hacia adelante sin olvidar lo vivido",
+"url": "https://www.cope.es/programas/la-linterna/noticias/mirando-adelante-olvidar-vivido-20261203_3488064.html",
+"fecha": "2026-12-03T20:22+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Ignacio de la Calzada, abogado laboralista: \"Si estás de baja médica, desde el 1 de diciembre cambia la forma de calcular cuánto vas a cobrar: ahora se tendrán en cuenta los dos meses anteriores\"",
+"url": "https://www.cope.es/actualidad/economia/noticias/ignacio-calzada-abogado-laboralista-baja-medica-1-diciembre-cambia-forma-calcular-vas-cobrar-tendran-cuenta-dos-meses-anteriores-20261203_3488077.html",
+"fecha": "2026-12-03T20:21+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Los Premios Envasador 2026 reunirán a Macarena Rey, CEO de la productora de MasterChef, a investigadores y empresas",
+"url": "https://www.elespanol.com/espana/murcia/20261203/premios-envasador-reuniran-macarena-rey-ceo-productora-masterchef-investigadores-empresas/1003744483304_0.html",
+"fecha": "2026-12-03T20:21+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Aznar y Mañueco piden a PP y Vox «rapidez» para formar gobierno: «El país no puede esperar meses»",
+"url": "https://www.abc.es/espana/castilla-leon/aznar-manueco-piden-pp-vox-rapidez-formar-20261203211008-nt.html",
+"fecha": "2026-12-03T20:20+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Cámara Alicante inaugura el ‘Mercadillo de San Nicolás’ con 11 días de actividades con motivo de su 140 aniversario",
+"url": "https://okdiario.com/comunidad-valenciana/camara-alicante-inaugura-mercadillo-san-nicolas-11-dias-actividades-motivo-140-aniversario-21336889",
+"fecha": "2026-12-03T20:19+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Tesla y SpaceX podrían anunciar su fusión antes de Navidad",
+"url": "https://theobjective.com/economia/2026-12-03/tesla-spacex-podrian-anunciar-fusion-antes-de-navidad/",
+"fecha": "2026-12-03T20:11+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La huella de Urda en los sanitarios de Toledo: orgullo de una respuesta en equipo",
+"url": "https://www.abc.es/espana/castilla-la-mancha/huella-urda-sanitarios-toledo-orgullo-respuesta-equipo-20261203210759-nt.html",
+"fecha": "2026-12-03T20:08+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "20:00H | 03 DIC 2026 | La Linterna",
+"url": "https://www.cope.es/programas/la-linterna/horas-completas/20-00h-03-dic-2026-linterna-20261203_3488071.html",
+"fecha": "2026-12-03T20:05+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El ex alto cargo del CIS Luis Ayuso cobra fuerza en el PP como sustituto de Tezanos",
+"url": "https://okdiario.com/espana/ex-alto-cargo-del-cis-luis-ayuso-cobra-fuerza-pp-como-sustituto-tezanos-21336271",
+"fecha": "2026-12-03T20:05+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El PP busca quitarle un escaño a Vox en Almería con el voto exterior y el PSOE al BNG en A Coruña",
+"url": "https://www.lavanguardia.com/politica/elecciones/20261203/11700279/pp-busca-quitarle-escano-vox-almeria-voto-exterior-psoe-bng-coruna.html",
+"fecha": "2026-12-03T19:59+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Así te hemos contado en directo el alumbrado de Navidad en Córdoba y espectáculo de Cruz Conde",
+"url": "https://www.abc.es/espana/andalucia/cordoba/alumbrado-navidad-cordoba-espectaculo-cruz-conde-directo-20261203180216-dis.html",
+"fecha": "2026-12-03T19:58+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El presidente de Colombia felicita a Feijóo y le invita a superar la traumática etapa de Petro",
+"url": "https://www.abc.es/espana/presidente-colombia-felicita-feijoo-invita-superar-traumatica-20261203202458-nt.html",
+"fecha": "2026-12-03T19:55+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Pradales avisa a Vox: defenderá el euskera «con todas las herramientas jurídicas y políticas»",
+"url": "https://theobjective.com/espana/politica/2026-12-03/pradales-euskera-alma-nuestro-pueblo/",
+"fecha": "2026-12-03T19:55+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Rollán estima la fecha de la investidura de Feijóo entre el 15 y el 20 de enero",
+"url": "https://theobjective.com/espana/politica/2026-12-03/rollan-estima-fecha-investidura-feijoo-enero/",
+"fecha": "2026-12-03T19:55+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Detienen a un conductor de 23 años por la muerte de una motorista en Alicante",
+"url": "https://www.abc.es/espana/comunidad-valenciana/alicante/detienen-conductor-anos-muerte-motorista-alicante-20261203204757-nt.html",
+"fecha": "2026-12-03T19:48+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Cobisa inaugura la primera fase del encauzamiento de su arroyo para evitar nuevas inundaciones",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/primera-fase-encauzamiento-arroyo-cobisa-finaliza-tras-20261203194025-nt.html",
+"fecha": "2026-12-03T19:45+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El Supremo acepta la renuncia del Gobierno al almacén centralizado de residuos radiactivos",
+"url": "https://theobjective.com/espana/tribunales/2026-12-03/supremo-renuncia-gobierno-residuos-radiactivos/",
+"fecha": "2026-12-03T19:42+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Caso ERE: Quince años del escándalo que destronó al PSOE andaluz",
+"url": "https://www.abc.es/espana/andalucia/ere-quince-anos-escandalo-destrono-psoe-andaluz-20261203204101-nts.html",
+"fecha": "2026-12-03T19:41+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El Tribunal de Justicia de la UE avala la amnistía de Jové y Salvadó",
+"url": "https://www.lavanguardia.com/politica/20261203/11700324/tribunal-justicia-ue-abre-puerta-amnistia-jove-salvado.html",
+"fecha": "2026-12-03T19:36+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La Junta financiará la obtención del carné de camionero para paliar la falta de conductores",
+"url": "https://www.abc.es/espana/castilla-la-mancha/junta-financiara-obtencion-carne-camionero-paliar-falta-20261203203535-nt.html",
+"fecha": "2026-12-03T19:35+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Colau llama a la izquierda a \"escuchar\" el deseo de cambio de los votantes y a no repetir los errores del 29N",
+"url": "https://www.20minutos.es/nacional/colau-llama-izquierda-escuchar-deseo-cambio-los-votantes-no-repetir-los-errores-29n_7069507_0.html",
+"fecha": "2026-12-03T19:35+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "OKDIARIO reclama 378.803 euros al Gobierno por excluirle de la publicidad institucional mientras pagaba 461.000 a ‘El País’",
+"url": "https://okdiario.com/espana/okdiario-reclama-378-803-euros-gobierno-excluirle-publicidad-institucional-mientras-pagaba-461-000-pais-21335058",
+"fecha": "2026-12-03T19:34+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Los avisos que recibió la número dos de Marlaska antes de la invasión de Ceuta: «No dimensionaban bien la situación»",
+"url": "https://www.eldebate.com/espana/20261203/avisos-recibio-numero-dos-marlaska-antes-invasion-ceuta-no-dimensionaban-bien-situacion_488425.html",
+"fecha": "2026-12-03T19:34+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Mueren el jefe de la Armada siria y otros tres oficiales en maniobras en Arabia Saudí",
+"url": "https://theobjective.com/internacional/2026-12-03/mueren-jefe-armada-siria-tres-oficiales-maniobras-arabia-saudi/",
+"fecha": "2026-12-03T19:32+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Sergi Unanue, periodista de viajes, tras recorrer Rusia: \"La gente de a pie no tiene nada que ver con cómo actúa su gobierno, son gente muy muy hospitalaria; dormí en casas de familias que me acogieron\"",
+"url": "https://www.cope.es/programas/la-tarde/noticias/sergi-unanue-periodista-viajes-recorrer-rusia-gente-pie-no-ver-actua-gobierno-son-gente-hospitalaria-dormi-casas-familias-me-acogieron-20261203_3488061.html",
+"fecha": "2026-12-03T19:30+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "De l’estrella de Miró a la d’Isidre Fainé",
+"url": "https://www.ara.cat/economia/banca/l-estrella-miro-d-isidre-faine_1_5932290.html",
+"fecha": "2026-12-03T19:29+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Le Pen promete retirar el reconocimiento de Palestina si gana las presidenciales",
+"url": "https://theobjective.com/internacional/2026-12-03/le-pen-retirar-reconocimiento-palestina/",
+"fecha": "2026-12-03T19:29+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Tarragona es retroba amb els seus orígens",
+"url": "https://www.ara.cat/cultura/patrimoni/tarragona-retroba-origens_1_5932579.html",
+"fecha": "2026-12-03T19:28+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Juan Luis Cebrián e Inés Fernández-Ordóñez se disputarán la dirección de la RAE en una nueva votación el próximo jueves",
+"url": "https://www.cope.es/actualidad/cultura/noticias/juan-luis-cebrian-e-ines-fernandez-ordonez-disputaran-direccion-rae-nueva-votacion-proximo-jueves-20261203_3488063.html",
+"fecha": "2026-12-03T19:26+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La despedida de Medina Azahara en la Navidad de Córdoba: «No pensábamos que nos iba a tocar»",
+"url": "https://www.abc.es/espana/andalucia/cordoba/despedida-medina-azahara-navidad-cordoba-pensabamos-iba-20261203202137-nts.html",
+"fecha": "2026-12-03T19:21+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "El Sabadell concedeix 200 M€ en crèdits a Puig",
+"url": "https://www.ara.cat/economia/banca/sabadell-concedeix-200-m-credits-puig_1_5932576.html",
+"fecha": "2026-12-03T19:21+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Cónclave sin acuerdo en la RAE: el nuevo director se elegirá el 10 de diciembre",
+"url": "https://theobjective.com/cultura/2026-12-03/conclave-sin-acuerdo-rae-nuevo-director-10-diciembre/",
+"fecha": "2026-12-03T19:20+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El espectáculo de luz y sonido de Cruz Conde se inaugura con un homenaje a Medina Azahara en su retirada",
+"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/sociedad/20261203/espectaculo-luz-sonido-cruz-conde-inaugura-homenaje-medina-azahara-retirada_488437.html",
+"fecha": "2026-12-03T19:20+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La Junta y la Universidad de Alcalá impulsan una cátedra universitaria sobre memoria LGTBI",
+"url": "https://www.abc.es/espana/castilla-la-mancha/junta-universidad-alcala-impulsan-catedra-universitaria-sobre-20261203201727-nt.html",
+"fecha": "2026-12-03T19:17+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Colau llama al Frente Amplio a construir la “alternativa” al PP y Vox porque “no bastará” con el soberanismo",
+"url": "https://www.lavanguardia.com/politica/20261203/11700314/colau-llama-frente-amplio-construir-alternativa-pp-vox-bastara-soberanismo.html",
+"fecha": "2026-12-03T19:17+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El Museo Julio Romero de Torres de Córdoba reabre al público este sábado tras el desprendimiento del techo en agosto",
+"url": "https://www.abc.es/espana/andalucia/cordoba/museo-julio-romero-torres-cordoba-reabre-publico-20261203201505-nts.html",
+"fecha": "2026-12-03T19:15+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Las noticias del 3 de diciembre de 2026",
+"url": "https://theobjective.com/podcasts/sumario-de-tarde-podcast/sumario-tarde-noticias-3-diciembre/",
+"fecha": "2026-12-03T19:14+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Vuelos baratos desde el aeropuerto de Córdoba: destinos, fechas y precios",
+"url": "https://www.abc.es/espana/andalucia/cordoba/vuelos-baratos-aeropuerto-cordoba-destinos-fechas-precios-20261203201316-nts.html",
+"fecha": "2026-12-03T19:13+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Mayor Oreja celebra que los españoles «han derrotado un proceso letal», pero alerta sobre el País Vasco: «ETA va a gobernar»",
+"url": "https://www.eldebate.com/espana/20261203/mayor-oreja-celebra-espanoles-han-derrotado-proceso-letal-alerta-sobre-pais-vasco-eta-gobernar_487684.html",
+"fecha": "2026-12-03T19:13+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Colau insta a la izquierda a «escuchar» el deseo de cambio y unirse para no repetir errores",
+"url": "https://theobjective.com/espana/politica/2026-12-03/colau-izquierda-deseo-cambio-errores/",
+"fecha": "2026-12-03T19:12+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "El Tribunal de Comptes no avala els comptes de Vox per les “limitacions” a l’hora d’aconseguir la informació",
+"url": "https://www.ara.cat/politica/tribunal-comptes-no-avala-comptes-vox-limitacions-l-hora-d-aconseguir-informacio_25_5932632.html",
+"fecha": "2026-12-03T19:10+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "En marcha las viviendas con apoyos y el centro de día para personas con discapacidad de Guadalajara",
+"url": "https://www.abc.es/espana/castilla-la-mancha/marcha-viviendas-apoyos-centro-dia-personas-discapacidad-20261203200914-nt.html",
+"fecha": "2026-12-03T19:09+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "En Sumario de tarde: de la postura de Anticorrupción sobre Sánchez a la imputación de la ‘dos’ de Interior",
+"url": "https://theobjective.com/espana/2026-12-03/sumario-tarde-postura-anticorrupcion-imputacion-interior/",
+"fecha": "2026-12-03T19:09+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La Navidad vuelve a Córdoba al son de Medina Azahara y con el baile de la luz en la calle Cruz Conde",
+"url": "https://www.abc.es/espana/andalucia/cordoba/navidad-vuelve-cordoba-medina-azahara-baile-luz-20261203192709-nts.html",
+"fecha": "2026-12-03T19:07+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Hernando califica de «caminos de cabras» algunas autovías del Estado en Castilla-La Mancha",
+"url": "https://www.abc.es/espana/castilla-la-mancha/hernando-califica-caminos-cabras-autovias-estado-castillala-20261203200304-nt.html",
+"fecha": "2026-12-03T19:03+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Diez años, un millón de euros y el poder transformador de la sociedad civil",
+"url": "https://theobjective.com/sociedad/2026-12-03/diez-anos-solidarity-xmas-tree/",
+"fecha": "2026-12-03T19:02+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar Eurodreams: resultados de hoy jueves 3 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-eurodreams-resultados-hoy-jueves-3-diciembre-2026_7069512_0.html",
+"fecha": "2026-12-03T19:00+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar Lotería Nacional: resultados de hoy, jueves 3 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-loteria-nacional-resultados-hoy-jueves-3-diciembre-2026_7069511_0.html",
+"fecha": "2026-12-03T19:00+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar ONCE: resultados de hoy, jueves 3 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-jueves-3-diciembre-2026_7069510_0.html",
+"fecha": "2026-12-03T19:00+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar Bonoloto: resultados de hoy, jueves 3 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-3-diciembre-2026_7069509_0.html",
+"fecha": "2026-12-03T19:00+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar Primitiva: resultados de hoy, jueves 3 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-jueves-3-diciembre-2026_7069508_0.html",
+"fecha": "2026-12-03T19:00+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Xunta guarda un minuto de silencio por el crimen de Vigo y lanza un mensaje a las víctimas: «No estáis solas»",
+"url": "https://www.eldebate.com/espana/galicia/la-coruna/20261203/xunta-guarda-minuto-silencio-crimen-vigo-lanza-mensaje-victimas-no-estais-solas_488346.html",
+"fecha": "2026-12-03T19:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "El TJUE dona llum verda a l’amnistia de Jové i Salvadó",
+"url": "https://www.ara.cat/politica/tjue-dona-llum-verda-l-amnistia-jove-salvado_1_5932589.html",
+"fecha": "2026-12-03T18:59+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Muere un hombre de unos 80 años atropellado por un camión en Burgos",
+"url": "https://www.abc.es/espana/castilla-leon/muere-hombre-anos-atropellado-camion-burgos-20261203195816-nt.html",
+"fecha": "2026-12-03T18:58+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Una jueza rechaza la denuncia de Begoña Gómez contra el PP por un vídeo generado con IA",
+"url": "https://www.abc.es/espana/jueza-rechaza-denuncia-begona-gomez-pp-video-20261203192351-nt.html",
+"fecha": "2026-12-03T18:57+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Dos españolas, en la lista de las 100 personas más influyentes en el mundo del arte",
+"url": "https://theobjective.com/cultura/2026-12-03/dos-espanolas-lista-100-personas-mas-influyentes-mundo-arte/",
+"fecha": "2026-12-03T18:57+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Juanma Lorente, abogado laboralista: \"La empresa no puede negarte la cesta de Navidad por estar de baja médica; podría tratarse de una discriminación y sería ilegal\"",
+"url": "https://www.cope.es/actualidad/economia/noticias/juanma-lorente-abogado-laboralista-empresa-no-negarte-cesta-navidad-baja-medica-tratarse-discriminacion-seria-ilegal-20261203_3488045.html",
+"fecha": "2026-12-03T18:54+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "De la Espriella felicita a Feijóo y pide una «nueva etapa» en las relaciones entre Bogotá y Madrid",
+"url": "https://theobjective.com/internacional/2026-12-03/de-la-espriella-felicita-feijoo-nueva-etapa-relaciones/",
+"fecha": "2026-12-03T18:54+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Así es la fragata española que ha puesto contra las cuerdas a la “flota fantasma” rusa en el mar Arábigo",
+"url": "https://www.larazon.es/espana/defensa/asi-fragata-espanola-que-puesto-cuerdas-flota-fantasma-rusa-mar-arabigo_202612036b11b9e57de908406e508f0a.html",
+"fecha": "2026-12-03T18:50+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "La jutgessa rebutja la denúncia de Begoña Gómez contra el PP pel vídeo fet amb IA",
+"url": "https://www.ara.cat/politica/jutgessa-rebutja-denuncia-begona-gomez-pp-pel-video-fet-ia_25_5932587.html",
+"fecha": "2026-12-03T18:49+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Muere un hombre atropellado por un camión en Barbadillo del Mercado (Burgos)",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261203/muere-hombre-atropellado-camion-barbadillo-mercado-burgos_488441.html",
+"fecha": "2026-12-03T18:44+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "L’opositor Edmundo González torna avui a Veneçuela després de dos anys d’exili a Espanya",
+"url": "https://www.ara.cat/internacional/america/l-opositor-edmundo-gonzalez-torna-avui-venecuela-despres-anys-d-exili-espanya_1_5931980.html",
+"fecha": "2026-12-03T18:40+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "El presidente del Senado espera que la investidura de Feijóo sea entre el 15 y 20 de enero: \"Es un 'timing' ambicioso\"",
+"url": "https://www.20minutos.es/nacional/presidente-senado-espera-que-investidura-feijoo-sea-entre-15-20-enero-es-un-timing-ambicioso_7069496_0.html",
+"fecha": "2026-12-03T18:39+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Ayuso confirma que se presentará a la reelección como presidenta del PP de Madrid en el congreso de enero",
+"url": "https://www.abc.es/espana/madrid/ayuso-confirma-presentara-reeleccion-presidenta-pp-madrid-20261203174910-nt.html",
+"fecha": "2026-12-03T18:36+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Primer contacto PP-Vox: Feijóo y Abascal se reunieron el miércoles para «orientar» las negociaciones",
+"url": "https://www.abc.es/espana/primer-contacto-ppvox-feijoo-abascal-reunieron-miercoles-20261203111528-nt.html",
+"fecha": "2026-12-03T18:36+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La fiesta de la Constitución en Sol sella la paz entre Ayuso y la delegada del Gobierno",
+"url": "https://www.abc.es/espana/madrid/fiesta-constitucion-sol-sella-paz-ayuso-delegada-20261203193617-nt.html",
+"fecha": "2026-12-03T18:36+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Detenido un conductor acusado de homicidio imprudente por el accidente mortal de una motorista",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/detenido-homicidio-imprudente-accidente-ap7-1tna-1tps_4478476/",
+"fecha": "2026-12-03T18:34+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "España avanza en el relevo de los cazas F-18 con el primer vuelo del Eurofighter Halcón",
+"url": "https://theobjective.com/espana/2026-12-03/espana-relevo-eurofighter-halcon/",
+"fecha": "2026-12-03T18:34+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Detenido un varón por destrozar máquinas y tornos de Metro en Callao por un valor de 2.000 euros",
+"url": "https://www.abc.es/espana/madrid/detenido-varon-destrozar-maquinas-tornos-metro-callao-20261203192109-nt.html",
+"fecha": "2026-12-03T18:33+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Muere un bebé de tres meses en Valencia por un paro cardíaco",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261203/muere-bebe-tres-meses-valencia-paro-cardiaco_488436.html",
+"fecha": "2026-12-03T18:33+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El Tribunal Europeo cierra la vía para revisar las sentencias del Constitucional que anularon condenas de los ERE",
+"url": "https://okdiario.com/andalucia/tribunal-europeo-cierra-via-revisar-sentencias-del-constitucional-que-anularon-condenas-ere-21338303",
+"fecha": "2026-12-03T18:31+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Lo más odiado | \"Sánchez se ríe de todos con Ceuta: ¿por qué teme tanto a Marruecos?\"",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/mas-odiado-etiquetan-radical-ceuta_4417408/",
+"fecha": "2026-12-03T18:30+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Cinco personas heridas en una colisión múltiple en la CM-420 a su paso por Campo de Criptana",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/colision-multiple-heridos-campo-criptana-1tna-1tps_4478466/",
+"fecha": "2026-12-03T18:30+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Una falsa alarma de bomba por una maleta abandonada obliga a desalojar parte de Sol con miles de personas asistiendo al inicio de la Navidad",
+"url": "https://okdiario.com/espana/falsa-alarma-bomba-maleta-abandonada-obliga-desalojar-parte-sol-miles-personas-asistiendo-inicio-navidad-21338324",
+"fecha": "2026-12-03T18:30+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El museo de Galicia en el que sentarse en una silla hace sonar una obra de arte",
+"url": "https://www.eldebate.com/espana/galicia/20261203/museo-galicia-sentarse-silla-hace-sonar-obra-arte_488372.html",
+"fecha": "2026-12-03T18:30+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Investigan a un joven de la provincia de Lugo por circular a 233 km/hora en la A-66 por Badajoz",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/conductor-investigado-exceso-velocidad-1tna-1tps_4478461/",
+"fecha": "2026-12-03T18:28+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Rollán admite que el PP valora tomar medidas legales por el ‘sorpasso’ del PSOE en Melilla",
+"url": "https://theobjective.com/espana/politica/2026-12-03/pp-medidas-legales-sorpasso-melilla/",
+"fecha": "2026-12-03T18:28+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Refog, la marca española creada por dos hermanos que aspira a conquistar la moda",
+"url": "https://theobjective.com/actualidad/2026-12-03/refog-marca-espanola/",
+"fecha": "2026-12-03T18:28+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "La Guardia Civil formula siete denuncias por conductas violentas en diferentes campos de fútbol",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/guardia-civil-sanciones-violencia-futbol-cordoba-1tna-1tps_4478459/",
+"fecha": "2026-12-03T18:27+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Prisión provisional para los dos detenidos en un narcopiso de Corea",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/palma-prision-trafico-drogas-1tna-1tps_4478460/",
+"fecha": "2026-12-03T18:27+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Justicia europea mira para otro lado y se niega a revisar el borrado penal a Chaves y Griñán en el caso ERE",
+"url": "https://www.eldebate.com/espana/andalucia/20261203/justicia-europea-mira-otro-lado-niega-revisar-borrado-penal-chaves-grnan-caso-ere_488434.html",
+"fecha": "2026-12-03T18:27+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Regantes y los gobiernos de Valencia, Murcia y Andalucía piden paralizar los planes del Segura hasta nuevo Gobierno",
+"url": "https://www.abc.es/espana/comunidad-valenciana/alicante/regantes-gobiernos-valencia-murcia-andalucia-piden-paralizar-20261203192408-nt.html",
+"fecha": "2026-12-03T18:24+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "María Corina Machado y la oposición esperan la vuelta de Edmundo González a Venezuela",
+"url": "https://theobjective.com/internacional/2026-12-03/maria-corina-machado-oposicion-esperan-vuelta-edmundo-gonzalez-venezuela/",
+"fecha": "2026-12-03T18:22+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Junqueras advierte que apelar únicamente al miedo “solo reforzará” al PP y Vox",
+"url": "https://www.lavanguardia.com/politica/20261203/11700278/junqueras-advierte-apelar-unicamente-miedo-reforzara-pp-vox.html",
+"fecha": "2026-12-03T18:21+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "La Justicia europea rechaza intervenir en la revisión del caso ERE y obliga a la Audiencia de Sevilla a acatar el borrado",
+"url": "https://www.elespanol.com/espana/andalucia/20261203/justicia-europea-rechaza-intervenir-revision-caso-ere-obliga-audiencia-sevilla-acatar-borrado/1003744483182_0.html",
+"fecha": "2026-12-03T18:20+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Colau llama a la izquierda a \"escuchar\" el deseo de cambio y conjurarse para no repetir errores",
+"url": "https://www.europapress.es/catalunya/noticia-colau-llama-izquierda-escuchar-deseo-cambio-conjurarse-no-repetir-errores-20261203191813.html",
+"fecha": "2026-12-03T18:18+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Los retos de Ceuta en Bruselas: blindar su españolidad y entrar en la Unión Aduanera sin perder sus ventajas fiscales",
+"url": "https://www.elespanol.com/espana/20261203/retos-ceuta-bruselas-blindar-espanolidad-entrar-union-aduanera-sin-perder-ventajas-fiscales/1003744482546_0.html",
+"fecha": "2026-12-03T18:17+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "La gestora del PSOE se reunirá el miércoles y tendrá un mandato amplio de entre tres y nueve meses",
+"url": "https://www.20minutos.es/nacional/gestora-psoe-se-reunira-miercoles-tendra-un-mandato-amplio-entre-tres-nueve-meses_7069444_0.html",
+"fecha": "2026-12-03T18:16+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Autobusos per rebre Puigdemont",
+"url": "https://www.ara.cat/politica/autobusos-rebre-puigdemont_25_5932544.html",
+"fecha": "2026-12-03T18:14+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "El presidente del Senado espera que la investidura de Feijóo sea entre el 15 y 20 de enero: \"Es un 'timing' ambicioso\"",
+"url": "https://www.europapress.es/nacional/noticia-presidente-senado-espera-investidura-feijoo-sea-15-20-enero-timing-ambicioso-20261203191235.html",
+"fecha": "2026-12-03T18:12+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "18:00H | 03 DIC 2026 | La Tarde",
+"url": "https://www.cope.es/programas/la-tarde/horas-completas/18-00h-03-dic-2026-tarde-20261203_3488035.html",
+"fecha": "2026-12-03T18:07+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Vox presume de tener las cuentas «más saneadas y auditadas» tras indicar el tribunal que no puede fiscalizarlas",
+"url": "https://www.eldebate.com/espana/20261203/vox-senala-tiene-cuentas-saneadas-auditadas-indicar-tribunal-no-puede-fiscalizarlas_488415.html",
+"fecha": "2026-12-03T18:07+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El Ibex 35 pierde un 0,29% y pone fin a cinco jornadas consecutivas de subidas",
+"url": "https://theobjective.com/economia/2026-12-03/ibex-35-pierde-fin-cinco-jornadas-consecutivas-subidas/",
+"fecha": "2026-12-03T18:04+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Descubren a quién pertenecían los huesos encontrados por un vecino en Noia en octubre",
+"url": "https://www.eldebate.com/espana/galicia/20261203/descubren-quien-pertenecian-huesos-encontrados-vecino-noia-octubre_488284.html",
+"fecha": "2026-12-03T18:00+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Gonzalo Álvarez, experto en criptografía y ciberseguridad: \"Quienes tengan bitcoins podrían perder todo su dinero: alguien podría firmar en su nombre y llevárselos sin que hayan hecho nada mal\"",
+"url": "https://www.cope.es/programas/la-tarde/noticias/gonzalo-alvarez-experto-criptografia-ciberseguridad-quienes-tengan-bitcoins-perder-dinero-alguien-firmar-nombre-llevarselos-hayan-hecho-mal-20261203_3488023.html",
+"fecha": "2026-12-03T17:59+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La Justicia europea rechaza intervenir en la revisión de las condenas del ‘caso ERE’",
+"url": "https://theobjective.com/espana/tribunales/2026-12-03/justicia-europea-rechaza-caso-ere/",
+"fecha": "2026-12-03T17:59+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El belén napolitano más antiguo de Europa regresa en todo su esplendor esta Navidad a Mallorca",
+"url": "https://www.eldebate.com/espana/baleares/20261203/belen-napolitano-antiguo-europa-regresa-todo-esplendor-esta-navidad-mallorca_488431.html",
+"fecha": "2026-12-03T17:59+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Presunción de inocencia y respeto a la justicia",
+"url": "https://www.cope.es/actualidad/linea-editorial/audios/presuncion-inocencia-respeto-justicia-20261203_3488003.html",
+"fecha": "2026-12-03T17:58+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "El TJUE rebutja estudiar la decisió del Constitucional d’anul·lar les condemnes dels ERO d’Andalusia",
+"url": "https://www.ara.cat/politica/tjue-rebutja-estudiar-decisio-constitucional-d-anul-lar-condemnes-dels-ero-d-andalusia_25_5932474.html",
+"fecha": "2026-12-03T17:57+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El presidente de Quirón Prevención se desmarca de la venta de la empresa de su mujer a González Amador",
+"url": "https://www.lavanguardia.com/politica/20261203/11700263/presidente-quiron-prevencion-desmarca-venta-empresa-mujer-gonzalez-amador.html",
+"fecha": "2026-12-03T17:49+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Aertec contribuye a la ampliación de las instalaciones industriales de Airbus en Cádiz",
+"url": "https://theobjective.com/tecnologia/2026-12-03/aertec-instalaciones-airbus-cadiz/",
+"fecha": "2026-12-03T17:48+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Muebles de diseño y obras de arte: la nueva estación-museo del metro de Barcelona",
+"url": "https://www.eldebate.com/espana/cataluna/barcelona/20261203/muebles-diseno-obras-arte-nueva-estacionmuseo-metro-barcelona_488420.html",
+"fecha": "2026-12-03T17:35+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Vox niega irregularidades en sus cuentas y acusa al Tribunal de Cuentas de lanzar una «cortina de humo» tras el informe de la UCO sobre Sánchez",
+"url": "https://okdiario.com/espana/vox-niega-irregularidades-sus-cuentas-acusa-tribunal-cuentas-lanzar-cortina-humo-informe-uco-sobre-sanchez-21337945",
+"fecha": "2026-12-03T17:33+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Condenada a casi cinco años de cárcel por llevar 10.000 euros y 90 gramos de cocaína en el coche en Pontevedra",
+"url": "https://www.eldebate.com/espana/galicia/20261203/condenada-casi-cinco-anos-carcel-llevar-10000-euros-90-gramos-cocaina-coche-pontevedra_488394.html",
+"fecha": "2026-12-03T17:32+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Compromís exige «responsabilidades» a Marlaska por la imputación de su número dos: «Jod... grave»",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261203/compromis-exige-responsabilidades-marlaska-imputacion-numero-dos-jod-grave_488411.html",
+"fecha": "2026-12-03T17:30+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "La hemeroteca golpea a Pablo Iglesias tras las denuncias de sus trabajadores: “La hipocresía hecha política”",
+"url": "https://www.larazon.es/espana/hemeroteca-golpea-pablo-iglesias-denuncias-sus-trabajadores-hipocresia-hecha-politica_202612036b11a7273ff32874f90b226a.html",
+"fecha": "2026-12-03T17:30+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca en libertad de expresión en campaña",
+"url": "https://www.elmundo.es/espana/2026/12/03/6b11a52afc6c8318558b45b7.html",
+"fecha": "2026-12-03T17:27+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Ayuso se presentará a la reelección como presidenta del PP de Madrid en el Congreso: \"Lo hago con ilusión y compromiso\"",
+"url": "https://www.europapress.es/madrid/noticia-ayuso-presentara-reeleccion-presidenta-pp-madrid-congreso-hago-ilusion-compromiso-20261203182239.html",
+"fecha": "2026-12-03T17:22+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Inhabilitada la directora de una escuela infantil de Segovia por malos tratos a bebés",
+"url": "https://okdiario.com/castilla-leon/inhabilitada-directora-escuela-infantil-segovia-malos-tratos-bebes-21336913",
+"fecha": "2026-12-03T17:22+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Guardia Civil recupera un manuscrito soriano del siglo XVI puesto a la venta en un portal de subastas",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261203/guardia-civil-recupera-manuscrito-soriano-siglo-xvi-puesto-venta-portal-subastas_488413.html",
+"fecha": "2026-12-03T17:21+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca en libertad de expresión en campaña",
+"url": "https://www.20minutos.es/nacional/una-jueza-rechaza-denuncia-begona-gomez-pp-por-su-video-con-ia-enmarca-libertad-expresion-campana_7069452_0.html",
+"fecha": "2026-12-03T17:19+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Transportes anuncia el fin de las obras Madrid-Andalucía tras el accidente de Urda, pero sin fecha de reapertura",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/alta-velocidad-madrid-andalucia-urda-1tps_4478422/",
+"fecha": "2026-12-03T17:11+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El Jefe de Estado Mayor del Ejército visita el Tercio Viejo de Sicilia 67, que combatió en Lepanto y tuvo a Cervantes entre sus filas",
+"url": "https://www.eldebate.com/espana/defensa/20261203/jefe-estado-mayor-ejercito-visita-tercio-viejo-sicilia-67-combatio-lepanto-tuvo-cervantes-entre-filas_488406.html",
+"fecha": "2026-12-03T17:11+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Inhabilitada la directora de la escuela infantil de Bernuy de Porreros (Segovia) que fue denunciada por malos tratos a los niños",
+"url": "https://www.elmundo.es/espana/2026/12/03/6b119f6efc6c83c4748b45be.html",
+"fecha": "2026-12-03T17:10+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Abascal agradece a Corina Machado su apoyo y amistad y reitera su compromiso con la transición en Venezuela",
+"url": "https://www.eldebate.com/espana/20261203/abascal-agradece-corina-machado-apoyo-amistad-reitera-compromiso-transicion-venezuela_488404.html",
+"fecha": "2026-12-03T17:10+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "José María Camarero, economista: \"Desde 2008, la presencia de cajeros en los pueblos se ha reducido un 40%. Hay que garantizar que todos tengan acceso al dinero en efectivo, vivan donde vivan\"",
+"url": "https://www.cope.es/programas/la-tarde/economia-de-bolsillo-en-la-tarde/noticias/jose-maria-camarero-economista-2008-presencia-cajeros-pueblos-reducido-40-hay-garantizar-todos-tengan-acceso-dinero-efectivo-vivan-vivan-20261203_3487994.html",
+"fecha": "2026-12-03T17:08+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Asociaciones de Guardias Civiles cargan contra Marlaska por «sembrar dudas» sobre la UCO",
+"url": "https://www.eldebate.com/espana/20261203/asociaciones-guardias-civiles-cargan-contra-marlaska-sembrar-dudas-sobre-uco_488405.html",
+"fecha": "2026-12-03T17:06+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "El Gobierno lanza tres días después de las elecciones 'Kill Democracy', el videojuego que busca convertir España en una dictadura",
+"url": "https://www.20minutos.es/nacional/gobierno-lanza-tres-dias-despues-las-elecciones-kill-democracy-videojuego-que-busca-convertir-espana-una-dictadura_7069343_0.html",
+"fecha": "2026-12-03T17:04+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Rufián, Colau i Abascal es colen a la universitat",
+"url": "https://www.ara.cat/politica/eleccions-generals/rufian-colau-abascal-colen-universitat_1_5932047.html",
+"fecha": "2026-12-03T17:03+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Adif termina de reparar la línea Madrid-Sevilla tras el accidente de Urda pero aún hará pruebas antes de reabrir la circulación",
+"url": "https://www.20minutos.es/nacional/adif-termina-reparar-linea-madrid-sevilla-tras-accidente-urda-pero-aun-hara-pruebas-antes-reabrir-circulacion_7069445_0.html",
+"fecha": "2026-12-03T17:01+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "“La desaparició de Diesel va ser una operació d’engany”",
+"url": "https://www.ara.cat/societat/desaparicio-diesel-operacio-d-engany_128_5932204.html",
+"fecha": "2026-12-03T17:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Una nova manera de fer comprensible la Tàrraco romana",
+"url": "https://www.ara.cat/cultura/patrimoni/preu-dels-ous-muralles-nou-mnat-comprensible-tarraco-romana_1_5932289.html",
+"fecha": "2026-12-03T17:00+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Zara sorprende en La Coruña con una tienda efímera de Navidad que recrea una antigua imprenta",
+"url": "https://www.eldebate.com/espana/galicia/20261203/zara-sorprende-coruna-tienda-efimera-navidad-recrea-antigua-imprenta_488320.html",
+"fecha": "2026-12-03T17:00+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El PSOE rompe con el BNG en Muros entre acusaciones de deslealtad y opacidad",
+"url": "https://www.eldebate.com/espana/galicia/20261203/psoe-rompe-bng-muros-entre-acusaciones-deslealtad-opacidad_488292.html",
+"fecha": "2026-12-03T17:00+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Paco Marhuenda: \"El PSOE afronta una refundación tras unos resultados que consolidan la mayoría de PP y Vox\"",
+"url": "https://www.larazon.es/espana/paco-marhuenda-psoe-afronta-refundacion-resultados-que-consolidan-mayoria-vox_202612036b11a0281a01822aa0b54492.html",
+"fecha": "2026-12-03T17:00+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca en libertad de expresión en campaña",
+"url": "https://www.europapress.es/nacional/noticia-jueza-rechaza-denuncia-begona-gomez-pp-video-ia-enmarca-libertad-expresion-campana-20261203175510.html",
+"fecha": "2026-12-03T16:55+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Ayuso se presentará a revalidar la presidencia del PP de Madrid en el próximo Congreso del partido",
+"url": "https://www.eldebate.com/espana/madrid/20261203/ayuso-presentara-revalidar-presidencia-pp-madrid-proximo-congreso-partido_488393.html",
+"fecha": "2026-12-03T16:48+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Lo que dejará de cobrar Tezanos cuando salga del CIS: más de 100.000 euros al año, más que el presidente del Gobierno",
+"url": "https://www.eldebate.com/espana/20261203/dejara-cobrar-tezanos-cuando-salga-cis-100000-euros-ano-presidente-gobierno-cns_488380.html",
+"fecha": "2026-12-03T16:41+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Magia, góspel y gastronomía: Ibiza se vuelca con la Navidad durante el puente de la Inmaculada",
+"url": "https://www.eldebate.com/espana/baleares/20261203/magia-gospel-gastronomia-ibiza-vuelca-navidad-durante-puente-inmaculada_488387.html",
+"fecha": "2026-12-03T16:39+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Los bomberos de Talavera de la Reina hallan el cuerpo sin vida de una persona durante la extinción de un incendio",
+"url": "https://www.eldebate.com/espana/castilla-la-mancha/20261203/bomberos-talavera-reina-hallan-cuerpo-vida-persona-durante-extincion-incendio_488390.html",
+"fecha": "2026-12-03T16:38+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El Tribunal de Cuentas no valida la contabilidad de Vox porque no facilita toda la información",
+"url": "https://www.lavanguardia.com/politica/20261203/11700182/tribunal-cuentas-evalua-resultados-vox-falta-datos.html",
+"fecha": "2026-12-03T16:33+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Ayuso anuncia que volverá a presentarse para ser reelegida como presidenta del PP de Madrid",
+"url": "https://okdiario.com/madrid/ayuso-anuncia-que-volvera-presentarse-ser-reelegida-como-presidenta-del-pp-madrid-21337329",
+"fecha": "2026-12-03T16:32+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "PP y Vox encuentran en Cuba su primer punto de encuentro para la política exterior: «Hay que recuperar el sentido de Estado»",
+"url": "https://okdiario.com/espana/pp-vox-encuentran-cuba-primer-punto-encuentro-politica-exterior-hay-que-recuperar-sentido-estado-21336800",
+"fecha": "2026-12-03T16:31+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Abascal responde a María Corina Machado tras su felicitación a Vox: “España estará con la transición”",
+"url": "https://www.larazon.es/espana/abascal-responde-maria-corina-machado-felicitacion-vox-espana-estara-transicion_202612036b119917d5ef9f61f4b8a728.html",
+"fecha": "2026-12-03T16:30+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Prisión provisional para el jefe de la Policía Local de Mijas tras su detención por el amaño de oposiciones",
+"url": "https://www.eldebate.com/espana/andalucia/malaga/20261203/prision-provisional-jefe-policia-local-mijas-detencion-amano-oposiciones_488381.html",
+"fecha": "2026-12-03T16:29+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Gregorio García, propietario de un restaurante en Granada: \"Ser Capital Europea de la Cultura 2031 era fundamental para la hostelería; llevamos 11 años luchando por este reconocimiento\"",
+"url": "https://www.cope.es/programas/la-tarde/noticias/gregorio-garcia-propietario-restaurante-granada-capital-europea-cultura-2031-fundamental-hosteleria-llevamos-11-anos-luchando-reconocimiento-20261203_3487970.html",
+"fecha": "2026-12-03T16:27+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Premios al sanchismo: la Pompeu Fabra distingue a Conde-Pumpido tras hacerlo con Nadia Calviño y Collboni",
+"url": "https://www.eldebate.com/espana/cataluna/20261203/premios-sanchismo-pompeu-fabra-distingue-condepumpido-hacerlo-nadia-calvino-collboni_488356.html",
+"fecha": "2026-12-03T16:17+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Los países de la UE pactan reubicar hasta 30.000 migrantes de España y otros países o compensar con hasta 600 millones en ayudas",
+"url": "https://www.20minutos.es/internacional/los-paises-ue-pactan-reubicar-hasta-30-000-migrantes-espana-otros-paises-compensar-con-hasta-600-millones-ayudas_7069410_0.html",
+"fecha": "2026-12-03T16:16+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Ayuso inaugura la Navidad madrileña en la Puerta del Sol, en directo",
+"url": "https://www.eldebate.com/espana/madrid/20261203/ayuso-inaugura-navidad-madrilena-puerta-sol-directo_488368.html",
+"fecha": "2026-12-03T16:15+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Baile de escaños en la Comunidad Valenciana: así pueden afectar el voto CERA y la Ley de Nietos a PP, PSOE, Vox y Compromís",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261203/baile-escanos-comunidad-valenciana-asi-pueden-afectar-voto-cera-ley-nietos-pp-psoe-vox-compromis_488350.html",
+"fecha": "2026-12-03T16:14+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Antonio García Mates, profesor de gestión financiera, sobre el riesgo de la deuda juvenil y las compras compulsivas: \"Se ha perdido el miedo a endeudarse y no ven el sobrevalor que pagan\"",
+"url": "https://www.cope.es/programas/la-tarde/noticias/antonio-garcia-mates-profesor-gestion-financiera-sobre-riesgo-deuda-juvenil-compras-compulsivas-perdido-miedo-endeudarse-no-ven-sobrevalor-pagan-20261203_3487948.html",
+"fecha": "2026-12-03T16:12+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Ana Granja (PP) comunica que padece cáncer de páncreas",
+"url": "https://www.eldebate.com/espana/galicia/20261203/ana-granja-pp-comunica-padece-cancer-pancreas_488367.html",
+"fecha": "2026-12-03T16:08+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Barcelona celebra los 800 años de san Francisco de Asís, el juglar de Dios que veía el mundo al revés",
+"url": "https://www.eldebate.com/espana/cataluna/barcelona/20261203/barcelona-celebra-800-anos-san-francisco-asis-juglar-dios-veia-mundo-reves_488311.html",
+"fecha": "2026-12-03T16:04+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Un conato de incendio siembra la alarma en la ‘Casa Judía’, ejemplo del ‘art déco’ valenciano de 1930",
+"url": "https://okdiario.com/comunidad-valenciana/conato-incendio-siembra-alarma-casa-judia-ejemplo-del-art-deco-valenciano-1930-21336219",
+"fecha": "2026-12-03T16:03+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Las olas de calor de este verano costarán a España 40.000 millones de euros por la caída de la actividad",
+"url": "https://www.infolibre.es/medioambiente/olas-calor-verano-costaran-espana-40-000-millones-euros-caida-actividad_1_2241969.html",
+"fecha": "2026-12-03T16:00+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Salvador Viada, exfiscal del Supremo: \"El informe de la UCO es complejo y bastante completo, pero contiene indicios que deben tenerse en cuenta. Algo parece que hay\"",
+"url": "https://www.cope.es/programas/la-tarde/noticias/salvador-viada-exfiscal-supremo-informe-uco-complejo-completo-contiene-indicios-deben-tenerse-cuenta-parece-hay-20261203_3487952.html",
+"fecha": "2026-12-03T15:57+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "La Fiscalía General deja en manos de Luzón la denuncia de Ábalos contra el Gobierno de Ayuso por los contratos de mascarillas",
+"url": "https://www.eldiario.es/politica/fiscalia-general-deja-manos-luzon-denuncia-abalos-gobierno-ayuso-contratos-mascarillas_1_13714735.html",
+"fecha": "2026-12-03T15:56+00:00"
+},
+{
+"medio": "ABC",
 "titulo": "Señor Feijóo, el primer viaje a Washington. Why not?",
 "url": "https://www.abc.es/espana/esteban-villarejo-senor-feijoo-primer-viaje-washington-why-not-20261203131925-nt.html",
+"fecha": "2026-12-03T15:55+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Abascal prepara su viaje a Venezuela para apoyar a Machado tras cerrar el pacto con el PP: «España estará con las elecciones libres»",
+"url": "https://okdiario.com/espana/abascal-prepara-viaje-venezuela-apoyar-machado-cerrar-pacto-pp-espana-estara-elecciones-libres-21336920",
 "fecha": "2026-12-03T15:55+00:00"
 },
 {
@@ -42,6 +948,12 @@
 "fecha": "2026-12-03T15:50+00:00"
 },
 {
+"medio": "20minutos",
+"titulo": "La jueza del caso Ceuta cita como investigada a la 'número dos' de Interior aunque no le atribuye \"responsabilidad penal alguna\"",
+"url": "https://www.20minutos.es/nacional/jueza-caso-ceuta-cita-como-investigada-numero-dos-interior-miercoles-pero-no-le-atribuye-responsabilidad-penal-alguna_7069384_0.html",
+"fecha": "2026-12-03T15:49+00:00"
+},
+{
 "medio": "ABC",
 "titulo": "José F. Peláez vuelve a declarar su amor a Valladolid: «No quiero que la gente del futuro se quede sólo con la crispación»",
 "url": "https://www.abc.es/espana/castilla-leon/pelaez-vuelve-declarar-amor-valladolid-quiero-gente-20261128203022-nt.html",
@@ -72,6 +984,12 @@
 "fecha": "2026-12-03T15:45+00:00"
 },
 {
+"medio": "El País",
+"titulo": "La jueza imputa a la ‘número dos’ de Marlaska por la gestión de la entrada masiva en Ceuta",
+"url": "https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html",
+"fecha": "2026-12-03T15:45+00:00"
+},
+{
 "medio": "El Debate",
 "titulo": "Cuatro señales que apuntan a un pacto rápido y estable entre el PP y Vox, lejos del ruido",
 "url": "https://www.eldebate.com/espana/20261203/cuatro-senales-apuntan-pacto-rapido-estable-entre-pp-vox-lejos-ruido_488230.html",
@@ -93,6 +1011,18 @@
 "medio": "El País",
 "titulo": "Un juzgado rechaza la denuncia de Begoña Gómez contra el PP por su vídeo con IA en la campaña electoral",
 "url": "https://elpais.com/espana/2026-12-03/un-juzgado-rechaza-la-denuncia-de-begona-gomez-contra-el-pp-por-su-video-con-ia-de-la-campana-electoral.html",
+"fecha": "2026-12-03T15:41+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Una motociclista atropella a una mujer que practicaba deporte y ambos resultan heridos",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/mujer-atropellada-motocicleta-oviedo-1tna-1tps_4478342/",
+"fecha": "2026-12-03T15:41+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Herido un camionero de 54 años tras salirse de la vía y volcar en Viana",
+"url": "https://www.elconfidencial.com/espana/2026-12-03/camionero-herido-vuelco-viana-1tna-1tps_4478343/",
 "fecha": "2026-12-03T15:41+00:00"
 },
 {
@@ -366,6 +1296,12 @@
 "fecha": "2026-12-03T14:58+00:00"
 },
 {
+"medio": "OKdiario",
+"titulo": "La Diputación de Valencia sitúa a un alcalde de la DANA en la cúpula de la principal plataforma de provincias europeas",
+"url": "https://okdiario.com/comunidad-valenciana/diputacion-valencia-situa-alcalde-dana-cupula-principal-plataforma-provincias-europeas-21334611",
+"fecha": "2026-12-03T14:58+00:00"
+},
+{
 "medio": "El Debate",
 "titulo": "Armengol promete neutralidad a los barones del PSOE para pilotar la sucesión de Sánchez",
 "url": "https://www.eldebate.com/espana/baleares/20261203/armengol-promete-neutralidad-barones-psoe-pilotar-sucesion-sanchez_488313.html",
@@ -414,6 +1350,12 @@
 "fecha": "2026-12-03T14:51+00:00"
 },
 {
+"medio": "El País",
+"titulo": "Los audios de la declaración del ex delegado del Gobierno en Ceuta: “No dimensionaban bien la situación que estábamos viviendo”",
+"url": "https://elpais.com/espana/2026-12-03/los-audios-de-la-declaracion-del-ex-delegado-del-gobierno-en-ceuta-no-dimensionaban-bien-lo-que-estaba-ocurriendo.html",
+"fecha": "2026-12-03T14:50+00:00"
+},
+{
 "medio": "La Vanguardia",
 "titulo": "El futuro Gobierno del PP desechará el Tratado de Barcelona de amistad entre España y Francia",
 "url": "https://www.lavanguardia.com/politica/20261203/11700076/tratado-barcelona-cae-legislatura-sanchez.html",
@@ -429,6 +1371,12 @@
 "medio": "ABC",
 "titulo": "Recuperan un manuscrito soriano del siglo XVI puesto a la venta en un portal de subastas",
 "url": "https://www.abc.es/espana/castilla-leon/recuperan-manuscrito-soriano-siglo-xvi-puesto-venta-20261203154556-nt.html",
+"fecha": "2026-12-03T14:47+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Caso libio: el llamamiento de la justicia francesa a una política ética",
+"url": "https://www.infolibre.es/mediapart/caso-libio-llamamiento-justicia-frances-politica-etica_129_2241960.html",
 "fecha": "2026-12-03T14:47+00:00"
 },
 {
@@ -2680,6 +3628,12 @@
 "titulo": "Guerra civil en el sanchismo: López, Alegría y Chivite lanzan a una mujer de paja mientras Bolaños busca el apoyo de Puente",
 "url": "https://okdiario.com/espana/guerra-civil-sanchismo-lopez-alegria-chivite-lanzan-mujer-paja-mientras-bolanos-busca-apoyo-puente-21328839",
 "fecha": "2026-12-03T04:50+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El PSOE de Madrid ya cuestiona a Óscar López como candidato tras ser impuesto por Sánchez: «No puede competir contra Ayuso»",
+"url": "https://okdiario.com/madrid/psoe-madrid-ya-cuestiona-oscar-lopez-como-candidato-ser-impuesto-sanchez-no-puede-competir-contra-ayuso-21327880",
+"fecha": "2026-12-03T04:48+00:00"
 },
 {
 "medio": "OKdiario",
@@ -132862,11 +133816,5 @@
 "titulo": "Alberto Núñez Feijóo, presidente del PP",
 "url": "https://www.cope.es/programas/herrera-en-cope/la-entrevista-de-las-9h-con-herrera/episodios/alberto-nunez-feijoo-presidente-pp-20261020_3458657.html",
 "fecha": "2026-10-20T07:48+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "“Venís del mundo de las putas y la coca”: a la derecha no le gusta el amor",
-"url": "https://www.infolibre.es/medios/venis-mundo-putas-coca-derecha-no-le-gusta-amor_1_2238707.html",
-"fecha": "2026-10-19T18:15+00:00"
 }
 ]

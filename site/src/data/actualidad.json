@@ -1,23 +1,23 @@
 {
-"actualizado": "2026-12-04T05:51+00:00",
+"actualizado": "2026-12-04T15:23+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
-"COPE": 117,
+"COPE": 115,
 "El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 30,
-"El Mundo": 52,
+"El Mundo": 53,
 "El País": 19,
 "Europa Press": 10,
-"infoLibre": 45,
+"infoLibre": 51,
 "La Vanguardia": 100,
 "Libertad Digital": 77,
 "OKdiario": 50,
 "RTVE": 180,
 "The Objective": 20,
-"20minutos": 37,
-"El Debate": 107,
+"20minutos": 31,
+"El Debate": 116,
 "La Razón": 15
 },
 "sin_feed": [
@@ -127,106 +127,8 @@
 },
 {
 "medios": 14,
-"desde": "2026-12-02T11:25+00:00",
-"hasta": "2026-12-03T16:41+00:00",
-"temas": [],
-"comunes": [
-"presidente",
-"cis",
-"tezanos",
-"dimite"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Tezanos presenta su carta de dimisión como presidente del CIS pero seguirá en el cargo hasta que se forme nuevo Gobierno",
-"url": "https://www.20minutos.es/nacional/tezanos-anuncia-que-dimitira-como-presidente-cis-cuando-se-forme-nuevo-gobierno-seguira-hasta-entonces-cargo_7068664_0.html",
-"fecha": "2026-12-02T11:34+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Tezanos presenta su dimisión como presidente del CIS",
-"url": "https://www.abc.es/espana/tezanos-presenta-dimision-presidente-cis-20261202122447-nt.html",
-"fecha": "2026-12-02T11:35+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Dimite José Félix Tezanos, presidente del CIS desde 2018",
-"url": "https://www.cope.es/actualidad/espana/noticias/dimite-jose-felix-tezanos-presidente-cis-2018-20261202_3486518.html",
-"fecha": "2026-12-02T11:47+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Tezanos dimite como presidente del CIS 48 horas después de la salida de Sánchez y otro batacazo en sus encuestas",
-"url": "https://www.elconfidencial.com/espana/2026-12-02/tezanos-dimite-presidente-cis-elecciones-generales-encuestas_4477161/",
-"fecha": "2026-12-02T11:25+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Lo que dejará de cobrar Tezanos cuando salga del CIS: más de 100.000 euros al año, más que el presidente del Gobierno",
-"url": "https://www.eldebate.com/espana/20261203/dejara-cobrar-tezanos-cuando-salga-cis-100000-euros-ano-presidente-gobierno-cns_488380.html",
-"fecha": "2026-12-03T16:41+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "José Félix Tezanos dimite como presidente del CIS tras advertir el PP que su primera decisión en el Gobierno sería despedirle",
-"url": "https://www.elespanol.com/espana/politica/20261202/jose-felix-tezanos-dimite-presidente-cis-advertir-pp-primera-decision-gobierno-despedirle/1003744480575_0.html",
-"fecha": "2026-12-02T11:30+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después",
-"url": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html",
-"fecha": "2026-12-02T11:51+00:00"
-},
-{
-"medio": "El País",
-"titulo": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
-"url": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html",
-"fecha": "2026-12-02T12:30+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "José Félix Tezanos dimite como presidente del CIS",
-"url": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
-"fecha": "2026-12-02T11:34+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Tezanos dimite como presidente del CIS, pero dice que seguirá en el cargo hasta que llegue el nuevo Gobierno",
-"url": "https://www.europapress.es/nacional/noticia-tezanos-dimite-presidente-cis-dice-seguira-cargo-llegue-nuevo-gobierno-20261202123310.html",
-"fecha": "2026-12-02T11:33+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "Tezanos presenta su dimisión como presidente del CIS tras la derrota de Sánchez",
-"url": "https://www.infolibre.es/politica/tezanos-presenta-dimision-presidente-cis-derrota-sanchez_1_2241909.html",
-"fecha": "2026-12-02T11:42+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Tezanos dimite como presidente del CIS tras la salida de Sánchez y la derrota del PSOE",
-"url": "https://www.larazon.es/espana/tezanos-dimite-como-presidente-cis-salida-sanchez-derrota-psoe_202612026b10039ff6da642efe002432.html",
-"fecha": "2026-12-02T11:40+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Tezanos dimite como presidente del CIS tras 8 años manipulando las encuestas en beneficio de Sánchez",
-"url": "https://okdiario.com/espana/tezanos-dimite-como-presidente-del-cis-8-anos-manipulando-encuestas-beneficio-sanchez-21325060",
-"fecha": "2026-12-02T11:30+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Tezanos dimite como presidente del CIS",
-"url": "https://theobjective.com/espana/2026-12-02/tezanos-dimite/",
-"fecha": "2026-12-02T11:28+00:00"
-}
-]
-},
-{
-"medios": 14,
 "desde": "2026-12-02T13:56+00:00",
-"hasta": "2026-12-04T00:28+00:00",
+"hasta": "2026-12-03T15:45+00:00",
 "temas": [
 "inmigracion",
 "impuestos"
@@ -327,6 +229,104 @@
 ]
 },
 {
+"medios": 14,
+"desde": "2026-12-02T11:25+00:00",
+"hasta": "2026-12-03T16:41+00:00",
+"temas": [],
+"comunes": [
+"presidente",
+"cis",
+"tezanos",
+"dimite"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Tezanos presenta su carta de dimisión como presidente del CIS pero seguirá en el cargo hasta que se forme nuevo Gobierno",
+"url": "https://www.20minutos.es/nacional/tezanos-anuncia-que-dimitira-como-presidente-cis-cuando-se-forme-nuevo-gobierno-seguira-hasta-entonces-cargo_7068664_0.html",
+"fecha": "2026-12-02T11:34+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Tezanos presenta su dimisión como presidente del CIS",
+"url": "https://www.abc.es/espana/tezanos-presenta-dimision-presidente-cis-20261202122447-nt.html",
+"fecha": "2026-12-02T11:35+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Dimite José Félix Tezanos, presidente del CIS desde 2018",
+"url": "https://www.cope.es/actualidad/espana/noticias/dimite-jose-felix-tezanos-presidente-cis-2018-20261202_3486518.html",
+"fecha": "2026-12-02T11:47+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Tezanos dimite como presidente del CIS 48 horas después de la salida de Sánchez y otro batacazo en sus encuestas",
+"url": "https://www.elconfidencial.com/espana/2026-12-02/tezanos-dimite-presidente-cis-elecciones-generales-encuestas_4477161/",
+"fecha": "2026-12-02T11:25+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Lo que dejará de cobrar Tezanos cuando salga del CIS: más de 100.000 euros al año, más que el presidente del Gobierno",
+"url": "https://www.eldebate.com/espana/20261203/dejara-cobrar-tezanos-cuando-salga-cis-100000-euros-ano-presidente-gobierno-cns_488380.html",
+"fecha": "2026-12-03T16:41+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "José Félix Tezanos dimite como presidente del CIS tras advertir el PP que su primera decisión en el Gobierno sería despedirle",
+"url": "https://www.elespanol.com/espana/politica/20261202/jose-felix-tezanos-dimite-presidente-cis-advertir-pp-primera-decision-gobierno-despedirle/1003744480575_0.html",
+"fecha": "2026-12-02T11:30+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después",
+"url": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html",
+"fecha": "2026-12-02T11:51+00:00"
+},
+{
+"medio": "El País",
+"titulo": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
+"url": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html",
+"fecha": "2026-12-02T12:30+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "José Félix Tezanos dimite como presidente del CIS",
+"url": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
+"fecha": "2026-12-02T11:34+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Tezanos dimite como presidente del CIS, pero dice que seguirá en el cargo hasta que llegue el nuevo Gobierno",
+"url": "https://www.europapress.es/nacional/noticia-tezanos-dimite-presidente-cis-dice-seguira-cargo-llegue-nuevo-gobierno-20261202123310.html",
+"fecha": "2026-12-02T11:33+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Tezanos presenta su dimisión como presidente del CIS tras la derrota de Sánchez",
+"url": "https://www.infolibre.es/politica/tezanos-presenta-dimision-presidente-cis-derrota-sanchez_1_2241909.html",
+"fecha": "2026-12-02T11:42+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Tezanos dimite como presidente del CIS tras la salida de Sánchez y la derrota del PSOE",
+"url": "https://www.larazon.es/espana/tezanos-dimite-como-presidente-cis-salida-sanchez-derrota-psoe_202612026b10039ff6da642efe002432.html",
+"fecha": "2026-12-02T11:40+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Tezanos dimite como presidente del CIS tras 8 años manipulando las encuestas en beneficio de Sánchez",
+"url": "https://okdiario.com/espana/tezanos-dimite-como-presidente-del-cis-8-anos-manipulando-encuestas-beneficio-sanchez-21325060",
+"fecha": "2026-12-02T11:30+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Tezanos dimite como presidente del CIS",
+"url": "https://theobjective.com/espana/2026-12-02/tezanos-dimite/",
+"fecha": "2026-12-02T11:28+00:00"
+}
+]
+},
+{
 "medios": 13,
 "desde": "2026-12-02T11:19+00:00",
 "hasta": "2026-12-02T12:27+00:00",
@@ -422,20 +422,116 @@
 ]
 },
 {
+"medios": 13,
+"desde": "2026-12-03T20:58+00:00",
+"hasta": "2026-12-04T14:17+00:00",
+"temas": [
+"energia"
+],
+"comunes": [
+"podemos",
+"belarra",
+"asamblea",
+"marzo",
+"convoca",
+"ione"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Ione Belarra dimite como líder de Podemos y anuncia una asamblea del partido para marzo",
+"url": "https://www.20minutos.es/nacional/dimite-ione-belarra-como-lider-podemos-anuncia-una-asamblea-partido-para-marzo_7069837_0.html",
+"fecha": "2026-12-04T12:40+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Ione Belarra se suma al descalabro de Podemos y convoca una asamblea extraordinaria en marzo",
+"url": "https://www.abc.es/espana/ione-belarra-deja-direccion-podemos-convoca-asamblea-20261204133929-nt.html",
+"fecha": "2026-12-04T14:17+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Ione Belarra deja la Secretaría General de Podemos y convoca una asamblea del partido para marzo",
+"url": "https://www.cope.es/actualidad/espana/noticias/ione-belarra-deja-secretaria-general-convoca-asamblea-partido-marzo-20261204_3488506.html",
+"fecha": "2026-12-04T12:47+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Belarra deja el liderazgo de Podemos y convoca una asamblea para renovar al partido en marzo",
+"url": "https://www.elconfidencial.com/espana/2026-12-04/belarra-deja-el-liderazgo-de-podemos-y-convoca-una-asamblea-para-renovar-al-partido-en-marzo_4478980/",
+"fecha": "2026-12-04T12:47+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Belarra anuncia que deja el liderazgo de Podemos tras desaparecer del Congreso el 29-N",
+"url": "https://www.eldebate.com/espana/20261204/belarra-anuncia-deja-liderazgo-podemos-desaparecer-congreso-29n_488669.html",
+"fecha": "2026-12-04T12:40+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Ione Belarra deja la secretaría general de Podemos y convoca una asamblea en marzo para elegir una nueva dirección",
+"url": "https://www.elespanol.com/espana/politica/20261204/ione-belarra-deja-secretaria-general-podemos-convoca-asamblea-marzo-elegir-nueva-direccion/1003744484100_0.html",
+"fecha": "2026-12-04T13:09+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
+"url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
+"fecha": "2026-12-04T13:24+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Belarra prepara la \"transición\" en Podemos tras su derrumbe entre dudas sobre su futuro como partido",
+"url": "https://www.eldiario.es/politica/belarra-prepara-transicion-derrumbe-dudas-futuro-partido_1_13711486.html",
+"fecha": "2026-12-03T20:58+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Belarra convoca asamblea ciudadana extraordinaria de Podemos en marzo y dejará el liderazgo del partido",
+"url": "https://www.europapress.es/nacional/noticia-belarra-convoca-asamblea-ciudadana-extraordinaria-podemos-marzo-dejara-liderazgo-partido-20261204133416.html",
+"fecha": "2026-12-04T12:34+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Ione Belarra abandona la dirección de Podemos y convoca para marzo una asamblea extraordinaria",
+"url": "https://www.infolibre.es/politica/ione-belarra-abandona-direccion-convoca-marzo-asamblea-extraordinaria_1_2242074.html",
+"fecha": "2026-12-04T12:43+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Ione Belarra dimite como secretaria general de Podemos y convoca una Asamblea Ciudadana: “Seguiré en las calles”",
+"url": "https://www.larazon.es/espana/ione-belarra-dimite-convoca-asamblea-ciudadana-podemos-seguire-calles_202612046b12b4821a01822aa0b63da1.html",
+"fecha": "2026-12-04T12:39+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Belarra deja la dirección de Podemos y convoca un congreso para el mes de marzo",
+"url": "https://www.lavanguardia.com/politica/20261204/11700994/belarra-deja-direccion-convoca-congreso-mes-marzo.html",
+"fecha": "2026-12-04T12:47+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Ione Belarra abandona el liderazgo de Podemos tras la debacle electoral",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-04/ione-belarra-abandona-el-liderazgo-de-podemos-tras-la-debacle-electoral-7502125/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-04T13:15+00:00"
+}
+]
+},
+{
 "medios": 10,
 "desde": "2026-12-03T12:32+00:00",
-"hasta": "2026-12-04T04:06+00:00",
+"hasta": "2026-12-04T05:18+00:00",
 "temas": [
 "impuestos",
 "justicia"
 ],
 "comunes": [
-"cerdan",
-"dolset",
 "sanchez",
+"dolset",
+"cerdan",
 "decidir",
-"pide",
 "diez",
+"pide",
 "anticorrupcion",
 "leire"
 ],
@@ -504,79 +600,8 @@
 },
 {
 "medios": 9,
-"desde": "2026-12-01T13:26+00:00",
-"hasta": "2026-12-01T14:43+00:00",
-"temas": [],
-"comunes": [
-"sira",
-"rego",
-"dimite",
-"cargo",
-"direccion",
-"ejecutiva",
-"deja"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Sira Rego dimite de su cargo en la dirección de IU pero seguirá como \"militante comunista\"",
-"url": "https://www.20minutos.es/nacional/sira-rego-dimite-su-cargo-direccion-iu-pero-seguira-como-militante-comunista_7068227_0.html",
-"fecha": "2026-12-01T14:43+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Sira Rego dimite de su cargo en la ejecutiva de Izquierda Unida: «Confío en que cada uno asumirá sus responsabilidades»",
-"url": "https://www.eldebate.com/espana/20261201/sira-rego-dimite-cargo-ejecutiva-izquierda-unida_487337.html",
-"fecha": "2026-12-01T13:26+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Sira Rego dimite de su cargo en la dirección de IU y visibiliza la crisis interna",
-"url": "https://elpais.com/espana/elecciones-generales/2026-12-01/sira-rego-dimite-de-su-cargo-en-la-direccion-de-iu-y-visibiliza-la-crisis-interna.html",
-"fecha": "2026-12-01T13:39+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Sira Rego deja la ejecutiva de IU tras el batacazo electoral y pide a la dirección de Maíllo \"responsabilidades\"",
-"url": "https://www.eldiario.es/politica/sira-rego-deja-ejecutiva-iu-batacazo-electoral-pide-responsabilidades-direccion-maillo_1_13708246.html",
-"fecha": "2026-12-01T13:27+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Sira Rego dimite de su cargo en la ejecutiva de IU tras el 29N: \"Confío en que cada uno asumirá responsabilidad\"",
-"url": "https://www.europapress.es/nacional/noticia-sira-rego-renuncia-ejecutiva-iu-29n-mensaje-interno-confio-cada-asuma-responsabilidad-20261201143251.html",
-"fecha": "2026-12-01T13:32+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "Sira Rego dimite de su cargo en la dirección de IU, pero no deja la política",
-"url": "https://www.infolibre.es/politica/sira-rego-dimite-cargo-direccion-iu-no-deja-politica_1_2241860.html",
-"fecha": "2026-12-01T13:37+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Sira Rego dimite de la Ejecutiva de IU tras el 29-N: \"Obliga a una nueva etapa\"",
-"url": "https://www.larazon.es/espana/sira-rego-dimite-ejecutiva-29n-obliga-nueva-etapa_202612016b0ed2f4c0d5c85b96cbfefb.html",
-"fecha": "2026-12-01T14:30+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Sira Rego deja su cargo en la dirección de IU y amplifica la crisis interna tras el desplome electoral",
-"url": "https://www.lavanguardia.com/politica/20261201/11698160/sira-rego-dimite-direccion-iu-amplifica-crisis-interna-desplome-electoral.html",
-"fecha": "2026-12-01T13:32+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Sira Rego dimite de la dirección de IU y deja un recado a Maíllo: \"Confío en que cada uno asumirá sus responsabilidades\"",
-"url": "https://www.libertaddigital.com/espana/politica/2026-12-01/sira-rego-dimite-de-la-direccion-de-iu-y-deja-un-recado-a-maillo-confio-en-que-cada-uno-asumira-sus-responsabilidades-7500401/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-01T14:29+00:00"
-}
-]
-},
-{
-"medios": 8,
 "desde": "2026-12-03T12:49+00:00",
-"hasta": "2026-12-03T18:57+00:00",
+"hasta": "2026-12-04T08:58+00:00",
 "temas": [
 "justicia"
 ],
@@ -586,8 +611,9 @@
 "denuncia",
 "rechaza",
 "video",
+"jueza",
 "campana",
-"jueza"
+"expresion"
 ],
 "titulares": [
 {
@@ -607,6 +633,12 @@
 "titulo": "La jutgessa rebutja la denúncia de Begoña Gómez contra el PP pel vídeo fet amb IA",
 "url": "https://www.ara.cat/politica/jutgessa-rebutja-denuncia-begona-gomez-pp-pel-video-fet-ia_25_5932587.html",
 "fecha": "2026-12-03T18:49+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Una jueza rechaza la denuncia de Begoña Gómez al PP por los vídeos con IA: «Es libertad de expresión»",
+"url": "https://www.eldebate.com/espana/20261204/jueza-rechaza-denuncia-begona-gomez-pp-videos-ia-libertad-expresion_488497.html",
+"fecha": "2026-12-04T08:58+00:00"
 },
 {
 "medio": "El Mundo",
@@ -641,22 +673,242 @@
 ]
 },
 {
-"medios": 7,
+"medios": 9,
+"desde": "2026-12-04T00:18+00:00",
+"hasta": "2026-12-04T11:47+00:00",
+"temas": [
+"energia"
+],
+"comunes": [
+"alcasec",
+"hacker",
+"blanqueo",
+"andaloussi",
+"detenidos",
+"anas",
+"narcotrafico",
+"hormiguero"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Detenidos el hacker Alcasec y el empresario Andaloussi tras una operación relacionada con el blanqueo de dinero del narcotráfico",
+"url": "https://www.20minutos.es/nacional/detenidos-hacker-alcasec-empresario-andaloussi-una-operacion-relacionada-con-blanqueo-dinero-narcotrafico_7069651_0.html",
+"fecha": "2026-12-04T09:26+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Detenido el 'hacker' Alcasec y Anas Andaloussi, colaborador de 'El hormiguero', en una operación por tráfico de drogas",
+"url": "https://www.elconfidencial.com/espana/2026-12-04/policia-detiene-hacker-trafico-drogas-1tps_4478720/",
+"fecha": "2026-12-04T09:44+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Detenidos Alcasec y Anas Andaloussi, colaborador de El Hormiguero, por narcotráfico, blanqueo y organización criminal",
+"url": "https://www.eldebate.com/espana/madrid/20261204/detenidos-alcasec-anas-andaloussi-colaborador-hormiguero-narcotrafico-blanqueo-organizacion-criminal_488534.html",
+"fecha": "2026-12-04T10:12+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Detenidos el 'hacker' Alcasec y el colaborador de 'El Hormiguero' y empresario Anas Andaloussi por blanqueo y narcotráfico",
+"url": "https://www.elespanol.com/espana/20261204/detenidos-hacker-colaborador-hormiguero-anas-andaloussi-blanqueo-capital-narcotrafico-alcasec/1003744483574_0.html",
+"fecha": "2026-12-04T09:36+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Detenidos Alcasec y Anas Andaloussi, colaborador de 'El Hormiguero', por narcotráfico, blanqueo y organización criminal",
+"url": "https://www.elmundo.es/espana/2026/12/04/6b119cccfdddff60658b45cb.html",
+"fecha": "2026-12-04T00:18+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Detenidos el ‘hacker’ Alcasec y un colaborador de ‘El hormiguero’ en una operación por blanqueo y drogas",
+"url": "https://elpais.com/espana/2026-12-04/detenido-el-hacker-alcasec-en-la-carcel-y-un-colaborador-de-el-hormiguero-en-una-operacion-por-blanqueo-y-drogas.html",
+"fecha": "2026-12-04T11:15+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "La Audiencia Nacional abre una nueva investigación contra el hacker Alcasec por narcotráfico y falsedad documental",
+"url": "https://www.eldiario.es/politica/audiencia-nacional-abre-nueva-investigacion-hacker-alcasec-narcotrafico-falsedad-documental_1_13716134.html",
+"fecha": "2026-12-04T09:35+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Detenido el hacker 'Alcasec' y el 'influencer' Anas Andaloussi por tráfico de drogas y blanqueo",
+"url": "https://www.europapress.es/nacional/noticia-detenido-hacker-alcasec-influencer-anas-andaloussi-operacion-trafico-drogas-20261204104202.html",
+"fecha": "2026-12-04T09:42+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Detenido el hacker Alcasec en una operación contra el tráfico de drogas en la cárcel",
+"url": "https://www.libertaddigital.com/madrid/2026-12-04/detenido-el-hacker-alcasec-en-una-operacion-contra-el-trafico-de-drogas-en-la-carcel-7501981/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-04T10:57+00:00"
+}
+]
+},
+{
+"medios": 9,
+"desde": "2026-12-04T12:14+00:00",
+"hasta": "2026-12-04T13:49+00:00",
+"temas": [
+"impuestos",
+"defensa",
+"justicia"
+],
+"comunes": [
+"fiscalia",
+"koldo",
+"defensa",
+"abre",
+"pagos",
+"investigacion",
+"garcia",
+"okdiario"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "La Fiscalía abre una investigación por los pagos de Okdiario para la defensa de Koldo García",
+"url": "https://www.abc.es/espana/fiscalia-abre-investigacion-pagos-okdiario-defensa-koldo-20261204142724-nt.html",
+"fecha": "2026-12-04T13:27+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "La Fiscalia obre una investigació sobre els pagaments d’‘Ok Diario’ a la defensa de Koldo García",
+"url": "https://www.ara.cat/politica/fiscalia-obre-investigacio-pagaments-d-ok-diario-defensa-koldo-garcia_25_5933364.html",
+"fecha": "2026-12-04T13:44+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Fiscalía abre una investigación tras la denuncia del PSOE contra el PP por los pagos a la defensa de Koldo",
+"url": "https://www.eldebate.com/espana/20261204/fiscalia-abre-investigacion-denuncia-psoe-contra-pp-pagos-defensa-koldo_488694.html",
+"fecha": "2026-12-04T13:11+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La Fiscalía investiga si el PP ofreció pagos a Koldo García tras denunciarlo el PSOE",
+"url": "https://www.elmundo.es/espana/2026/12/04/6b12bc68e4d4d8014f8b45bb.html",
+"fecha": "2026-12-04T13:25+00:00"
+},
+{
+"medio": "El País",
+"titulo": "La Fiscalía abre una investigación tras la denuncia contra el PP por los pagos de ‘Okdiario’ a la defensa de Koldo García",
+"url": "https://elpais.com/espana/2026-12-04/la-fiscalia-abre-una-investigacion-sobre-los-pagos-de-okdiario-a-la-defensa-de-koldo-garcia.html",
+"fecha": "2026-12-04T13:49+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "La Fiscalía abre una investigación contra el PP, Inda y Okdiario por los pagos para la defensa de Koldo García",
+"url": "https://www.eldiario.es/politica/fiscalia-abre-investigacion-pp-inda-okdiario-pagos-defensa-koldo-garcia_1_13716941.html",
+"fecha": "2026-12-04T12:14+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La Fiscalía abre diligencias para investigar los pagos de la editora de OkDiario a la exabogada de Koldo",
+"url": "https://www.infolibre.es/justicia/fiscalia-abre-diligencias-investigar-pagos-editora-okdiario-exabogada-koldo_1_2242069.html",
+"fecha": "2026-12-04T12:26+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "La Fiscalía abre una investigación al PP y a Ok Diario por el pago de la defensa de Koldo García",
+"url": "https://www.lavanguardia.com/politica/20261204/11700965/fiscalia-abre-investigacion-pp-ok-diario-pago-defensa-koldo-garcia.html",
+"fecha": "2026-12-04T12:34+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La Fiscalía abre una investigación sobre los presuntos pagos para la defensa de Koldo",
+"url": "https://theobjective.com/espana/tribunales/2026-12-04/fiscalia-investigacion-pagos-koldo/",
+"fecha": "2026-12-04T12:53+00:00"
+}
+]
+},
+{
+"medios": 9,
+"desde": "2026-12-03T10:44+00:00",
+"hasta": "2026-12-04T14:05+00:00",
+"temas": [],
+"comunes": [
+"vox",
+"sanchez",
+"querella",
+"bolanos",
+"uco",
+"supremo",
+"informe",
+"moncloa"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Vox se querella contra Sánchez y Bolaños y solicita al Supremo un registro en Moncloa tras el informe de la UCO",
+"url": "https://www.20minutos.es/nacional/vox-se-querella-contra-sanchez-bolanos-solicita-supremo-un-registro-moncloa-tras-informe-uco_7069340_0.html",
+"fecha": "2026-12-03T14:29+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe que les vincula con caso Leire",
+"url": "https://www.abc.es/espana/supremo-rechaza-querella-vox-sanchez-bolanos-informe-20261204145028-nt.html",
+"fecha": "2026-12-04T13:51+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Vox se querella ante el Supremo contra Sánchez y Bolaños tras el informe de la UCO y pide que se registre la Moncloa",
+"url": "https://www.eldebate.com/espana/20261203/vox-querella-ante-supremo-contra-sanchez-bolanos-informe-uco-pide-registre-moncloa_488163.html",
+"fecha": "2026-12-03T11:31+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO sobre el 'caso cloacas'",
+"url": "https://www.elmundo.es/espana/2026/12/03/6b11500621efa074378b4580.html",
+"fecha": "2026-12-03T11:48+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Vox se querella en el Supremo contra Sánchez y pide que la UCO registre La Moncloa",
+"url": "https://www.eldiario.es/politica/vox-querella-supremo-sanchez-bolanos-informe-uco_1_13713557.html",
+"fecha": "2026-12-03T10:49+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO y pide al Supremo que se registre Moncloa",
+"url": "https://www.europapress.es/nacional/noticia-vox-querella-contra-sanchez-bolanos-informe-uco-pide-supremo-registre-moncloa-20261203120047.html",
+"fecha": "2026-12-03T11:00+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños con la que pedía registrar Moncloa",
+"url": "https://www.larazon.es/espana/supremo-rechaza-tramitar-querella-vox-sanchez-bolanos-que-pedia-registrar-moncloa_202612046b12c8a1cbdd9a279d91effa.html",
+"fecha": "2026-12-04T14:05+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO y pide al juez que registre la Moncloa",
+"url": "https://okdiario.com/espana/vox-querella-contra-sanchez-bolanos-informe-uco-pide-juez-que-registre-moncloa-21333751",
+"fecha": "2026-12-03T10:44+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por los informes de la UCO",
+"url": "https://theobjective.com/espana/tribunales/2026-12-04/supremo-querella-vox/",
+"fecha": "2026-12-04T12:57+00:00"
+}
+]
+},
+{
+"medios": 8,
 "desde": "2026-12-03T11:52+00:00",
-"hasta": "2026-12-03T15:31+00:00",
+"hasta": "2026-12-03T21:57+00:00",
 "temas": [
 "inmigracion",
 "defensa"
 ],
 "comunes": [
 "ceuta",
-"atentado",
 "gravisimo",
+"atentado",
 "rey",
 "bruselas",
-"fronteras",
-"entrada",
-"masiva"
+"fronteras"
 ],
 "titulares": [
 {
@@ -700,6 +952,76 @@
 "titulo": "El rey Felipe VI señala como \"gravísimo atentado\" la crisis de Ceuta y pide que las fronteras de la UE sean solo una",
 "url": "https://www.eldiario.es/politica/rey-felipe-vi-senala-gravisimo-atentado-crisis-ceuta-pide-fronteras-ue-sean_1_13713667.html",
 "fecha": "2026-12-03T11:52+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El Rey Felipe VI pide en Bruselas protección para Ceuta y Melilla y tacha de «gravísimo atentado» la invasión de julio",
+"url": "https://okdiario.com/espana/rey-felipe-vi-pide-bruselas-proteccion-ceuta-melilla-tacha-gravisimo-atentado-invasion-julio-21339273",
+"fecha": "2026-12-03T21:57+00:00"
+}
+]
+},
+{
+"medios": 8,
+"desde": "2026-12-03T14:08+00:00",
+"hasta": "2026-12-04T14:37+00:00",
+"temas": [
+"vivienda"
+],
+"comunes": [
+"tribunal",
+"cuentas",
+"vox",
+"rechaza"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El Tribunal de Cuentas suspende a Vox por no reflejar el alcance real de sus cuentas",
+"url": "https://www.20minutos.es/nacional/tribunal-cuentas-suspende-vox-por-no-reflejar-alcance-real-sus-cuentas_7069338_0.html",
+"fecha": "2026-12-03T14:26+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El Tribunal de Cuentas rechaza validar las cuentas de Vox por limitaciones que no dejan ver su situación financiera",
+"url": "https://www.abc.es/espana/tribunal-cuentas-rechaza-validar-cuentas-vox-limitaciones-20261204080853-nt.html",
+"fecha": "2026-12-04T14:37+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El Tribunal de Cuentas suspende las políticas de construcción de vivienda pública",
+"url": "https://www.eldebate.com/espana/20261204/tribunal-cuentas-suspende-politicas-construccion-vivienda-publica_488656.html",
+"fecha": "2026-12-04T12:19+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El Tribunal de Cuentas rechaza avalar la contabilidad de Vox por las \"limitaciones\" de la información que ha entregado",
+"url": "https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html",
+"fecha": "2026-12-03T20:24+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "El Tribunal de Cuentas rechaza validar las cuentas de Vox por limitaciones que no dejan ver su situación financiera",
+"url": "https://www.europapress.es/nacional/noticia-tribunal-cuentas-suspende-vox-no-reflejar-alcance-real-cuentas-20261203150813.html",
+"fecha": "2026-12-03T14:08+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El Tribunal de Cuentas no valida la contabilidad de Vox porque no facilita toda la información",
+"url": "https://www.lavanguardia.com/politica/20261203/11700182/tribunal-cuentas-evalua-resultados-vox-falta-datos.html",
+"fecha": "2026-12-03T16:33+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Vox niega irregularidades en sus cuentas y acusa al Tribunal de Cuentas de lanzar una «cortina de humo» tras el informe de la UCO sobre Sánchez",
+"url": "https://okdiario.com/espana/vox-niega-irregularidades-sus-cuentas-acusa-tribunal-cuentas-lanzar-cortina-humo-informe-uco-sobre-sanchez-21337945",
+"fecha": "2026-12-03T17:33+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El Tribunal de Cuentas rechaza validar las cuentas de Vox por falta de información",
+"url": "https://theobjective.com/espana/politica/2026-12-03/tribunal-cuentas-rechaza-validar-cuentas-vox-falta-informacion/",
+"fecha": "2026-12-03T14:40+00:00"
 }
 ]
 },
@@ -711,14 +1033,14 @@
 "inmigracion"
 ],
 "comunes": [
-"pasaporte",
 "begona",
 "gomez",
-"sanchez",
+"pasaporte",
 "quitarle",
+"sanchez",
 "sinsentido",
 "dimision",
-"madrid"
+"arraigo"
 ],
 "titulares": [
 {
@@ -761,69 +1083,13 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-01T08:42+00:00",
-"hasta": "2026-12-02T11:02+00:00",
-"temas": [
-"inmigracion",
-"defensa"
-],
-"comunes": [
-"denegado",
-"asilo",
-"ceuta",
-"400",
-"policia",
-"agentes",
-"migrantes"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "La Policía despliega a 400 agentes en Ceuta para buscar a inmigrantes con asilo denegado",
-"url": "https://www.eldebate.com/espana/20261201/policia-despliega-400-agentes-ceuta-buscar-inmigrantes-asilo-denegado_487127.html",
-"fecha": "2026-12-01T08:57+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Decenas de migrantes en Ceuta con asilo denegado se escapan de un nuevo operativo policial para no regresar a Marruecos",
-"url": "https://www.elmundo.es/espana/2026/12/02/6b0fe84fe4d4d88b1c8b4597.html",
-"fecha": "2026-12-02T09:44+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Redada policial en Ceuta para interceptar a migrantes con el asilo denegado",
-"url": "https://www.larazon.es/espana/redada-policial-ceuta-interceptar-migrantes-asilo-denegado_202612016b0e91f3f6da642efeff4312.html",
-"fecha": "2026-12-01T09:23+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Unos 400 agentes de la Policía Nacional buscan en Ceuta a migrantes con asilo denegado",
-"url": "https://www.lavanguardia.com/politica/20261201/11697880/400-agentes-policia-nacional-buscan-ceuta-migrantes-asilo-denegado.html",
-"fecha": "2026-12-01T09:53+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La Policía despliega a 400 agentes en Ceuta para buscar ilegales con asilo denegado",
-"url": "https://okdiario.com/espana/policia-despliega-400-agentes-ceuta-buscar-ilegales-asilo-denegado-21313906",
-"fecha": "2026-12-01T09:32+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Unos 400 agentes de la Policía buscan en Ceuta a inmigrantes con asilo denegado",
-"url": "https://theobjective.com/espana/2026-12-01/400-agentes-policia-nacional-ceuta-inmigrantes/",
-"fecha": "2026-12-01T08:42+00:00"
-}
-]
-},
-{
-"medios": 6,
 "desde": "2026-12-02T18:39+00:00",
 "hasta": "2026-12-02T20:38+00:00",
 "temas": [],
 "comunes": [
+"control",
 "garantia",
 "sanchez",
-"control",
 "haber",
 "uco",
 "niega",
@@ -871,166 +1137,7 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-02T12:35+00:00",
-"hasta": "2026-12-03T12:14+00:00",
-"temas": [],
-"comunes": [
-"uco",
-"sanchez",
-"investigar",
-"trama",
-"pide",
-"relacion",
-"pedro",
-"leire"
-],
-"titulares": [
-{
-"medio": "COPE",
-"titulo": "La UCO pide investigar a Pedro Sánchez",
-"url": "https://www.cope.es/actualidad/linea-editorial/noticias/uco-pide-investigar-pedro-sanchez-20261203_3487588.html",
-"fecha": "2026-12-03T12:14+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE",
-"url": "https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html",
-"fecha": "2026-12-02T12:57+00:00"
-},
-{
-"medio": "El País",
-"titulo": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
-"url": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html",
-"fecha": "2026-12-02T16:08+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "La UCO pide investigar la relación de Pedro Sánchez con la trama Leire Díez y le otorga un \"papel relevante y de responsabilidad\"",
-"url": "https://www.eldiario.es/politica/uco-pide-investigar-pedro-sanchez-supuesta-relacion-trama-leire-diez_1_13711256.html",
-"fecha": "2026-12-02T13:09+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "La UCO pide investigar la relación de Pedro Sánchez con la trama del 'caso Leire'",
-"url": "https://www.infolibre.es/politica/uco-pide-investigar-relacion-pedro-sanchez-trama-caso-leire_1_2241916.html",
-"fecha": "2026-12-02T12:35+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Sánchez acusa a la UCO de investigarle sin garantías y niega cualquier relación con la trama",
-"url": "https://www.larazon.es/espana/sanchez-acusa-uco-investigarle-garantias-niega-cualquier-relacion-trama_202612026b1065c1f6da642efe006d61.html",
-"fecha": "2026-12-02T18:38+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-03T10:44+00:00",
-"hasta": "2026-12-03T14:29+00:00",
-"temas": [],
-"comunes": [
-"uco",
-"sanchez",
-"vox",
-"querella",
-"moncloa",
-"bolanos",
-"informe",
-"registre"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Vox se querella contra Sánchez y Bolaños y solicita al Supremo un registro en Moncloa tras el informe de la UCO",
-"url": "https://www.20minutos.es/nacional/vox-se-querella-contra-sanchez-bolanos-solicita-supremo-un-registro-moncloa-tras-informe-uco_7069340_0.html",
-"fecha": "2026-12-03T14:29+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Vox se querella ante el Supremo contra Sánchez y Bolaños tras el informe de la UCO y pide que se registre la Moncloa",
-"url": "https://www.eldebate.com/espana/20261203/vox-querella-ante-supremo-contra-sanchez-bolanos-informe-uco-pide-registre-moncloa_488163.html",
-"fecha": "2026-12-03T11:31+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO sobre el 'caso cloacas'",
-"url": "https://www.elmundo.es/espana/2026/12/03/6b11500621efa074378b4580.html",
-"fecha": "2026-12-03T11:48+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Vox se querella en el Supremo contra Sánchez y pide que la UCO registre La Moncloa",
-"url": "https://www.eldiario.es/politica/vox-querella-supremo-sanchez-bolanos-informe-uco_1_13713557.html",
-"fecha": "2026-12-03T10:49+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO y pide al Supremo que se registre Moncloa",
-"url": "https://www.europapress.es/nacional/noticia-vox-querella-contra-sanchez-bolanos-informe-uco-pide-supremo-registre-moncloa-20261203120047.html",
-"fecha": "2026-12-03T11:00+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO y pide al juez que registre la Moncloa",
-"url": "https://okdiario.com/espana/vox-querella-contra-sanchez-bolanos-informe-uco-pide-juez-que-registre-moncloa-21333751",
-"fecha": "2026-12-03T10:44+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-03T14:08+00:00",
-"hasta": "2026-12-03T20:24+00:00",
-"temas": [],
-"comunes": [
-"cuentas",
-"vox",
-"tribunal",
-"rechaza",
-"informacion"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El Tribunal de Cuentas suspende a Vox por no reflejar el alcance real de sus cuentas",
-"url": "https://www.20minutos.es/nacional/tribunal-cuentas-suspende-vox-por-no-reflejar-alcance-real-sus-cuentas_7069338_0.html",
-"fecha": "2026-12-03T14:26+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "El Tribunal de Cuentas rechaza avalar la contabilidad de Vox por las \"limitaciones\" de la información que ha entregado",
-"url": "https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html",
-"fecha": "2026-12-03T20:24+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "El Tribunal de Cuentas rechaza validar las cuentas de Vox por limitaciones que no dejan ver su situación financiera",
-"url": "https://www.europapress.es/nacional/noticia-tribunal-cuentas-suspende-vox-no-reflejar-alcance-real-cuentas-20261203150813.html",
-"fecha": "2026-12-03T14:08+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El Tribunal de Cuentas no valida la contabilidad de Vox porque no facilita toda la información",
-"url": "https://www.lavanguardia.com/politica/20261203/11700182/tribunal-cuentas-evalua-resultados-vox-falta-datos.html",
-"fecha": "2026-12-03T16:33+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Vox niega irregularidades en sus cuentas y acusa al Tribunal de Cuentas de lanzar una «cortina de humo» tras el informe de la UCO sobre Sánchez",
-"url": "https://okdiario.com/espana/vox-niega-irregularidades-sus-cuentas-acusa-tribunal-cuentas-lanzar-cortina-humo-informe-uco-sobre-sanchez-21337945",
-"fecha": "2026-12-03T17:33+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El Tribunal de Cuentas rechaza validar las cuentas de Vox por falta de información",
-"url": "https://theobjective.com/espana/politica/2026-12-03/tribunal-cuentas-rechaza-validar-cuentas-vox-falta-informacion/",
-"fecha": "2026-12-03T14:40+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-03T18:59+00:00",
+"desde": "2026-12-03T19:36+00:00",
 "hasta": "2026-12-03T21:58+00:00",
 "temas": [
 "defensa",
@@ -1038,13 +1145,13 @@
 "justicia"
 ],
 "comunes": [
-"salvado",
 "jove",
 "amnistia",
+"salvado",
 "verde",
 "luz",
-"tjue",
-"justicia"
+"justicia",
+"tjue"
 ],
 "titulares": [
 {
@@ -1060,10 +1167,10 @@
 "fecha": "2026-12-03T20:27+00:00"
 },
 {
-"medio": "Ara",
-"titulo": "El TJUE dona llum verda a l’amnistia de Jové i Salvadó",
-"url": "https://www.ara.cat/politica/tjue-dona-llum-verda-l-amnistia-jove-salvado_1_5932589.html",
-"fecha": "2026-12-03T18:59+00:00"
+"medio": "El País",
+"titulo": "El TJUE no admite las cuestiones prejudiciales del Superior de Cataluña sobre la amnistía de Jové y Salvadó",
+"url": "https://elpais.com/espana/2026-12-03/el-tjue-no-admite-las-cuestiones-prejudiciales-del-superior-de-cataluna-sobre-la-amnistia-de-jove-y-salvado.html",
+"fecha": "2026-12-03T20:14+00:00"
 },
 {
 "medio": "La Vanguardia",
@@ -1086,150 +1193,56 @@
 ]
 },
 {
-"medios": 5,
-"desde": "2026-12-01T06:03+00:00",
-"hasta": "2026-12-01T08:24+00:00",
+"medios": 6,
+"desde": "2026-12-04T10:10+00:00",
+"hasta": "2026-12-04T12:56+00:00",
 "temas": [
-"energia"
+"inmigracion"
 ],
 "comunes": [
-"agentes",
-"madrid",
-"barcelona",
-"civil",
-"guardia",
-"macrooperacion",
-"mossos",
-"narcotrafico"
+"melilla",
+"anomalias",
+"electoral",
+"junta",
+"llevara",
+"voto"
 ],
 "titulares": [
-{
-"medio": "20minutos",
-"titulo": "Macrooperación contra el narcotráfico: 1.000 agentes de Mossos y Guardia Civil realizan más de 35 registros en Barcelona y Madrid",
-"url": "https://www.20minutos.es/nacional/macrooperacion-contra-narcotrafico-1-000-agentes-realizan-mas-35-registros-barcelona-madrid_7067910_0.html",
-"fecha": "2026-12-01T06:16+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Los Mossos y la Guardia Civil despliegan 1.000 agentes en Barcelona y en Madrid en una operación contra el tráfico de drogas",
-"url": "https://www.abc.es/espana/mossos-guardia-civil-despliegan-1000-agentes-barcelona-20261201072451-nt.html",
-"fecha": "2026-12-01T06:26+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Despliegan un millar de agentes en una macrooperación contra el crimen organizado en Barcelona y Madrid",
-"url": "https://www.cope.es/emisoras/catalunya/barcelona-provincia/barcelona/noticias/despliegan-millar-agentes-macrooperacion-crimen-organizado-barcelona-madrid-20261201_3485548.html",
-"fecha": "2026-12-01T08:24+00:00"
-},
 {
 "medio": "El Confidencial",
-"titulo": "Mil agentes de Mossos, Guardia Civil y Aduanas lanzan una macrooperación contra el narcotráfico en Barcelona y Madrid",
-"url": "https://www.elconfidencial.com/espana/cataluna/2026-12-01/operacion-trafico-drogas-barcelona-mossos-1tps_4476101/",
-"fecha": "2026-12-01T06:03+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Mil agentes de Mossos, Guardia Civil y Aduanas desarrollan una macrooperación contra el narcotráfico en Barcelona y Madrid",
-"url": "https://okdiario.com/espana/mil-agentes-mossos-guardia-civil-aduanas-desarrollan-macrooperacion-contra-narcotrafico-barcelona-madrid-21313468",
-"fecha": "2026-12-01T07:16+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-01T08:41+00:00",
-"hasta": "2026-12-01T11:52+00:00",
-"temas": [
-"impuestos"
-],
-"comunes": [
-"153",
-"hidrocarburos",
-"millones",
-"sector",
-"euros",
-"fraude",
-"detenidos",
-"desarticulada"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Desarticulada una organización criminal internacional por un fraude de 153 millones de euros en el sector de los hidrocarburos",
-"url": "https://www.20minutos.es/nacional/desarticulada-una-organizacion-criminal-internacional-por-un-fraude-153-millones-euros-sector-los-hidrocarburos_7067962_0.html",
-"fecha": "2026-12-01T08:41+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Diecinueve detenidos por un fraude de 153 millones de euros en el sector de hidrocarburos",
-"url": "https://www.cope.es/actualidad/espana/noticias/diecinueve-detenidos-fraude-153-millones-euros-sector-hidrocarburos-20261201_3485607.html",
-"fecha": "2026-12-01T10:01+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Detenidos 19 integrantes de una trama que defraudó 153 millones en impuestos de hidrocarburos en cuatro años",
-"url": "https://elpais.com/espana/2026-12-01/detenidos-19-integrantes-de-una-trama-que-eludio-el-pago-de-153-millones-en-impuestos-de-hidrocarburos-en-cuatro-anos.html",
-"fecha": "2026-12-01T11:52+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Desarticulada una trama en el sector de hidrocarburos con 19 detenidos por un fraude de 153 millones de euros",
-"url": "https://www.europapress.es/nacional/noticia-desarticulada-trama-sector-hidrocarburos-19-detenidos-fraude-153-millones-euros-20261201095308.html",
-"fecha": "2026-12-01T08:53+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La UCO destapa un fraude de 153 millones de euros en el sector de los hidrocarburos",
-"url": "https://theobjective.com/espana/tribunales/2026-12-01/uco-fraude-153-millones-hidrocarburos/",
-"fecha": "2026-12-01T09:09+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-01T06:41+00:00",
-"hasta": "2026-12-02T03:30+00:00",
-"temas": [],
-"comunes": [
-"sanchez",
-"elegir",
-"sucesor",
-"psoe",
-"mayo",
-"despues",
-"oscar",
-"lopez"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "El PSOE se inclina por elegir al sucesor de Sánchez después del 23 de mayo",
-"url": "https://www.abc.es/espana/psoe-inclina-elegir-sucesor-sanchez-partir-junio-20261201012759-nt.html",
-"fecha": "2026-12-01T06:41+00:00"
+"titulo": "El PP se quejará a la Junta Electoral por \"anomalías\" en Melilla y no descarta denunciar",
+"url": "https://www.elconfidencial.com/espana/2026-12-04/pp-estudia-acciones-legales-melilla-1tps_4478776/",
+"fecha": "2026-12-04T10:33+00:00"
 },
 {
 "medio": "El Debate",
-"titulo": "Los socialistas de Castilla y León discrepan sobre los tiempos para elegir al sucesor de Sánchez",
-"url": "https://www.eldebate.com/espana/castilla-y-leon/20261202/socialistas-castilla-leon-discrepan-sobre-tiempos-elegir-sucesor-sanchez_487317.html",
-"fecha": "2026-12-02T03:30+00:00"
+"titulo": "El PP de Melilla llevará a la Junta Electoral «anomalías» en el voto del 29N y valora acciones legales",
+"url": "https://www.eldebate.com/espana/20261204/pp-melilla-llevara-junta-electoral-anomalias-voto-29n-valora-acciones-legales_488543.html",
+"fecha": "2026-12-04T10:10+00:00"
 },
 {
 "medio": "El Mundo",
-"titulo": "Sectores del PSOE-M discrepan de Óscar López y ven precipitado elegir al sucesor de Sánchez \"cuanto antes\": \"Antes de mayo no dará tiempo a la reflexión\"",
-"url": "https://www.elmundo.es/madrid/2026/12/02/6b0f086bfdddffb51f8b45c6.html",
-"fecha": "2026-12-02T00:10+00:00"
+"titulo": "El PP de Melilla llevará a la Junta Electoral \"anomalías\" en el voto del 29-N y no descarta acciones legales",
+"url": "https://www.elmundo.es/espana/2026/12/04/6b1291d2fdddff9d0c8b4573.html",
+"fecha": "2026-12-04T10:14+00:00"
 },
 {
-"medio": "infoLibre",
-"titulo": "Guerra abierta en el PSOE por elegir al sucesor de Sánchez antes o después de las elecciones de 2027",
-"url": "https://www.infolibre.es/politica/guerra-abierta-psoe-elegir-sucesor-sanchez-despues-elecciones-2027_1_2241884.html",
-"fecha": "2026-12-01T20:01+00:00"
+"medio": "Europa Press",
+"titulo": "PSOE gana también el voto CERA en Melilla mientras el PP local presentará anomalías en las elecciones ante la JE",
+"url": "https://www.europapress.es/ceuta-y-melilla/noticia-psoe-gana-tambien-voto-cera-melilla-mientras-pp-estudia-pedir-repeticion-29n-irregularidades-20261204131120.html",
+"fecha": "2026-12-04T12:11+00:00"
 },
 {
-"medio": "The Objective",
-"titulo": "Óscar López pide primarias urgentes en el PSOE para elegir al sucesor de Sánchez",
-"url": "https://theobjective.com/espana/politica/2026-12-01/oscar-lopez-primarias-urgentes-psoe-elegir-sucesor-sanchez/",
-"fecha": "2026-12-01T21:50+00:00"
+"medio": "La Vanguardia",
+"titulo": "El PP llevará a la Junta Electoral “anomalías” en Melilla durante las elecciones del 29-N",
+"url": "https://www.lavanguardia.com/politica/20261204/11701010/pp-llevara-junta-electoral-anomalias-melilla-elecciones-29-n.html",
+"fecha": "2026-12-04T12:56+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El PP lleva ante la Junta Electoral las \"anomalías\" detectadas tras la victoria del PSOE en Melilla",
+"url": "https://www.libertaddigital.com/espana/2026-12-04/el-pp-lleva-a-la-junta-electoral-las-anomalias-a-favor-del-psoe-en-melilla-7502027/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-04T11:59+00:00"
 }
 ]
 },
@@ -1242,12 +1255,12 @@
 "territorio"
 ],
 "comunes": [
+"canarias",
 "dirigia",
 "cayuco",
-"canarias",
 "muertos",
-"senegal",
 "200",
+"senegal",
 "menos",
 "naufragar"
 ],
@@ -1286,195 +1299,49 @@
 },
 {
 "medios": 5,
-"desde": "2026-12-01T13:02+00:00",
-"hasta": "2026-12-03T04:30+00:00",
-"temas": [
-"territorio"
-],
+"desde": "2026-12-02T12:35+00:00",
+"hasta": "2026-12-02T18:38+00:00",
+"temas": [],
 "comunes": [
 "sanchez",
-"poderes",
-"traspaso",
-"feijoo",
-"preve",
-"hablar"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Los equipos de Sánchez y Feijóo contactan para empezar a hablar del traspaso de poderes y del Consejo Europeo",
-"url": "https://www.20minutos.es/nacional/los-equipos-sanchez-feijoo-contactan-para-empezar-hablar-traspaso-poderes-consejo-europeo_7068409_0.html",
-"fecha": "2026-12-01T19:35+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Sánchez prevé un contacto con Feijóo en los próximos días para iniciar el traspaso de poderes",
-"url": "https://www.abc.es/espana/moncloa-preve-contacto-sanchez-feijoo-proximos-dias-20261201151203-nt.html",
-"fecha": "2026-12-01T19:46+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Sánchez prevé contactar con Feijóo antes del 18 de diciembre para hablar del traspaso de poderes",
-"url": "https://www.eldebate.com/espana/20261201/sanchez-preve-contactar-feijoo-antes-18-diciembre-hablar-traspaso-poderes_487370.html",
-"fecha": "2026-12-01T15:14+00:00"
-},
-{
-"medio": "El País",
-"titulo": "El PP promete llegar “hasta donde se pueda” contra Sánchez en pleno traspaso de poderes",
-"url": "https://elpais.com/espana/elecciones-generales/2026-12-03/el-pp-promete-llegar-hasta-donde-se-pueda-contra-sanchez-en-pleno-traspaso-de-poderes.html",
-"fecha": "2026-12-03T04:30+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Sánchez prevé una cita con Feijóo para llevar a Bruselas su posición y un traspaso de poderes “elegante”",
-"url": "https://www.lavanguardia.com/politica/20261201/11698128/sanchez-preve-cita-feijoo-llevar-bruselas-posicion-traspaso-poderes-elegante.html",
-"fecha": "2026-12-01T13:02+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-02T12:56+00:00",
-"hasta": "2026-12-03T05:04+00:00",
-"temas": [
-"impuestos"
-],
-"comunes": [
+"trama",
+"relacion",
 "uco",
-"sanchez",
-"papel",
-"cloacas",
-"relevante",
-"pregunta",
 "pide",
+"investigar",
+"leire",
 "pedro"
 ],
 "titulares": [
 {
-"medio": "20minutos",
-"titulo": "La UCO atribuye a Pedro Sánchez un \"papel relevante\" en las cloacas y el juez pregunta a Fiscalía si pide su imputación al Supremo",
-"url": "https://www.20minutos.es/nacional/uco-pide-investigar-investigar-sanchez-por-las-cloacas-psoe-le-atribuye-un-papel-relevante-organizacion_7068716_0.html",
-"fecha": "2026-12-02T12:56+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "La UCO pide investigar a Pedro Sánchez por su \"papel relevante en la organización criminal\" de las cloacas de Ferraz: sigue en directo la última hora",
-"url": "https://www.cope.es/actualidad/espana/al-minuto/uco-pide-investigar-pedro-sanchez-papel-relevante-organizacion-criminal-cloacas-ferraz-sigue-directo-ultima-hora-20261202_3486661.html",
-"fecha": "2026-12-02T16:02+00:00"
-},
-{
 "medio": "El Debate",
-"titulo": "Sánchez queda al borde de un nuevo horizonte judicial tras el informe de la UCO que señala su papel «relevante» en las cloacas",
-"url": "https://www.eldebate.com/espana/20261203/sanchez-queda-borde-nuevo-horizonte-judicial-informe-uco-senala-papel-relevante-cloacas_488009.html",
-"fecha": "2026-12-03T05:04+00:00"
+"titulo": "La UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE",
+"url": "https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html",
+"fecha": "2026-12-02T12:57+00:00"
 },
 {
-"medio": "El Mundo",
-"titulo": "La UCO implica a Sánchez en el caso Cloacas y le atribuye \"un papel relevante y de responsabilidad en su relación directa con la organización criminal\"",
-"url": "https://www.elmundo.es/espana/2026/12/02/6b10149be9cf4a87318b45a5.html",
-"fecha": "2026-12-02T14:24+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Pedraz pregunta a la Fiscalía si eleva el ‘caso de las cloacas’ al Supremo tras descubrir la UCO el «papel relevante» de Sánchez",
-"url": "https://okdiario.com/espana/pedraz-pregunta-fiscalia-si-eleva-caso-cloacas-supremo-descubrir-uco-papel-relevante-sanchez-21326700",
-"fecha": "2026-12-02T13:23+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-01T07:28+00:00",
-"hasta": "2026-12-03T07:41+00:00",
-"temas": [],
-"comunes": [
-"directo",
-"hora",
-"ultima",
-"sanchez",
-"pedro",
-"actualidad",
-"politica",
-"vox"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Informe de la UCO sobre Pedro Sánchez, en directo | Emiliano García-Page no cree que la dimisión de Pedro Sánchez esté relacionada con el informe de la UCO",
-"url": "https://www.20minutos.es/nacional/directo-ultimas-noticias-politica-uco-sanchez-acuerdo-pp-vox-gobierno-gestora-psoe_7069023_6.html",
-"fecha": "2026-12-03T06:44+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Pedro Sánchez, última hora en directo | El PSOE, \"absolutamente tranquilo\" tras el informe de la UCO sobre Sánchez",
-"url": "https://www.elespanol.com/espana/politica/20261202/ultima-hora-politica-directo-psoe-gobierno-pedro-sanchez/1003744480132_10.html",
-"fecha": "2026-12-02T13:59+00:00"
+"medio": "El País",
+"titulo": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
+"url": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html",
+"fecha": "2026-12-02T16:08+00:00"
 },
 {
 "medio": "elDiario.es",
-"titulo": "Última hora sobre la actualidad política, en directo",
-"url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13706953.html",
-"fecha": "2026-12-01T07:28+00:00"
+"titulo": "La UCO pide investigar la relación de Pedro Sánchez con la trama Leire Díez y le otorga un \"papel relevante y de responsabilidad\"",
+"url": "https://www.eldiario.es/politica/uco-pide-investigar-pedro-sanchez-supuesta-relacion-trama-leire-diez_1_13711256.html",
+"fecha": "2026-12-02T13:09+00:00"
 },
 {
-"medio": "Europa Press",
-"titulo": "Última hora de Pedro Sánchez, en directo: el caso Leire Díez, el futuro del PSOE y los contactos PP-Vox",
-"url": "https://www.europapress.es/nacional/noticia-ultima-hora-pedro-sanchez-directo-caso-leire-diez-futuro-psoe-contactos-pp-vox-20261203084104.html",
-"fecha": "2026-12-03T07:41+00:00"
+"medio": "infoLibre",
+"titulo": "La UCO pide investigar la relación de Pedro Sánchez con la trama del 'caso Leire'",
+"url": "https://www.infolibre.es/politica/uco-pide-investigar-relacion-pedro-sanchez-trama-caso-leire_1_2241916.html",
+"fecha": "2026-12-02T12:35+00:00"
 },
 {
-"medio": "OKdiario",
-"titulo": "Última hora de la actualidad política, en directo hoy: PP y Vox comienzan a posicionarse antes de emprender las negociaciones para formar gobierno",
-"url": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-pp-vox-comienzan-posicionarse-antes-emprender-negociaciones-formar-gobierno-21322514",
-"fecha": "2026-12-02T11:25+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-01T08:47+00:00",
-"hasta": "2026-12-03T16:29+00:00",
-"temas": [],
-"comunes": [
-"local",
-"policia",
-"mijas",
-"civil",
-"guardia",
-"jefe",
-"sede",
-"registra"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "La Guardia civil registra la sede de la Policía Local de Mijas",
-"url": "https://www.abc.es/espana/andalucia/malaga/guardia-civil-registra-sede-policia-local-mijas-20261201092844-nts.html",
-"fecha": "2026-12-01T08:47+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Prisión provisional para el jefe de la Policía Local de Mijas tras su detención por el amaño de oposiciones",
-"url": "https://www.eldebate.com/espana/andalucia/malaga/20261203/prision-provisional-jefe-policia-local-mijas-detencion-amano-oposiciones_488381.html",
-"fecha": "2026-12-03T16:29+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "La Guardia Civil registra la sede de la Policía Local de Mijas y varias empresas",
-"url": "https://www.lavanguardia.com/politica/20261201/11698058/guardia-civil-registra-sede-policia-local-mijas-empresas.html",
-"fecha": "2026-12-01T12:04+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Detenido el jefe de la Policía Local de Mijas por presuntas irregularidades en contratos públicos",
-"url": "https://www.libertaddigital.com/andalucia/2026-12-01/detenido-el-jefe-de-la-policia-local-de-mijas-por-presuntas-irregularidades-en-contratos-publicos-7500485/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-01T16:26+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La Guardia Civil detiene al jefe de la Policía Local de Mijas (Málaga)",
-"url": "https://okdiario.com/andalucia/guardia-civil-detiene-jefe-policia-local-mijas-malaga-21318366",
-"fecha": "2026-12-01T15:56+00:00"
+"medio": "La Razón",
+"titulo": "Sánchez acusa a la UCO de investigarle sin garantías y niega cualquier relación con la trama",
+"url": "https://www.larazon.es/espana/sanchez-acusa-uco-investigarle-garantias-niega-cualquier-relacion-trama_202612026b1065c1f6da642efe006d61.html",
+"fecha": "2026-12-02T18:38+00:00"
 }
 ]
 },
@@ -1487,11 +1354,11 @@
 "abascal",
 "feijoo",
 "gobierno",
+"primer",
 "futuro",
 "contacto",
-"primer",
-"negociaciones",
-"reunieron"
+"madrid",
+"negociaciones"
 ],
 "titulares": [
 {
@@ -1527,47 +1394,100 @@
 ]
 },
 {
-"medios": 4,
-"desde": "2026-12-01T12:34+00:00",
-"hasta": "2026-12-01T19:16+00:00",
+"medios": 5,
+"desde": "2026-12-04T12:09+00:00",
+"hasta": "2026-12-04T13:46+00:00",
 "temas": [
-"inmigracion",
-"defensa"
+"justicia"
 ],
 "comunes": [
-"exdelegado",
-"interior",
-"marruecos",
-"ceuta",
-"invasion",
-"gobierno",
-"ensalzar",
-"asegura"
+"leire",
+"asume",
+"querella",
+"correos",
+"audiencia",
+"juanma",
+"serrano",
+"diez"
 ],
 "titulares": [
 {
-"medio": "ABC",
-"titulo": "El exdelegado del Gobierno en Ceuta asegura ante la jueza que Interior le pidió elogiar a Marruecos antes de la invasión",
-"url": "https://www.abc.es/espana/exdelegado-gobierno-ceuta-declara-interior-pidio-elogiar-20261201135426-nt.html",
-"fecha": "2026-12-01T19:16+00:00"
+"medio": "20minutos",
+"titulo": "La Audiencia Nacional asume la querella de Vox contra Leire Díez y Juanma Serrano por las irregularidades en contratos de Correos",
+"url": "https://www.20minutos.es/nacional/audiencia-nacional-asume-querella-vox-contra-leire-diez-juanma-serrano-por-las-irregularidades-contratos-correos_7069887_0.html",
+"fecha": "2026-12-04T13:40+00:00"
 },
 {
-"medio": "COPE",
-"titulo": "El exdelegado del Gobierno en Ceuta acusa a Interior de presionarle para elogiar a Marruecos ante la crisis",
-"url": "https://www.cope.es/actualidad/espana/noticias/exdelegado-gobierno-ceuta-declara-interior-le-presiono-elogiar-marruecos-invasion-20261201_3485861.html",
-"fecha": "2026-12-01T17:38+00:00"
+"medio": "Europa Press",
+"titulo": "La AN asume la querella de Vox contra Leire y Juanma Serrano por contratos de Correos y prorroga la instrucción",
+"url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-asume-querella-vox-contra-leire-diez-juanma-serrano-contratos-correos-20261204141636.html",
+"fecha": "2026-12-04T13:16+00:00"
 },
 {
-"medio": "El Debate",
-"titulo": "El exdelegado del Gobierno en Ceuta asegura que fue una orden de Interior la que le llevó a «ensalzar» a Marruecos durante la invasión",
-"url": "https://www.eldebate.com/espana/20261201/ex-delegado-gobierno-ceuta-asegura-orden-interior-le-llevo-ensalzar-marruecos_487108.html",
-"fecha": "2026-12-01T12:52+00:00"
+"medio": "La Razón",
+"titulo": "Pedraz asume una nueva querella contra Leire Díez y avisa que practicará más diligencias en el caso cloacas",
+"url": "https://www.larazon.es/espana/pedraz-asume-querella-vox-leire-diez-exjefe-gabinete-sanchez_202612046b12c42ccbdd9a279d91ea49.html",
+"fecha": "2026-12-04T13:46+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Pedraz asume en la Audiencia Nacional la querella contra Leire Díez y Juanma Serrano por su papel en Correos",
+"url": "https://www.libertaddigital.com/espana/2026-12-04/pedraz-asume-en-la-audiencia-nacional-la-querella-contra-leire-diez-y-juanma-serrano-por-su-papel-en-correos-7502047/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-04T12:09+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La Audiencia asume la querella de Vox contra Leire por la presunta corrupción en Correos",
+"url": "https://theobjective.com/espana/tribunales/2026-12-04/audiencia-querella-vox-leire-corrupcion-correos/",
+"fecha": "2026-12-04T13:25+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-12-02T07:24+00:00",
+"hasta": "2026-12-04T14:50+00:00",
+"temas": [],
+"comunes": [
+"directo",
+"ultima",
+"hora",
+"pedro",
+"sanchez",
+"politica",
+"actualidad",
+"vox"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Informe de la UCO sobre Pedro Sánchez, en directo | Emiliano García-Page no cree que la dimisión de Pedro Sánchez esté relacionada con el informe de la UCO",
+"url": "https://www.20minutos.es/nacional/directo-ultimas-noticias-politica-uco-sanchez-acuerdo-pp-vox-gobierno-gestora-psoe_7069023_6.html",
+"fecha": "2026-12-03T06:44+00:00"
 },
 {
 "medio": "El Español",
-"titulo": "El exdelegado de Ceuta revela que Interior le ordenó ensalzar \"la colaboración de Marruecos\" el día previo a la invasión",
-"url": "https://www.elespanol.com/espana/tribunales/20261201/exdelegado-gobierno-ceuta-declara-interior-ordeno-ensalzar-colaboracion-marruecos-invasion/1003744479269_0.html",
-"fecha": "2026-12-01T12:34+00:00"
+"titulo": "Pedro Sánchez, última hora en directo | El PSOE, \"absolutamente tranquilo\" tras el informe de la UCO sobre Sánchez",
+"url": "https://www.elespanol.com/espana/politica/20261202/ultima-hora-politica-directo-psoe-gobierno-pedro-sanchez/1003744480132_10.html",
+"fecha": "2026-12-02T13:59+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Última hora sobre la actualidad política, en directo",
+"url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13709911.html",
+"fecha": "2026-12-02T07:24+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Última hora de Pedro Sánchez, en directo: el caso Leire Díez, el futuro del PSOE y los contactos PP-Vox",
+"url": "https://www.europapress.es/nacional/noticia-ultima-hora-pedro-sanchez-directo-caso-leire-diez-futuro-psoe-contactos-pp-vox-20261203084104.html",
+"fecha": "2026-12-03T07:41+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Última hora de la actualidad política, en directo hoy: PP y Vox comienzan a posicionarse antes de emprender las negociaciones para formar gobierno",
+"url": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-pp-vox-comienzan-posicionarse-antes-emprender-negociaciones-formar-gobierno-21322514",
+"fecha": "2026-12-02T11:25+00:00"
 }
 ]
 },
@@ -1577,12 +1497,12 @@
 "hasta": "2026-12-02T03:04+00:00",
 "temas": [],
 "comunes": [
-"comision",
-"pide",
 "sanchez",
 "gestora",
-"armengol",
 "psoe",
+"armengol",
+"comision",
+"pide",
 "lidere",
 "dimision"
 ],
@@ -1615,83 +1535,42 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-01T13:35+00:00",
-"hasta": "2026-12-02T04:00+00:00",
+"desde": "2026-12-01T20:01+00:00",
+"hasta": "2026-12-02T03:30+00:00",
 "temas": [],
 "comunes": [
-"consejo",
+"sucesor",
 "sanchez",
-"estado",
-"134",
-"incorporara",
-"cobrara",
-"aforado",
-"000"
+"elegir",
+"psoe",
+"lopez",
+"oscar",
+"discrepan"
 ],
 "titulares": [
-{
-"medio": "20minutos",
-"titulo": "Una ley de Zapatero permitirá a Sánchez permanecer aforado con un sueldo de 134.000 euros al año en el Consejo de Estado",
-"url": "https://www.20minutos.es/nacional/una-ley-zapatero-permitira-sanchez-permanecer-aforado-con-un-sueldo-134-000-euros-ano-consejo-estado_7068300_0.html",
-"fecha": "2026-12-02T04:00+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Sánchez se incorporará al Consejo de Estado tras abandonar el Ejecutivo",
-"url": "https://www.cope.es/actualidad/espana/noticias/sanchez-incorporara-consejo-abandonar-ejecutivo-20261201_3485827.html",
-"fecha": "2026-12-01T13:35+00:00"
-},
 {
 "medio": "El Debate",
-"titulo": "Sánchez cobrará 134.000 euros y mantendrá el aforamiento si se incorpora al Consejo de Estado",
-"url": "https://www.eldebate.com/espana/20261201/sanchez-cobrara-134000-euros-mantendra-aforamiento-incorpora-consejo-estado_487433.html",
-"fecha": "2026-12-01T16:25+00:00"
+"titulo": "Los socialistas de Castilla y León discrepan sobre los tiempos para elegir al sucesor de Sánchez",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261202/socialistas-castilla-leon-discrepan-sobre-tiempos-elegir-sucesor-sanchez_487317.html",
+"fecha": "2026-12-02T03:30+00:00"
 },
 {
-"medio": "OKdiario",
-"titulo": "Sánchez se incorporará al Consejo de Estado: seguirá aforado y cobrará 134.446 € al año",
-"url": "https://okdiario.com/espana/sanchez-incorporara-consejo-estado-seguira-aforado-cobrara-134-446-ano-21318423",
-"fecha": "2026-12-01T15:23+00:00"
-}
-]
+"medio": "El Mundo",
+"titulo": "Sectores del PSOE-M discrepan de Óscar López y ven precipitado elegir al sucesor de Sánchez \"cuanto antes\": \"Antes de mayo no dará tiempo a la reflexión\"",
+"url": "https://www.elmundo.es/madrid/2026/12/02/6b0f086bfdddffb51f8b45c6.html",
+"fecha": "2026-12-02T00:10+00:00"
 },
 {
-"medios": 4,
-"desde": "2026-12-02T09:57+00:00",
-"hasta": "2026-12-02T11:33+00:00",
-"temas": [],
-"comunes": [
-"camion",
-"tren",
-"zaragoza",
-"conductora",
-"arrolla",
-"renfe"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Un tren de Renfe arrolla a un camión en un paso a nivel en Zaragoza y muere la conductora",
-"url": "https://www.abc.es/espana/aragon/muere-conductora-camion-arrollada-tren-paso-nivel-20261202111924-nt.html",
-"fecha": "2026-12-02T11:33+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Un tren arrolla a un camión en Zaragoza y quedan atrapados los conductores",
-"url": "https://www.libertaddigital.com/espana/2026-12-02/un-tren-arrolla-a-un-camion-en-zaragoza-y-deja-atrapados-a-los-conductores-7500776/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-02T10:15+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Un tren de pasajeros arrolla a un camión en El Burgo de Ebro (Zaragoza): la conductora ha fallecido y el maquinista está muy grave",
-"url": "https://okdiario.com/espana/tren-pasajeros-arrolla-camion-burgo-ebro-zaragoza-conductora-fallecido-21323990",
-"fecha": "2026-12-02T10:20+00:00"
+"medio": "infoLibre",
+"titulo": "Guerra abierta en el PSOE por elegir al sucesor de Sánchez antes o después de las elecciones de 2027",
+"url": "https://www.infolibre.es/politica/guerra-abierta-psoe-elegir-sucesor-sanchez-despues-elecciones-2027_1_2241884.html",
+"fecha": "2026-12-01T20:01+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "Un tren de Renfe choca con un camión en Zaragoza y causa la muerte de su conductora",
-"url": "https://theobjective.com/economia/transporte/2026-12-02/tren-colisiona-vehiculo-zaragoza/",
-"fecha": "2026-12-02T09:57+00:00"
+"titulo": "Óscar López pide primarias urgentes en el PSOE para elegir al sucesor de Sánchez",
+"url": "https://theobjective.com/espana/politica/2026-12-01/oscar-lopez-primarias-urgentes-psoe-elegir-sucesor-sanchez/",
+"fecha": "2026-12-01T21:50+00:00"
 }
 ]
 },
@@ -1701,12 +1580,12 @@
 "hasta": "2026-12-02T11:43+00:00",
 "temas": [],
 "comunes": [
-"semanas",
-"zelenski",
 "primeras",
 "feijoo",
-"reunira",
-"2027"
+"zelenski",
+"semanas",
+"2027",
+"reunira"
 ],
 "titulares": [
 {
@@ -1741,14 +1620,14 @@
 "hasta": "2026-12-02T13:34+00:00",
 "temas": [],
 "comunes": [
-"rechaza",
 "gestora",
+"rechaza",
 "jordi",
-"armengol",
 "sevilla",
-"pide",
-"casting",
-"tiempo"
+"armengol",
+"psoe",
+"tiempo",
+"casting"
 ],
 "titulares": [
 {
@@ -1785,10 +1664,10 @@
 "territorio"
 ],
 "comunes": [
+"sanchez",
 "amnistia",
 "uco",
 "habra",
-"sanchez",
 "avisa",
 "informe"
 ],
@@ -1825,14 +1704,14 @@
 "hasta": "2026-12-02T15:54+00:00",
 "temas": [],
 "comunes": [
-"hecho",
-"mucho",
 "vox",
+"hecho",
 "trabajo",
-"avanza",
+"mucho",
 "rapido",
 "acuerdo",
-"quiere"
+"quiere",
+"avanza"
 ],
 "titulares": [
 {
@@ -1863,6 +1742,48 @@
 },
 {
 "medios": 4,
+"desde": "2026-12-02T13:01+00:00",
+"hasta": "2026-12-02T16:02+00:00",
+"temas": [],
+"comunes": [
+"sanchez",
+"uco",
+"relevante",
+"papel",
+"caso",
+"apunta",
+"leire",
+"diez"
+],
+"titulares": [
+{
+"medio": "COPE",
+"titulo": "La UCO pide investigar a Pedro Sánchez por su \"papel relevante en la organización criminal\" de las cloacas de Ferraz: sigue en directo la última hora",
+"url": "https://www.cope.es/actualidad/espana/al-minuto/uco-pide-investigar-pedro-sanchez-papel-relevante-organizacion-criminal-cloacas-ferraz-sigue-directo-ultima-hora-20261202_3486661.html",
+"fecha": "2026-12-02T16:02+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La UCO implica a Sánchez en el caso Cloacas y le atribuye \"un papel relevante y de responsabilidad en su relación directa con la organización criminal\"",
+"url": "https://www.elmundo.es/espana/2026/12/02/6b10149be9cf4a87318b45a5.html",
+"fecha": "2026-12-02T14:24+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La UCO apunta que Sánchez tuvo un \"papel relevante y de responsabilidad\" en el 'caso Leire Díez'",
+"url": "https://www.europapress.es/nacional/noticia-uco-apunta-sanchez-tuvo-papel-relevante-responsabilidad-caso-leire-diez-20261202140142.html",
+"fecha": "2026-12-02T13:01+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "La UCO apunta a la participación de Pedro Sánchez en la trama de Leire Díez",
+"url": "https://www.lavanguardia.com/politica/20261202/11699098/uco-apunta-participacion-pedro-sanchez-trama-leire-diez.html",
+"fecha": "2026-12-02T13:05+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-12-02T12:30+00:00",
 "hasta": "2026-12-02T16:05+00:00",
 "temas": [
@@ -1871,14 +1792,14 @@
 "justicia"
 ],
 "comunes": [
-"policias",
 "acusados",
+"policias",
 "cuatro",
 "absueltos",
+"cargas",
+"dejar",
 "tuerto",
-"roger",
-"espanol",
-"cargas"
+"roger"
 ],
 "titulares": [
 {
@@ -1918,8 +1839,8 @@
 "unesco",
 "patrimonio",
 "humanidad",
-"inmaterial",
 "declara",
+"inmaterial",
 "jota"
 ],
 "titulares": [
@@ -1951,98 +1872,17 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-02T04:45+00:00",
-"hasta": "2026-12-03T05:15+00:00",
-"temas": [],
-"comunes": [
-"garcia",
-"portavoz",
-"ainhoa",
-"vox",
-"negociaciones"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Así es Ainhoa García, la abogada mercantil elegida por Santiago Abascal como portavoz de Vox en las negociaciones con el PP",
-"url": "https://www.20minutos.es/nacional/asi-es-ainhoa-garcia-abogada-mercantil-elegida-por-santiago-abascal-como-portavoz-vox-las-negociaciones-con-pp_7068754_0.html",
-"fecha": "2026-12-03T04:00+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Ainhoa García, portavoz de Vox",
-"url": "https://www.cope.es/programas/herrera-en-cope/la-entrevista-de-las-9h-con-herrera/episodios/ainhoa-garcia-portavoz-vox-20261202_3486365.html",
-"fecha": "2026-12-02T08:47+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Ainhoa García, la portavoz de Vox en las negociaciones con el PP y posible candidata al Ayuntamiento de Madrid",
-"url": "https://www.libertaddigital.com/madrid/2026-12-03/ainhoa-garcia-la-portavoz-de-vox-en-las-negociaciones-con-el-pp-y-posible-candidata-al-ayuntamiento-7500919/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-03T05:15+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Ainhoa García, nueva portavoz de Vox mientras arrancan las negociaciones con el PP",
-"url": "https://okdiario.com/espana/vox-elige-ainhoa-garcia-responsable-familia-como-portavoz-hasta-arranque-negociaciones-21320573",
-"fecha": "2026-12-02T04:45+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-12-01T06:46+00:00",
-"hasta": "2026-12-03T08:15+00:00",
-"temas": [],
-"comunes": [
-"generales",
-"elecciones",
-"sanchez",
-"hora",
-"ultima",
-"vox",
-"directo",
-"dimision"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Última hora tras la dimisión de Sánchez y las elecciones generales, en directo | Otegi extiende al PNV y a Junts su convocatoria de Gernika contra el PP y Vox",
-"url": "https://www.20minutos.es/nacional/directo-politica-elecciones-negociaciones-pp-vox-dimision-pedro-sanchez-gestora-psoe-ultimas-noticias_7067914_6.html",
-"fecha": "2026-12-01T06:46+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Pedro Sánchez dimite y resultados elecciones generales 2026 en España el 29-N | Última hora de Feijóo, PSOE, PP, Vox",
-"url": "https://www.elespanol.com/espana/20261201/resultados-elecciones-generales-espana-2026-29n-directo-ultima-hora-feijoo-psoe-pp-vox-dimision-pedro-sanchez-partidos/1003744478694_10.html",
-"fecha": "2026-12-01T09:06+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Elecciones generales 2026, en directo: última hora tras el 29N, pactos de Gobierno y dimisión de Sánchez",
-"url": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-directo-ultima-hora-29n-pactos-gobierno-dimision-sanchez-20261201083515.html",
-"fecha": "2026-12-01T07:35+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Elecciones generales 29N, en directo: dimisión de Pedro Sánchez, pacto PP-Vox, última hora y reacciones",
-"url": "https://www.larazon.es/espana/elecciones-generales-29n-directo-dimision-pedro-sanchez-pacto-ppvox-ultima-hora-reacciones_202612016b0e720f5cb1082f89b94c66.html",
-"fecha": "2026-12-01T09:27+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-12-03T09:06+00:00",
 "hasta": "2026-12-03T11:08+00:00",
 "temas": [],
 "comunes": [
-"llorca",
 "mazon",
 "listas",
+"llorca",
 "ningun",
 "diputado",
-"sido",
 "raso",
+"sido",
 "perez"
 ],
 "titulares": [
@@ -2074,43 +1914,43 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-02T13:01+00:00",
-"hasta": "2026-12-03T13:28+00:00",
+"desde": "2026-12-02T12:49+00:00",
+"hasta": "2026-12-03T12:14+00:00",
 "temas": [],
 "comunes": [
-"uco",
 "sanchez",
-"leire",
-"diez",
-"apunta",
-"caso",
-"pedro",
-"informe"
+"uco",
+"beneficiario",
+"investigar",
+"pide",
+"pedraz",
+"trama",
+"cloacas"
 ],
 "titulares": [
 {
-"medio": "El Debate",
-"titulo": "El PP de Castilla-La Mancha siente «pena» ante el informe de la UCO sobre Pedro Sánchez en el 'caso Leire Díez'",
-"url": "https://www.eldebate.com/espana/castilla-la-mancha/20261203/pp-castilla-mancha-siente-pena-ante-informe-uco-sobre-pedro-sanchez-caso-leire-diez_488269.html",
-"fecha": "2026-12-03T13:28+00:00"
+"medio": "20minutos",
+"titulo": "De las supuestas reuniones con las cloacas a su papel como \"principal beneficiario\" de la trama: los indicios de la UCO contra Sánchez",
+"url": "https://www.20minutos.es/nacional/las-supuestas-reuniones-con-las-cloacas-su-papel-como-principal-beneficiario-trama-los-indicios-uco-contra-sanchez_7068845_0.html",
+"fecha": "2026-12-03T04:00+00:00"
 },
 {
-"medio": "elDiario.es",
-"titulo": "Sánchez recalca que \"nunca\" se reunió con Leire Díez ante el informe de la UCO que apunta contra él: \"Estoy muy tranquilo\"",
-"url": "https://www.eldiario.es/politica/sanchez-recalca-reunio-leire-diez-informe-uco-apunta-tranquilo_1_13712255.html",
-"fecha": "2026-12-02T18:32+00:00"
+"medio": "COPE",
+"titulo": "La UCO pide investigar a Pedro Sánchez",
+"url": "https://www.cope.es/actualidad/linea-editorial/noticias/uco-pide-investigar-pedro-sanchez-20261203_3487588.html",
+"fecha": "2026-12-03T12:14+00:00"
 },
 {
-"medio": "Europa Press",
-"titulo": "La UCO apunta que Sánchez tuvo un \"papel relevante y de responsabilidad\" en el 'caso Leire Díez'",
-"url": "https://www.europapress.es/nacional/noticia-uco-apunta-sanchez-tuvo-papel-relevante-responsabilidad-caso-leire-diez-20261202140142.html",
-"fecha": "2026-12-02T13:01+00:00"
+"medio": "El Español",
+"titulo": "La UCO pide a Pedraz investigar a Sánchez como \"conocedor y beneficiario\" de la trama que bloqueó causas judiciales que le afectaban",
+"url": "https://www.elespanol.com/espana/tribunales/20261202/uco-pide-pedraz-investigar-sanchez-conocedor-beneficiario-trama-bloqueo-causas-judiciales-afectaban/1003744480712_0.html",
+"fecha": "2026-12-02T12:49+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "La UCO apunta a la participación de Pedro Sánchez en la trama de Leire Díez",
-"url": "https://www.lavanguardia.com/politica/20261202/11699098/uco-apunta-participacion-pedro-sanchez-trama-leire-diez.html",
-"fecha": "2026-12-02T13:05+00:00"
+"medio": "Libertad Digital",
+"titulo": "La UCO pide a Pedraz investigar a Sánchez como beneficiario de las cloacas del PSOE",
+"url": "https://www.libertaddigital.com/espana/2026-12-02/la-uco-pide-a-pedraz-investgar-a-sanchez-como-benficiario-de-las-cloacas-del-psoe-7500929/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-02T12:59+00:00"
 }
 ]
 },
@@ -2122,10 +1962,10 @@
 "comunes": [
 "exdirigente",
 "anboto",
+"audiencia",
+"eta",
 "semilibertad",
 "confirma",
-"eta",
-"audiencia",
 "revocamiento",
 "nacional"
 ],
@@ -2162,13 +2002,13 @@
 "hasta": "2026-12-03T17:49+00:00",
 "temas": [],
 "comunes": [
+"amador",
 "quiron",
 "gonzalez",
-"amador",
-"operacion",
 "directivo",
+"operacion",
 "prevencion",
-"venta",
+"desmarca",
 "mujer"
 ],
 "titulares": [
@@ -2197,7 +2037,258 @@
 "fecha": "2026-12-03T17:49+00:00"
 }
 ]
+},
+{
+"medios": 4,
+"desde": "2026-12-03T15:19+00:00",
+"hasta": "2026-12-03T18:22+00:00",
+"temas": [
+"defensa"
+],
+"comunes": [
+"machado",
+"abascal",
+"espana",
+"estara",
+"transicion",
+"agradece",
+"elecciones",
+"libres"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "Abascal agradece a Corina Machado su apoyo y amistad y reitera su compromiso con la transición en Venezuela",
+"url": "https://www.eldebate.com/espana/20261203/abascal-agradece-corina-machado-apoyo-amistad-reitera-compromiso-transicion-venezuela_488404.html",
+"fecha": "2026-12-03T17:10+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Abascal responde a María Corina Machado tras su felicitación a Vox: “España estará con la transición”",
+"url": "https://www.larazon.es/espana/abascal-responde-maria-corina-machado-felicitacion-vox-espana-estara-transicion_202612036b119917d5ef9f61f4b8a728.html",
+"fecha": "2026-12-03T16:30+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Abascal prepara su viaje a Venezuela para apoyar a Machado tras cerrar el pacto con el PP: «España estará con las elecciones libres»",
+"url": "https://okdiario.com/espana/abascal-prepara-viaje-venezuela-apoyar-machado-cerrar-pacto-pp-espana-estara-elecciones-libres-21336920",
+"fecha": "2026-12-03T15:55+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Abascal agradece a Machado: «España estará con la transición y unas elecciones libres»",
+"url": "https://theobjective.com/espana/politica/2026-12-03/abascal-agradece-machado-espana-estara-transicion-elecciones-libres/",
+"fecha": "2026-12-03T15:19+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-12-02T11:28+00:00",
+"hasta": "2026-12-03T18:50+00:00",
+"temas": [],
+"comunes": [
+"flota",
+"rusa",
+"fantasma",
+"fragata",
+"espanola",
+"petrolero",
+"santa",
+"maria"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Una fragata española intercepta un buque de la flota fantasma rusa en el Índico",
+"url": "https://www.abc.es/espana/fragata-espanola-intercepta-buque-flota-fantasma-rusa-20261202094106-nt.html",
+"fecha": "2026-12-02T11:28+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La fragata española Santa María aborda un petrolero de la flota fantasma rusa en el mar Arábigo",
+"url": "https://www.eldebate.com/espana/defensa/20261202/fragata-espanola-santa-maria-aborda-petrolero-flota-fantasma-rusa-mar-arabigo_487856.html",
+"fecha": "2026-12-02T15:15+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La fragata española 'Santa María' inspecciona un petrolero sospechoso de integrar la flota fantasma rusa",
+"url": "https://www.elmundo.es/espana/2026/12/02/6b100359e4d4d846418b45ae.html",
+"fecha": "2026-12-02T11:46+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Así es la fragata española que ha puesto contra las cuerdas a la “flota fantasma” rusa en el mar Arábigo",
+"url": "https://www.larazon.es/espana/defensa/asi-fragata-espanola-que-puesto-cuerdas-flota-fantasma-rusa-mar-arabigo_202612036b11b9e57de908406e508f0a.html",
+"fecha": "2026-12-03T18:50+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-12-03T04:40+00:00",
+"hasta": "2026-12-03T19:55+00:00",
+"temas": [],
+"comunes": [
+"enero",
+"feijoo",
+"investidura",
+"presidente",
+"senado",
+"ambicioso",
+"timing",
+"espera"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El presidente del Senado espera que la investidura de Feijóo sea entre el 15 y 20 de enero: \"Es un 'timing' ambicioso\"",
+"url": "https://www.20minutos.es/nacional/presidente-senado-espera-que-investidura-feijoo-sea-entre-15-20-enero-es-un-timing-ambicioso_7069496_0.html",
+"fecha": "2026-12-03T18:39+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "El presidente del Senado espera que la investidura de Feijóo sea entre el 15 y 20 de enero: \"Es un 'timing' ambicioso\"",
+"url": "https://www.europapress.es/nacional/noticia-presidente-senado-espera-investidura-feijoo-sea-15-20-enero-timing-ambicioso-20261203191235.html",
+"fecha": "2026-12-03T18:12+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Génova trabaja con la semana del 11 de enero para la investidura de Feijóo como presidente",
+"url": "https://okdiario.com/espana/genova-trabaja-semana-del-11-enero-investidura-feijoo-como-presidente-21328876",
+"fecha": "2026-12-03T04:40+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Rollán estima la fecha de la investidura de Feijóo entre el 15 y el 20 de enero",
+"url": "https://theobjective.com/espana/politica/2026-12-03/rollan-estima-fecha-investidura-feijoo-enero/",
+"fecha": "2026-12-03T19:55+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-12-02T04:45+00:00",
+"hasta": "2026-12-03T22:03+00:00",
+"temas": [],
+"comunes": [
+"vox",
+"ainhoa",
+"portavoz",
+"garcia",
+"negociaciones"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Así es Ainhoa García, la abogada mercantil elegida por Santiago Abascal como portavoz de Vox en las negociaciones con el PP",
+"url": "https://www.20minutos.es/nacional/asi-es-ainhoa-garcia-abogada-mercantil-elegida-por-santiago-abascal-como-portavoz-vox-las-negociaciones-con-pp_7068754_0.html",
+"fecha": "2026-12-03T04:00+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Ainhoa García, portavoz de Vox",
+"url": "https://www.cope.es/programas/herrera-en-cope/la-entrevista-de-las-9h-con-herrera/episodios/ainhoa-garcia-portavoz-vox-20261202_3486365.html",
+"fecha": "2026-12-02T08:47+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Ainhoa García, la portavoz de Vox en las negociaciones con el PP y posible candidata al Ayuntamiento de Madrid",
+"url": "https://www.libertaddigital.com/madrid/2026-12-03/ainhoa-garcia-la-portavoz-de-vox-en-las-negociaciones-con-el-pp-y-posible-candidata-al-ayuntamiento-7500919/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-03T05:15+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Ainhoa García, nueva portavoz de Vox mientras arrancan las negociaciones con el PP",
+"url": "https://okdiario.com/espana/vox-elige-ainhoa-garcia-responsable-familia-como-portavoz-hasta-arranque-negociaciones-21320573",
+"fecha": "2026-12-02T04:45+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-12-03T12:19+00:00",
+"hasta": "2026-12-04T03:30+00:00",
+"temas": [],
+"comunes": [
+"europea",
+"granada",
+"capital",
+"2031",
+"cultura"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Granada logra su sueño al ser designada capital cultural europea para el año 2031",
+"url": "https://www.abc.es/espana/andalucia/granada/granada-logra-sueno-designada-capital-cultural-europea-20261203131953-nts.html",
+"fecha": "2026-12-03T14:29+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Gregorio García, propietario de un restaurante en Granada: \"Ser Capital Europea de la Cultura 2031 era fundamental para la hostelería; llevamos 11 años luchando por este reconocimiento\"",
+"url": "https://www.cope.es/programas/la-tarde/noticias/gregorio-garcia-propietario-restaurante-granada-capital-europea-cultura-2031-fundamental-hosteleria-llevamos-11-anos-luchando-reconocimiento-20261203_3487970.html",
+"fecha": "2026-12-03T16:27+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Granada hace historia y se convierte en Capital Europea de la Cultura 2031",
+"url": "https://www.eldebate.com/espana/andalucia/20261203/granada-hace-historia-convierte-capital-europea-cultura-2031_488225.html",
+"fecha": "2026-12-03T12:19+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Granada, elegida Capital Europea de la Cultura 2031",
+"url": "https://www.libertaddigital.com/cultura/2026-12-03/granada-elegida-capital-europea-de-la-cultura-2031-7501487/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-03T12:53+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-12-03T10:27+00:00",
+"hasta": "2026-12-04T04:09+00:00",
+"temas": [
+"inmigracion",
+"defensa"
+],
+"comunes": [
+"espanoles",
+"amenaza",
+"marruecos",
+"mitad",
+"eeuu",
+"principal",
+"elcano",
+"mayor"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Los españoles creen que Marruecos es la principal amenaza para el país y EEUU para la paz mundial, según el Real Instituto Elcano",
+"url": "https://www.20minutos.es/nacional/los-espanoles-creen-que-marruecos-es-principal-amenaza-para-pais-eeuu-para-paz-mundial-segun-real-instituto-elcano_7068686_0.html",
+"fecha": "2026-12-03T10:27+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Marruecos, la principal amenaza exterior para la mitad de los españoles",
+"url": "https://www.eldebate.com/espana/defensa/20261203/marruecos-principal-amenaza-exterior-mitad-espanoles_488205.html",
+"fecha": "2026-12-03T12:09+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Casi la mitad de los españoles considera a Marruecos la mayor amenaza para España, por delante de EEUU, según Elcano",
+"url": "https://www.europapress.es/nacional/noticia-casi-mitad-espanoles-considera-marruecos-mayor-amenaza-espana-delante-eeuu-elcano-20261203115152.html",
+"fecha": "2026-12-03T10:51+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "La mitad de los españoles ve a Marruecos la mayor amenaza tras la invasión de Ceuta",
+"url": "https://www.libertaddigital.com/defensa/2026-12-04/la-mitad-de-los-espanoles-ve-a-marruecos-la-mayor-amenaza-tras-la-invasion-de-ceuta-7501571/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-04T04:09+00:00"
+}
+]
 }
 ],
-"recogidas": 2314
+"recogidas": 2368
 }

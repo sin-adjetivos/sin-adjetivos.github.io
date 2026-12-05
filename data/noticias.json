@@ -1,5 +1,617 @@
 [
 {
+"medio": "The Objective",
+"titulo": "La Junta Electoral acepta la protesta del PP por posibles irregularidades electorales en Melilla",
+"url": "https://theobjective.com/espana/politica/2026-12-05/junta-electoral-acepta-protesta-pp-irregularidades-electorales-melilla/",
+"fecha": "2026-12-05T21:04+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Muere el piloto de avioneta al estrellarse poco después de despegar en Benabarre (Huesca)",
+"url": "https://www.eldebate.com/espana/20261205/muere-piloto-avioneta-estrellarse-poco-despues-despegar-benabarre-huesca_489083.html",
+"fecha": "2026-12-05T21:00+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "La Audiencia Nacional celebra el último juicio a los Grapo: 'Marina' se entrega para poder vivir en España",
+"url": "https://www.eldiario.es/politica/audiencia-nacional-celebra-ultimo-juicio-grapo-marina-entrega-vivir-espana_1_13714947.html",
+"fecha": "2026-12-05T20:51+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Caso Pujol, un fraude a la catalana",
+"url": "https://www.eldiario.es/catalunya/caso-pujol-fraude-catalana_129_13709133.html",
+"fecha": "2026-12-05T20:51+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Cómo quedarían los parlamentos autonómicos si se repitieran los resultados de las elecciones generales",
+"url": "https://www.eldiario.es/politica/quedarian-parlamentos-autonomicos-si-repitieran-resultados-elecciones-generales_1_13714861.html",
+"fecha": "2026-12-05T20:51+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El PSOE se encomienda al liderazgo de Armengol para recuperar la autoestima y evitar la guerra interna",
+"url": "https://www.eldiario.es/politica/psoe-encomienda-liderazgo-armengol-recuperar-autoestima-evitar-guerra-interna_1_13719337.html",
+"fecha": "2026-12-05T20:51+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "'La España que viene', un especial de elDiario.es sobre el futuro amenazado por la contrarreforma ultra",
+"url": "https://www.eldiario.es/politica/espana-viene-especial-eldiario-futuro-amenazado-contrarreforma-ultra_1_13710282.html",
+"fecha": "2026-12-05T20:51+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Detenido un hombre acusado de la muerte de una mujer en L'Hospitalet (Barcelona)",
+"url": "https://www.eldebate.com/espana/cataluna/20261205/detenido-hombre-acusado-muerte-mujer-lhospitalet-barcelona_489082.html",
+"fecha": "2026-12-05T20:47+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Illa aboga por construir una alternativa a PP y Vox sobre el legado de Sánchez",
+"url": "https://theobjective.com/espana/politica/2026-12-05/illa-alternativa-pp-vox-sanchez/",
+"fecha": "2026-12-05T20:39+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Estados Unidos ejecuta a Nidal Hasan, autor de un tiroteo que dejó 13 fallecidos en 2009, siendo el primer fusilamiento militar desde la II Guerra Mundial",
+"url": "https://www.cope.es/actualidad/internacional/noticias/estados-unidos-ejecuta-nidal-hasan-autor-tiroteo-dejo-13-fallecidos-2009-siendo-primer-fusilamiento-militar-ii-guerra-mundial-20261205_3489044.html",
+"fecha": "2026-12-05T20:32+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Muere el piloto de una avioneta tras despegar del aeródromo oscense de Benabarre",
+"url": "https://elpais.com/espana/2026-12-05/muere-el-piloto-de-una-avioneta-tras-despegar-del-aerodromo-oscense-de-benabarre.html",
+"fecha": "2026-12-05T20:24+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Un viaje al Belén más vivo desde el corazón de Jauja",
+"url": "https://www.abc.es/espana/andalucia/cordoba/viaje-belen-vivo-corazon-jauja-20261205212136-nts.html",
+"fecha": "2026-12-05T20:21+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Lula insiste en su ultimátum al Mercosur y avisa: no le faltará «firmeza» al defender sus intereses",
+"url": "https://theobjective.com/internacional/2026-12-05/lula-ultimatum-mercosur-brasil/",
+"fecha": "2026-12-05T20:09+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Josele Aguilar, el único peón del PSOE de Andalucía en la gestora para suceder a Pedro Sánchez",
+"url": "https://www.abc.es/espana/andalucia/josele-aguilar-unico-peon-psoe-andalucia-gestora-20261205174443-nts.html",
+"fecha": "2026-12-05T20:07+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Un incendio en un hotel de 100 metros de altura en Alicante provoca su desalojo sin víctimas",
+"url": "https://okdiario.com/comunidad-valenciana/incendio-hotel-100-metros-altura-alicante-provoca-desalojo-sin-victimas-21349659",
+"fecha": "2026-12-05T20:03+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "El vot exterior es dispara en favor del PSC, però es manté intacte la redistribució d’escons del 29-N",
+"url": "https://www.ara.cat/politica/vot-exterior-dispara-favor-psc-mante-intacte-redistribucio-d-escons-29-n_25_5934832.html",
+"fecha": "2026-12-05T19:48+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Mueren dos personas al salirse de la carretera en Barbate",
+"url": "https://www.abc.es/espana/andalucia/cadiz/mueren-dos-personas-salirse-carretera-barbate-20261205203249-nts.html",
+"fecha": "2026-12-05T19:37+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "EEUU fusila a Nidal Hasan, autor de la matanza de Fort Hood que dejó 13 muertos en 2009",
+"url": "https://theobjective.com/internacional/2026-12-05/eeuu-fusila-nidal-hasan-matanza-fort-hood/",
+"fecha": "2026-12-05T19:37+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La gran metamorfosis del Córdoba CF: de ser el más goleado a convertirse en el máximo goleador de Segunda",
+"url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/gran-metamorfosis-cordoba-goleado-convertirse-maximo-goleador-20261205202635-nts.html",
+"fecha": "2026-12-05T19:26+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Antonio Cabello se viste de héroe para que el Cajasol Ángel Ximénez sume un punto de oro ante el Ademar León (30-30)",
+"url": "https://www.abc.es/espana/andalucia/cordoba/antonio-cabello-viste-heroe-cajasol-angel-ximenez-20261205202553-nts.html",
+"fecha": "2026-12-05T19:25+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Rescatan a 523 migrantes en Canarias en nueve cayucos y buscan a siete desaparecidos que trataron de llegar a nado",
+"url": "https://www.elespanol.com/espana/20261205/rescatan-migrantes-canarias-cayucos-buscan-desaparecidos-trataron-llegar-nado/1003744485444_0.html",
+"fecha": "2026-12-05T19:13+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "María Lafuente, asesora financiera: \"Bruselas dice que las prestaciones por jubilación pueden ser muy bajas en el futuro, cada vez hay menos trabajadores para mantener el sistema\"",
+"url": "https://www.cope.es/actualidad/economia/noticias/maria-lafuente-asesora-financiera-bruselas-dice-prestaciones-jubilacion-bajas-futuro-vez-hay-trabajadores-mantener-sistema-20261205_3484548.html",
+"fecha": "2026-12-05T19:12+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Puigdemont, a ‘Le Soir’: “La meva victòria és no haver estat empresonat per la justícia espanyola”",
+"url": "https://www.ara.cat/politica/proces/puigdemont-le-soir-meva-victoria-no-empresonat-justicia-espanyola_25_5934815.html",
+"fecha": "2026-12-05T19:11+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Dos heridos en un accidente con un helicóptero en Lugo",
+"url": "https://www.abc.es/espana/galicia/dos-heridos-accidente-helicoptero-lugo-20261205201043-nt.html",
+"fecha": "2026-12-05T19:10+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Por el buen camino",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/buen-camino-20261205200744-nt.html",
+"fecha": "2026-12-05T19:08+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El PP refuerza su victoria electoral en Asturias con el voto exterior y el PSOE arrebata un escaño a Frente Amplio",
+"url": "https://okdiario.com/espana/pp-refuerza-victoria-electoral-asturias-voto-exterior-psoe-arrebata-escano-frente-amplio-21350990",
+"fecha": "2026-12-05T19:05+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Intoxicados una mujer y un menor por gases tóxicos en una peña privada",
+"url": "https://www.libertaddigital.com/sucesos/2026-12-05/intoxicados-una-mujer-y-un-menor-por-gases-toxicos-en-una-pena-privada-7502503/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-05T19:02+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar Sueldazo ONCE: resultados de hoy, sábado 5 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-sueldazo-once-resultados-hoy-sabado-5-diciembre-2026_7070252_0.html",
+"fecha": "2026-12-05T19:00+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar Bonoloto: resultados de hoy, sábado 5 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-5-diciembre-2026_7070250_0.html",
+"fecha": "2026-12-05T19:00+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar Primitiva: resultados de hoy, sábado 5 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-sabado-5-diciembre-2026_7070251_0.html",
+"fecha": "2026-12-05T19:00+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Irán pide un fin permanente de la guerra con EEUU y denuncia falta de confianza",
+"url": "https://theobjective.com/internacional/2026-12-05/iran-fin-guerra-estados-unidos/",
+"fecha": "2026-12-05T18:57+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Dos niños y dos adultos intoxicados por un cañón de gasoil en una peña de El Espinar (Segovia)",
+"url": "https://www.abc.es/espana/castilla-leon/dos-ninos-dos-adultos-intoxicados-canon-gasoil-20261205194942-nt.html",
+"fecha": "2026-12-05T18:50+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Cogolludo, el pueblo que sufrió 27 saqueos por la resistencia frente a Napoleón",
+"url": "https://www.abc.es/espana/castilla-la-mancha/cogolludo-pueblo-sufrio-saqueos-resistencia-frente-napoleon-20261205194849-nt.html",
+"fecha": "2026-12-05T18:50+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Detenido un hombre acusado de la muerte de una mujer en L'Hospitalet (Barcelona)",
+"url": "https://www.elconfidencial.com/espana/cataluna/2026-12-05/detenido-hombre-homicidio-mujer-hospitalet-1tna-1tps_4479525/",
+"fecha": "2026-12-05T18:49+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La Junta Electoral de Zona de Melilla admite la protesta del PP por anomalías durante el proceso electoral",
+"url": "https://www.abc.es/espana/junta-electoral-zona-melilla-admite-protesta-pp-20261205194115-nt.html",
+"fecha": "2026-12-05T18:42+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Rússia ataca amb un dron la gent reunida en un arbre de Nadal a Zaporíjia",
+"url": "https://www.ara.cat/internacional/europa/russia-ataca-drons-gent-reunida-arbre-nadal-zaporijia_1_5934649.html",
+"fecha": "2026-12-05T18:40+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La Junta Electoral admite la protesta del PP en Melilla tras las denuncias de compra de votos del PSOE",
+"url": "https://okdiario.com/espana/junta-electoral-admite-protesta-del-pp-melilla-denuncias-compra-votos-del-psoe-21350921",
+"fecha": "2026-12-05T18:39+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Detenido el líder de Revuelta, el grupo juvenil que estuvo vinculado a Vox y acusado de quedarse donativos para la dana",
+"url": "https://www.elespanol.com/espana/20261205/detenido-lider-revuelta-antigua-rama-juvenil-cercana-vox-aeropuerto-madrid-barajas/1003744485431_0.html",
+"fecha": "2026-12-05T18:32+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Sigüenza enciende la Navidad y se llena de luz, ilusión y ambiente festivo",
+"url": "https://www.abc.es/espana/castilla-la-mancha/siguenza-enciende-navidad-llena-luz-ilusion-ambiente-20261205193142-nt.html",
+"fecha": "2026-12-05T18:31+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Victoria Abril planta su árbol de 'estrella' en Aguilar de Campoo",
+"url": "https://www.abc.es/espana/castilla-leon/victoria-abril-planta-arbol-estrella-aguilar-campoo-20261205192447-nt.html",
+"fecha": "2026-12-05T18:24+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Dos incendios en sendos edificios de Tetuán y Carabanchel obligan a desalojar a sus vecinos",
+"url": "https://www.abc.es/espana/madrid/dos-incendios-sendos-edificios-tetuan-carabanchel-obligan-20261205191609-nt.html",
+"fecha": "2026-12-05T18:18+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "L’Espanya que ve",
+"url": "https://www.ara.cat/politica/l-espanya-ve_136_5934427.html",
+"fecha": "2026-12-05T18:16+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Victoria estéril del PSOE en el voto CERA: gana en Valencia, Alicante y Castellón pero no logra ningún escaño adicional",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261205/victoria-esteril-psoe-voto-cera-gana-valencia-alicante-castellon-no-logra-ningun-escano-adicional_489062.html",
+"fecha": "2026-12-05T18:13+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Campaña de recogida de juguetes de Sadeco en Córdoba: fechas y puntos de entrega",
+"url": "https://www.abc.es/espana/andalucia/cordoba/campana-recogida-juguetes-sadeco-cordoba-fechas-puntos-20261205191142-nts.html",
+"fecha": "2026-12-05T18:11+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Sanidad garantiza «normalidad» sanitaria en Ceuta y Melilla a pesar de estar sin helicóptero",
+"url": "https://theobjective.com/sanidad/2026-12-05/sanidad-garantiza-normalidad-ceuta-melilla/",
+"fecha": "2026-12-05T18:11+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Melilla cuadruplica la media española de cobertura del IMV: el 30% de sus titulares son extranjeros",
+"url": "https://www.abc.es/espana/melilla-cuadruplica-media-espanola-cobertura-imv-titulares-20261205190833-nt.html",
+"fecha": "2026-12-05T18:08+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Junta Electoral admite la reclamación del PP por irregularidades en las elecciones en Melilla",
+"url": "https://www.eldebate.com/espana/20261205/junta-electoral-admite-reclamacion-pp-irregularidades-elecciones-melilla_489073.html",
+"fecha": "2026-12-05T18:06+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "“Sánchez l’ha fet massa grossa”: els nous votants del PP i Vox",
+"url": "https://www.ara.cat/politica/sanchez-l-fet-massa-grossa-nous-votants-pp-vox_1_5932338.html",
+"fecha": "2026-12-05T18:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "El Regne Unit vol rearmar-se fins a les dents, i busca capital privat per aconseguir-ho",
+"url": "https://www.ara.cat/internacional/europa/regne-unit-vol-rearmar-fins-dents-busca-capital-privat-aconseguir-ho_1_5931219.html",
+"fecha": "2026-12-05T18:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Quins drets i ajudes socials estan en risc amb el PP i Vox?",
+"url": "https://www.ara.cat/societat/emergencia-social/quins-drets-ajudes-socials-risc-pp-vox_1_5931972.html",
+"fecha": "2026-12-05T18:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "L’altre Nadal de Badalona: “Si fos per mi arrencaria l’arbre i els llums de l’Albiol”",
+"url": "https://www.ara.cat/societat/emergencia-social/nadal-badalona-arrencaria-albiol-desnonaments_130_5925494.html",
+"fecha": "2026-12-05T18:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Ball de cadires a les empreses participades per l’Estat",
+"url": "https://www.ara.cat/economia/ball-cadires-empreses-participades-l_1_5933436.html",
+"fecha": "2026-12-05T18:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "PP-Vox: el repte d’abaixar impostos i retallar (o no) despesa",
+"url": "https://www.ara.cat/economia/comptes-publics/pp-vox-repte-d-abaixar-impostos-retallar-no-despesa_1_5930745.html",
+"fecha": "2026-12-05T18:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "“Quan dirigeixo he de trobar una arquitectura per poder explicar una història”",
+"url": "https://www.ara.cat/cultura/musica/dirigeixo-he-trobar-arquitectura-explicar-historia_128_5934185.html",
+"fecha": "2026-12-05T18:00+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Encuentran a la mujer de 80 años desaparecida en Narón desde el viernes",
+"url": "https://www.eldebate.com/espana/galicia/20261205/encuentran-mujer-80-anos-desaparecida-naron-desde-viernes_489026.html",
+"fecha": "2026-12-05T18:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Detingut un home per la mort d’una dona trobada en un frigorífic a l’Hospitalet de Llobregat",
+"url": "https://www.ara.cat/societat/successos/detingut-home-mort-d-dona-l-hospitalet-llobregat_1_5934616.html",
+"fecha": "2026-12-05T17:59+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Vox pide a la Junta Electoral de Melilla anular los votos de cinco mesas en barrios de mayoría musulmana",
+"url": "https://www.eldebate.com/espana/20261205/vox-pide-junta-electoral-melilla-anular-votos-cinco-mesas-barrios-mayoria-musulmana_489069.html",
+"fecha": "2026-12-05T17:59+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Pateras taxi y naufragios en la ruta argelina: tres acusados se enfrentan a 18 años de cárcel en Baleares",
+"url": "https://www.eldebate.com/espana/baleares/20261205/pateras-taxi-naufragios-ruta-argelina-tres-acusados-enfrentan-18-anos-carcel-baleares_489068.html",
+"fecha": "2026-12-05T17:56+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Albert Rivera revela sus candidatos para sustituir a Pedro Sánchez al frente del PSOE: \"Que no sea alguien que le valga todo\"",
+"url": "https://www.20minutos.es/nacional/albert-rivera-revela-candidatos-sustituir-pedro-sanchez-frente-psoe-no-alguien-valga-todo_7070232_0.html",
+"fecha": "2026-12-05T17:50+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Un hombre de 86 años muere en una montería embestido por un toro en San Lorenzo de Calatrava (Ciudad Real)",
+"url": "https://www.eldebate.com/espana/castilla-la-mancha/20261205/hombre-86-anos-muere-monteria-embestido-toro-san-lorenzo-calatrava-ciudad-real_489066.html",
+"fecha": "2026-12-05T17:50+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Muere embestido por un toro un cazador de 86 años en San Lorenzo de Calatrava",
+"url": "https://www.elconfidencial.com/espana/2026-12-05/hombre-muere-embestido-toro-monteria-1tna-1tps_4479505/",
+"fecha": "2026-12-05T17:43+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Muere un cazador de 86 años tras ser embestido por un toro durante una montería en San Lorenzo de Calatrava",
+"url": "https://www.abc.es/espana/castilla-la-mancha/muere-cazador-anos-tras-embestido-toro-monteria-20261205184028-nt.html",
+"fecha": "2026-12-05T17:42+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "¿Tienes juguetes en buen estado? Estos son los puntos donde puedes donarlos para Navidad",
+"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/sociedad/20261205/tienes-juguetes-buen-estado-estos-son-puntos-donde-puedes-donarlos-navidad_489060.html",
+"fecha": "2026-12-05T17:41+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes",
+"url": "https://www.elmundo.es/espana/2026/12/05/6b144b72e4d4d85b168b4585.html",
+"fecha": "2026-12-05T17:39+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El estudiante catalán detenido por el ICE en EEUU vuelve a casa tras tres semanas retenido",
+"url": "https://theobjective.com/internacional/2026-12-05/estudiante-catalan-detenido-ice-eeuu-regresa/",
+"fecha": "2026-12-05T17:37+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Restaurado el camarín de Nuestra Señora de Belén en Palma del Río",
+"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/religion-y-cofradias/20261205/restaurado-camarin-nuestra-senora-belen-palma-rio_489057.html",
+"fecha": "2026-12-05T17:32+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Detienen en Barajas a Pablo González Gasca, líder de la organización juvenil Revuelta",
+"url": "https://www.20minutos.es/nacional/detienen-barajas-lider-revuelta-organizacion-juvenil-vinculada-vox_7070225_0.html",
+"fecha": "2026-12-05T17:29+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Toledo se incorpora a la red de los Thinkglaos para impulsar el pensamiento crítico",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/toledo-incorpora-red-thinkglaos-impulsar-pensamiento-critico-20261205182848-nt.html",
+"fecha": "2026-12-05T17:28+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El PSOE da la vuelta al 29-N en varios feudos del PP con el voto CERA",
+"url": "https://www.elmundo.es/espana/2026/12/05/6b144645fdddff140b8b4578.html",
+"fecha": "2026-12-05T17:28+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Aemet amplía sus avisos por la dana en la Comunidad Valenciana: lluvias de hasta 80 litros",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261205/aemet-amplia-avisos-dana-comunidad-valenciana-lluvias-hasta-80-litros_489046.html",
+"fecha": "2026-12-05T17:23+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El PP lleva a la Junta Electoral una reclamación por irregularidades en las elecciones de Melilla",
+"url": "https://okdiario.com/espana/pp-lleva-junta-electoral-reclamacion-irregularidades-elecciones-melilla-21350799",
+"fecha": "2026-12-05T17:21+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Alfonso Rueda entrevista a Patricia Pardo en su podcast 'Galicia Calidade'",
+"url": "https://www.eldebate.com/espana/galicia/20261205/alfonso-rueda-entrevista-patricia-pardo-podcast-galicia-calidade_489003.html",
+"fecha": "2026-12-05T17:20+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "El buque Med Emre será acercado lo máximo al muelle de Cartagena para garantizar la seguridad en la retirada de combustible",
+"url": "https://www.20minutos.es/nacional/buque-med-emre-sera-acercado-maximo-muelle-cartagena-para-garantizar-seguridad-retirada-combustible_7070229_0.html",
+"fecha": "2026-12-05T17:13+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El Comité Federal evidencia que la mayoría del PSOE prefiere elegir un nuevo líder tras las autonómicas",
+"url": "https://www.eldebate.com/espana/20261205/comite-federal-evidencia-mayoria-psoe-prefiere-elegir-nuevo-lider-autonomicas_489048.html",
+"fecha": "2026-12-05T17:04+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Investigan el hallazgo de un cadáver en una playa de Alboraya (Valencia)",
+"url": "https://www.abc.es/espana/comunidad-valenciana/investigan-hallazgo-cadaver-playa-alboraya-valencia-20261205175305-nt.html",
+"fecha": "2026-12-05T17:03+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El PSOE fijará la fecha del congreso que elegirá a su nuevo líder antes de Navidad",
+"url": "https://theobjective.com/espana/politica/2026-12-05/gestora-psoe-congreso-lider-navidad/",
+"fecha": "2026-12-05T17:01+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "PP i PSOE, nou bipartidisme imperfecte",
+"url": "https://www.ara.cat/politica/eleccions-generals/pp-psoe-nou-bipartidisme-imperfecte_129_5934375.html",
+"fecha": "2026-12-05T17:00+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Sánchez romperá la tradición del día de la Constitución y no atenderá a los medios en el Congreso",
+"url": "https://okdiario.com/espana/sanchez-rompera-tradicion-del-dia-constitucion-no-atendera-medios-congreso-21350609",
+"fecha": "2026-12-05T16:58+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Pino pide una «política de Estado» que dé «estabilidad y seguridad jurídica» al toro de lidia",
+"url": "https://www.abc.es/espana/castilla-leon/pino-pide-politica-estado-estabilidad-seguridad-juridica-20261205175130-nt.html",
+"fecha": "2026-12-05T16:57+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Vox Toledo gana una media de 25 afiliados al mes desde octubre y ya supera los 1.900 militantes",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/vox-toledo-celebra-crecimiento-afiliacion-tras-superar-20261205173709-nt.html",
+"fecha": "2026-12-05T16:52+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El tiempo en Valencia para el maratón de este domingo 6 de diciembre: lluvia por horas y temperaturas",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261205/tiempo-valencia-maraton-este-domingo-6-diciembre-lluvia-horas-temperaturas_489043.html",
+"fecha": "2026-12-05T16:49+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Detienen al líder de Revuelta en el aeropuerto de Madrid-Barajas",
+"url": "https://www.abc.es/espana/detienen-lider-revuelta-aeropuerto-madridbarajas-20261205174638-nt.html",
+"fecha": "2026-12-05T16:46+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "El PSC guanya el vot CERA a Girona i Lleida",
+"url": "https://www.ara.cat/politica/eleccions-generals/psc-guanya-vot-cera-girona-lleida_25_5934444.html",
+"fecha": "2026-12-05T16:44+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Juanma Lorente, abogado laboralista: \"Algunas empresas no le dan la cesta de Navidad a los trabajadores que están de baja médica y esto es una ilegalidad\"",
+"url": "https://www.cope.es/actualidad/economia/noticias/juanma-lorente-abogado-laboralista-empresas-no-le-dan-cesta-navidad-trabajadores-baja-medica-esto-ilegalidad-20261205_3486904.html",
+"fecha": "2026-12-05T16:41+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Denuncian a bares, pizzerías y restaurantes por atender en castellano a los clientes: «Estamos en España»",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261205/denuncian-bares-pizzerias-restaurantes-atender-castellano-clientes-estamos-espana_489044.html",
+"fecha": "2026-12-05T16:41+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Regresa a España el joven catalán detenido por la policía migratoria de Estados Unidos",
+"url": "https://www.abc.es/espana/cataluna/regresa-espana-joven-catalan-detenido-policia-migratoria-20261205174035-nt.html",
+"fecha": "2026-12-05T16:40+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Isack Hadjar logra la pole en Abu Dhabi con Carlos Sainz en Q2 y Fernando Alonso 19.º",
+"url": "https://theobjective.com/deportes/2026-12-05/hadjar-pole-abu-dhabi-carlos-fernando/",
+"fecha": "2026-12-05T16:38+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La intensa niebla de Madrid frustra varios aterrizajes en el aeropuerto de Barajas",
+"url": "https://www.eldebate.com/espana/madrid/20261205/intensa-niebla-madrid-frustra-varios-aterrizajes-aeropuerto-barajas_489041.html",
+"fecha": "2026-12-05T16:34+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Recuperen a Castellbisbal les restes de dotze soldats republicans de la Guerra Civil",
+"url": "https://www.ara.cat/cultura/memoria-historica/recuperen-castellbisbal-restes-dotze-soldats-republicans-guerra-civil_1_5934384.html",
+"fecha": "2026-12-05T16:32+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La 'Scooter Run' vuelve a las calles de León dentro de los actos del Purple Weekend",
+"url": "https://www.abc.es/espana/castilla-leon/scooter-run-vuelve-calles-leon-dentro-actos-20261205172830-nt.html",
+"fecha": "2026-12-05T16:28+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Francina Armengol, dentro del Comité Federal: \"Mi intención es hablar, escuchar y luego decidir juntos el calendario\"",
+"url": "https://www.eldiario.es/politica/francina-armengol-reunion-comite-federal-intencion-hablar-escuchar-luego-decidir-calendario_1_13719133.html",
+"fecha": "2026-12-05T16:28+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El PSOE prevé tener la fecha de las primarias en 3 semanas: «Antes de Navidades tendríamos que saberlo»",
+"url": "https://okdiario.com/espana/psoe-preve-tener-fecha-primarias-3-semanas-antes-navidades-tendriamos-que-saberlo-21350430",
+"fecha": "2026-12-05T16:28+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Un incendio arrasa la cubierta de un edificio en Bravo Murillo y obliga a desalojar a todos los vecinos",
+"url": "https://www.libertaddigital.com/madrid/2026-12-05/un-incendio-arrasa-la-cubierta-de-un-edificio-en-bravo-murillo-y-obliga-a-desalojar-a-todos-los-vecinos-7502500/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-05T16:20+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La UE, la OTAN y Ucrania instan a Rusia a fijar una fecha para negociar el fin de la guerra",
+"url": "https://theobjective.com/internacional/2026-12-05/ue-otan-ucrania-rusia-negociacion/",
+"fecha": "2026-12-05T16:20+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Llegan lluvias en las próximas horas a parte de España y la niebla activará avisos en cuatro comunidades: zonas en alerta",
+"url": "https://www.20minutos.es/nacional/llegan-lluvias-las-proximas-horas-parte-espana-niebla-activara-avisos-cuatro-comunidades-zonas-alerta_7070218_0.html",
+"fecha": "2026-12-05T16:19+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "La Policía Nacional advierte de una estafa que suplanta a una empresa pública para vaciar tu cuenta bancaria: \"la supuesta compañía te comunica que tienes una deuda y que debes de transferirles dinero\"",
+"url": "https://www.cope.es/actualidad/tecnologia/noticias/policia-nacional-advierte-estafa-suplanta-empresa-publica-vaciar-cuenta-bancaria-supuesta-compania-te-comunica-tienes-deuda-debes-transferirles-dinero-20261205_3486871.html",
+"fecha": "2026-12-05T16:17+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Auxilian a un hombre que ha sufrido un infarto en una ruta entre Costa d'en Blanes y Portals Nous (Baleares)",
+"url": "https://www.elconfidencial.com/espana/2026-12-05/guardia-civil-auxilia-hombre-infarto-1tna-1tps_4479489/",
+"fecha": "2026-12-05T16:14+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Page y Armengol cierran la crisis con el barón más crítico: él elogia a la gestora y ella le llama \"luz y faro\" del PSOE",
+"url": "https://www.elespanol.com/espana/politica/20261205/page-armengol-cierran-crisis-baron-critico-elogia-gestora-llama-luz-faro-psoe/1003744485336_0.html",
+"fecha": "2026-12-05T16:07+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Policía detiene a dos hombres y busca a un tercero por un violento asalto a una vivienda en Valladolid",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261205/policia-detiene-dos-hombres-busca-tercero-violento-asalto-vivienda-valladolid_489035.html",
+"fecha": "2026-12-05T16:02+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Madrid transforma un antiguo poblado chabolista en uno de sus barrios más modernos: tendrá 88 viviendas públicas y los futuros inquilinos no pagarán más del 30 % de sus ingresos",
+"url": "https://okdiario.com/madrid/madrid-transforma-antiguo-poblado-chabolista-uno-sus-barrios-mas-modernos-tendra-88-viviendas-publicas-futuros-inquilinos-no-pagaran-mas-del-30-sus-ingresos-21343629",
+"fecha": "2026-12-05T16:00+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Condenado a 11 años de cárcel por agresión sexual continuada a su cuñada en Málaga",
+"url": "https://theobjective.com/espana/tribunales/2026-12-05/condenado-carcel-agresion-sexual-malaga/",
+"fecha": "2026-12-05T15:58+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Rosa Díez alerta en esRadio de la pugna por el PSOE: \"El sanchismo quiere seguir mandando\"",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-05/rosa-diez-alerta-en-esradio-de-la-pugna-por-el-psoe-el-sanchismo-quiere-seguir-mandando-7502495/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-05T15:50+00:00"
+},
+{
 "medio": "COPE",
 "titulo": "Termina el Comité Federal del PSOE con Francina Armengol al frente de la gestora y prometiendo una oposición \"de pie en pared\" al Gobierno de PP y Vox",
 "url": "https://www.cope.es/actualidad/espana/noticias/termina-comite-federal-psoe-francina-armengol-frente-gestora-prometiendo-oposicion-pie-pared-gobierno-pp-vox-20261205_3489011.html",
@@ -21,6 +633,12 @@
 "medio": "ABC",
 "titulo": "'Sabor Toledo' inicia en Quintanar de la Orden su expansión por la provincia",
 "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/sabor-toledo-inicia-quintanar-orden-expansion-provincia-20261205123204-nt.html",
+"fecha": "2026-12-05T15:42+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Llegan más cayucos a Canarias mientras en Senegal se celebra un funeral multitudinario",
+"url": "https://www.lavanguardia.com/politica/20261205/11701748/llegan-mas-cayucos-canarias-senegal-celebra-funeral-multitudinario.html",
 "fecha": "2026-12-05T15:42+00:00"
 },
 {
@@ -184,6 +802,12 @@
 "titulo": "PP y Gobierno inician el traspaso de poderes: Fejijóo exige no comprometer ningún gasto",
 "url": "https://theobjective.com/espana/politica/2026-12-05/pp-gobierno-traspaso-poderes-fejijoo-gasto/",
 "fecha": "2026-12-05T14:12+00:00"
+},
+{
+"medio": "El País",
+"titulo": "La Fiscalía del Supremo pide archivar la querella por falso testimonio contra Mazón: “Las posibles faltas a la verdad no tendrían entidad penal”",
+"url": "https://elpais.com/espana/comunidad-valenciana/2026-12-05/la-fiscalia-del-supremo-pide-archivar-la-querella-por-falso-testimonio-contra-mazon-las-posibles-faltas-a-la-verdad-no-tendrian-entidad-penal.html",
+"fecha": "2026-12-05T14:11+00:00"
 },
 {
 "medio": "ABC",
@@ -573,6 +1197,12 @@
 "medio": "El Debate",
 "titulo": "La Guardia Civil difunde los vídeos de las carreras ilegales de Pontevedra que han acabado con 20 investigados",
 "url": "https://www.eldebate.com/espana/galicia/pontevedra/20261205/guardia-civil-difunde-videos-carreras-ilegales-pontevedra-han-acabado-20-investigados_488987.html",
+"fecha": "2026-12-05T12:40+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Ana Pontón minimiza la pérdida de un escaño del BNG en favor del PSOE tras el voto exterior: \"Nuestras opciones son las mismas\"",
+"url": "https://www.elmundo.es/galicia/2026/12/05/6b1403c8fc6c830a0c8b459f.html",
 "fecha": "2026-12-05T12:40+00:00"
 },
 {
@@ -2320,6 +2950,12 @@
 "titulo": "El Tribunal de Cuentas cerfifica el \"deficiente control interno\" en los gastos del PSOE: \"En la totalidad de los justificantes no consta el nombre del directivo\"",
 "url": "https://www.elmundo.es/espana/2026/12/04/6b12d54afc6c8317278b459e.html",
 "fecha": "2026-12-04T21:45+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Anatomía del 29-N: El PSOE es el partido que más municipios pierde, el PP lidera en más de la mitad y Vox se cuela entre los dos primeros en casi 1.150 localidades",
+"url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/04/6b12bd7de4d4d88c348b4587.html",
+"fecha": "2026-12-04T21:44+00:00"
 },
 {
 "medio": "El Español",
@@ -140476,11 +141112,5 @@
 "titulo": "Salvador Illa, presidente de la Generalitat de Cataluña",
 "url": "https://www.cope.es/programas/herrera-en-cope/la-entrevista-de-las-9h-con-herrera/episodios/salvador-illa-presidente-generalitat-cataluna-20261022_3460316.html",
 "fecha": "2026-10-22T07:38+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "La derecha tiene una teoría sobre cuál es el objetivo de Pedro Sánchez y no, no es ganar las elecciones",
-"url": "https://www.infolibre.es/medios/derecha-teoria-objetivo-pedro-sanchez-no-no-ganar-elecciones_1_2238854.html",
-"fecha": "2026-10-21T18:12+00:00"
 }
 ]

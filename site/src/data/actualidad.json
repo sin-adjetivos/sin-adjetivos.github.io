@@ -1,9 +1,9 @@
 {
-"actualizado": "2026-12-07T20:14+00:00",
+"actualizado": "2026-12-08T03:03+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
-"COPE": 115,
+"COPE": 114,
 "El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 30,
@@ -17,7 +17,7 @@
 "RTVE": 180,
 "The Objective": 20,
 "20minutos": 32,
-"El Debate": 114,
+"El Debate": 116,
 "La Razón": 15
 },
 "sin_feed": [
@@ -131,67 +131,6 @@
 },
 {
 "medios": 7,
-"desde": "2026-12-04T21:31+00:00",
-"hasta": "2026-12-05T14:50+00:00",
-"temas": [
-"defensa"
-],
-"comunes": [
-"voto",
-"bng",
-"escano",
-"psoe",
-"cera",
-"coruna",
-"arrebata"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "El voto CERA da al PSdeG el octavo diputado por A Coruña, que le arrebata al BNG",
-"url": "https://www.abc.es/espana/galicia/voto-cera-psdeg-octavo-diputado-coruna-arrebata-20261204223357-nt.html",
-"fecha": "2026-12-04T21:34+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña gracias al voto CERA",
-"url": "https://www.elconfidencial.com/espana/2026-12-04/psdeg-psoe-arrebata-escano-bng-1tps_4479342/",
-"fecha": "2026-12-04T21:45+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El PSOE logra un escaño más a costa del voto exterior tras arrebatárselo al BNG",
-"url": "https://www.eldebate.com/espana/galicia/la-coruna/20261205/psoe-logra-escano-costa-voto-exterior-arrebatarselo-bng_488906.html",
-"fecha": "2026-12-05T04:36+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "El voto CERA le da un escaño más al PSOE por La Coruña y sube a 117: se lo arrebata al BNG, que se queda con dos diputados",
-"url": "https://www.elespanol.com/espana/20261204/voto-cera-da-escano-psoe-coruna-sube-arrebata-bng-queda-diputados/1003744485020_0.html",
-"fecha": "2026-12-04T21:41+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El PSOE arrebata al BNG el último escaño del voto CERA en La Coruña y sube a 117",
-"url": "https://www.libertaddigital.com/espana/politica/2026-12-04/el-psoe-arrebata-al-bng-el-ultimo-escano-del-voto-cera-en-la-coruna-y-sube-a-117-7502402/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-04T21:53+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "El PP gana el voto CERA en La Coruña pero el PSOE le roba un escaño al BNG",
-"url": "https://okdiario.com/espana/pp-gana-voto-cera-coruna-pero-psoe-roba-escano-bng-21347705",
-"fecha": "2026-12-04T22:02+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El PSOE arrebata un escaño al BNG en La Coruña gracias al voto CERA",
-"url": "https://theobjective.com/espana/politica/2026-12-04/psoe-arrebata-bng-escano-coruna/",
-"fecha": "2026-12-04T21:31+00:00"
-}
-]
-},
-{
-"medios": 7,
 "desde": "2026-12-06T17:08+00:00",
 "hasta": "2026-12-07T08:59+00:00",
 "temas": [
@@ -252,70 +191,18 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-05T08:00+00:00",
-"hasta": "2026-12-05T16:28+00:00",
-"temas": [],
-"comunes": [
-"comite",
-"federal",
-"psoe",
-"armengol",
-"sanchez",
-"directo",
-"francina"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Qué se decide hoy en el Comité Federal del PSOE",
-"url": "https://www.20minutos.es/nacional/que-decide-comite-federal-psoe_7069978_0.html",
-"fecha": "2026-12-05T09:13+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Comité Federal del PSOE tras la dimisión de Pedro Sánchez, en directo: intervención de Francina Armengol y última hora del resto de líderes socialistas en Madrid hoy",
-"url": "https://www.abc.es/espana/comite-federal-psoe-tras-dimision-pedro-sanchez-directo-20261205115352-di.html",
-"fecha": "2026-12-05T11:54+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Sigue en directo el Comité Federal del PSOE que aprueba la gestora para pilotar la transición tras la salida de Sánchez",
-"url": "https://www.cope.es/actualidad/espana/al-minuto/sigue-directo-comite-federal-psoe-aprueba-gestora-pilotar-transicion-salida-sanchez-20261205_3488243.html",
-"fecha": "2026-12-05T14:02+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Francina Armengol, dentro del Comité Federal: \"Mi intención es hablar, escuchar y luego decidir juntos el calendario\"",
-"url": "https://www.eldiario.es/politica/francina-armengol-reunion-comite-federal-intencion-hablar-escuchar-luego-decidir-calendario_1_13719133.html",
-"fecha": "2026-12-05T16:28+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Francina Armengol interviene ante el Comité Federal del PSOE que ratificará la gestora",
-"url": "https://www.larazon.es/espana/francina-armengol-interviene-comite-federal-psoe-que-ratificara-gestora_202612056b13dd6f7de908406e525a6f.html",
-"fecha": "2026-12-05T09:46+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Última hora del Comité Federal del PSOE: Armengol asume el liderazgo provisional tras la dimisión de Sánchez, en directo",
-"url": "https://www.lavanguardia.com/politica/20261205/11701614/comite-federal-psoe-directo-ultima-hora-reunion-marcara-camino-partido.html",
-"fecha": "2026-12-05T08:00+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-06T07:17+00:00",
+"desde": "2026-12-06T10:37+00:00",
 "hasta": "2026-12-06T13:35+00:00",
 "temas": [],
 "comunes": [
-"estabilidad",
 "feijoo",
+"estabilidad",
 "coalicion",
-"vox",
 "bien",
+"vox",
+"gobierno",
 "acordada",
-"gobierno"
+"nacion"
 ],
 "titulares": [
 {
@@ -332,9 +219,9 @@
 },
 {
 "medio": "El Español",
-"titulo": "Última hora política, en directo | Feijóo, sobre un posible acuerdo con Vox: \"Una coalición bien fundada y acordada da estabilidad\"",
-"url": "https://www.elespanol.com/espana/politica/20261206/ultima-hora-politica-directo-vox-regresa-actos-dia-constitucion-sin-presencia-lider-santiago-abascal/1003744485540_10.html",
-"fecha": "2026-12-06T07:17+00:00"
+"titulo": "Feijóo apuesta por tener a Vox en el Gobierno: \"Una coalición bien fundada y acordada da estabilidad a la nación\"",
+"url": "https://www.elespanol.com/espana/politica/20261206/feijoo-apuesta-tener-vox-gobierno-coalicion-bien-fundada-acordada-da-estabilidad-nacion/1003744485726_0.html",
+"fecha": "2026-12-06T13:35+00:00"
 },
 {
 "medio": "infoLibre",
@@ -362,8 +249,8 @@
 "hasta": "2026-12-07T04:00+00:00",
 "temas": [],
 "comunes": [
-"investidura",
 "reyes",
+"investidura",
 "feijoo",
 "coalicion",
 "vox",
@@ -416,14 +303,14 @@
 "territorio"
 ],
 "comunes": [
-"traspaso",
 "poderes",
+"traspaso",
 "neutralidad",
 "exige",
 "institucional",
 "gobierno",
 "informacion",
-"primer"
+"funciones"
 ],
 "titulares": [
 {
@@ -472,11 +359,11 @@
 "territorio"
 ],
 "comunes": [
-"traspaso",
 "exigencias",
+"traspaso",
 "poderes",
-"gobierno",
-"documento"
+"documento",
+"gobierno"
 ],
 "titulares": [
 {
@@ -526,13 +413,13 @@
 "justicia"
 ],
 "comunes": [
-"investigacion",
 "vox",
-"electoral",
+"investigacion",
 "comision",
+"electoral",
 "sistema",
-"garantias",
 "impulsaran",
+"garantias",
 "congreso"
 ],
 "titulares": [
@@ -576,18 +463,66 @@
 },
 {
 "medios": 5,
+"desde": "2026-12-05T08:00+00:00",
+"hasta": "2026-12-05T15:48+00:00",
+"temas": [],
+"comunes": [
+"federal",
+"comite",
+"psoe",
+"sanchez",
+"armengol",
+"directo",
+"hora",
+"dimision"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Qué se decide hoy en el Comité Federal del PSOE",
+"url": "https://www.20minutos.es/nacional/que-decide-comite-federal-psoe_7069978_0.html",
+"fecha": "2026-12-05T09:13+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Comité Federal del PSOE tras la dimisión de Pedro Sánchez, en directo: intervención de Francina Armengol y última hora del resto de líderes socialistas en Madrid hoy",
+"url": "https://www.abc.es/espana/comite-federal-psoe-tras-dimision-pedro-sanchez-directo-20261205115352-di.html",
+"fecha": "2026-12-05T11:54+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Sigue en directo el Comité Federal del PSOE que aprueba la gestora para pilotar la transición tras la salida de Sánchez",
+"url": "https://www.cope.es/actualidad/espana/al-minuto/sigue-directo-comite-federal-psoe-aprueba-gestora-pilotar-transicion-salida-sanchez-20261205_3488243.html",
+"fecha": "2026-12-05T14:02+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Francina Armengol interviene ante el Comité Federal del PSOE que ratificará la gestora",
+"url": "https://www.larazon.es/espana/francina-armengol-interviene-comite-federal-psoe-que-ratificara-gestora_202612056b13dd6f7de908406e525a6f.html",
+"fecha": "2026-12-05T09:46+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Última hora del Comité Federal del PSOE: Armengol asume el liderazgo provisional tras la dimisión de Sánchez, en directo",
+"url": "https://www.lavanguardia.com/politica/20261205/11701614/comite-federal-psoe-directo-ultima-hora-reunion-marcara-camino-partido.html",
+"fecha": "2026-12-05T08:00+00:00"
+}
+]
+},
+{
+"medios": 5,
 "desde": "2026-12-05T14:41+00:00",
 "hasta": "2026-12-06T12:21+00:00",
 "temas": [],
 "comunes": [
 "lider",
-"revuelta",
 "barajas",
+"revuelta",
 "aeropuerto",
 "detienen",
 "madrid",
 "juvenil",
-"gasca"
+"pablo"
 ],
 "titulares": [
 {
@@ -628,9 +563,9 @@
 "hasta": "2026-12-06T14:02+00:00",
 "temas": [],
 "comunes": [
-"vemos",
 "feijoo",
 "sanchez",
+"vemos",
 "constitucion",
 "encuentro",
 "acto"
@@ -675,8 +610,8 @@
 "temas": [],
 "comunes": [
 "echar",
-"vox",
 "sanchez",
+"vox",
 "posible",
 "todos",
 "asegura",
@@ -727,10 +662,10 @@
 "lider",
 "ayuso",
 "londres",
-"viaja",
-"partido",
-"reunirse",
 "conservador",
+"viaja",
+"reunirse",
+"partido",
 "politica"
 ],
 "titulares": [
@@ -774,14 +709,14 @@
 "territorio"
 ],
 "comunes": [
-"gobierno",
 "funciones",
+"gobierno",
 "traspaso",
 "aceptara",
-"poderes",
-"ilegales",
 "exigencias",
-"insidiosas"
+"poderes",
+"insidiosas",
+"ilegales"
 ],
 "titulares": [
 {
@@ -813,6 +748,57 @@
 "titulo": "El Gobierno en funciones responde al PP que no aceptará exigencias en el traspaso de poder",
 "url": "https://www.libertaddigital.com/espana/politica/2026-12-07/el-gobierno-en-funciones-responde-al-pp-que-no-aceptara-exigencias-en-el-traspaso-de-poder-7502770/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
 "fecha": "2026-12-07T11:35+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-12-07T09:35+00:00",
+"hasta": "2026-12-07T23:05+00:00",
+"temas": [
+"inmigracion",
+"justicia"
+],
+"comunes": [
+"comision",
+"vox",
+"melilla",
+"impugnaran",
+"electoral",
+"crearan",
+"investigacion",
+"resultado"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
+"url": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
+"fecha": "2026-12-07T15:39+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "PP y Vox crearán una comisión para investigar las 'trampas' del sistema electoral e impugnarán el resultado de Melilla",
+"url": "https://www.elespanol.com/espana/politica/20261207/pp-vox-recurriran-resultado-melilla-crearan-comision-investigacion-solidez-sistema-electoral/1003744486128_0.html",
+"fecha": "2026-12-07T10:42+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "PP y Vox impugnarán el resultado en Melilla y crearán una comisión de investigación electoral",
+"url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
+"fecha": "2026-12-07T09:57+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "PP y Vox impugnarán juntos ante la JEC las elecciones en Melilla e impulsarán una comisión de investigación",
+"url": "https://www.larazon.es/espana/vox-impugnaran-jec-resultado-elecciones-melilla-impulsaran-comision-investigacion_202612076b167df4cbdd9a279d93f146.html",
+"fecha": "2026-12-07T09:35+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
+"url": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html",
+"fecha": "2026-12-07T23:05+00:00"
 }
 ]
 },
@@ -867,10 +853,10 @@
 "empleo"
 ],
 "comunes": [
-"plena",
-"murcia",
-"muere",
 "calle",
+"muere",
+"murcia",
+"plena",
 "hombre",
 "tiroteado",
 "aguilas",
@@ -905,47 +891,6 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-05T11:52+00:00",
-"hasta": "2026-12-05T14:33+00:00",
-"temas": [],
-"comunes": [
-"ayuso",
-"urda",
-"navidad",
-"lleva",
-"accidente",
-"sol",
-"madrid"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "Ayuso presenta 'De Sol a Urda en Navidad', en directo",
-"url": "https://www.eldebate.com/espana/madrid/20261205/ayuso-presenta-sol-urda-navidad-directo_488954.html",
-"fecha": "2026-12-05T11:52+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Ayuso lleva una réplica del árbol de Navidad de Sol a Urda y recuerda a las víctimas del accidente",
-"url": "https://www.libertaddigital.com/madrid/2026-12-05/ayuso-lleva-una-replica-del-arbol-de-navidad-de-sol-a-urda-y-recuerda-a-las-victimas-del-accidente-7502467/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-05T13:48+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Ayuso lleva la Navidad de Madrid a Urda tras el accidente mortal de tren: «Habéis dado una lección de humanidad»",
-"url": "https://okdiario.com/madrid/ayuso-lleva-navidad-madrid-urda-accidente-mortal-tren-habeis-dado-leccion-humanidad-21349948",
-"fecha": "2026-12-05T13:41+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Ayuso felicita a Urda por su respuesta en el accidente y lleva Navidad de Madrid",
-"url": "https://theobjective.com/espana/politica/2026-12-05/ayuso-felicita-urda-accidente-navidad/",
-"fecha": "2026-12-05T13:07+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-12-05T19:15+00:00",
 "hasta": "2026-12-05T21:00+00:00",
 "temas": [],
@@ -954,8 +899,8 @@
 "muere",
 "despegar",
 "piloto",
-"poco",
 "huesca",
+"poco",
 "despues",
 "avioneta"
 ],
@@ -994,14 +939,14 @@
 "energia"
 ],
 "comunes": [
-"emre",
 "med",
+"emre",
 "cartagena",
 "sera",
 "buque",
 "amarre",
 "muelle",
-"combustible"
+"garantizar"
 ],
 "titulares": [
 {
@@ -1036,11 +981,11 @@
 "hasta": "2026-12-06T10:34+00:00",
 "temas": [],
 "comunes": [
+"convivencia",
 "marco",
 "constitucion",
-"convivencia",
-"compartido",
 "casa",
+"compartido",
 "reivindica",
 "real"
 ],
@@ -1083,8 +1028,8 @@
 "ejemplar",
 "promete",
 "legado",
-"traspaso",
 "gobierno",
+"traspaso",
 "despide"
 ],
 "titulares": [
@@ -1126,8 +1071,8 @@
 "afiliara",
 "psoe",
 "dejar",
-"retirara",
-"casa"
+"casa",
+"retirara"
 ],
 "titulares": [
 {
@@ -1158,51 +1103,6 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-07T09:35+00:00",
-"hasta": "2026-12-07T15:39+00:00",
-"temas": [
-"inmigracion",
-"justicia"
-],
-"comunes": [
-"comision",
-"vox",
-"melilla",
-"impugnaran",
-"investigacion",
-"electoral",
-"resultado",
-"crearan"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación sobre las garantías del sistema electoral",
-"url": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
-"fecha": "2026-12-07T15:39+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "PP y Vox crearán una comisión para investigar las 'trampas' del sistema electoral e impugnarán el resultado de Melilla",
-"url": "https://www.elespanol.com/espana/politica/20261207/pp-vox-recurriran-resultado-melilla-crearan-comision-investigacion-solidez-sistema-electoral/1003744486128_0.html",
-"fecha": "2026-12-07T10:42+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "PP y Vox impugnarán el resultado en Melilla y crearán una comisión de investigación electoral",
-"url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
-"fecha": "2026-12-07T09:57+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "PP y Vox impugnarán juntos ante la JEC las elecciones en Melilla e impulsarán una comisión de investigación",
-"url": "https://www.larazon.es/espana/vox-impugnaran-jec-resultado-elecciones-melilla-impulsaran-comision-investigacion_202612076b167df4cbdd9a279d93f146.html",
-"fecha": "2026-12-07T09:35+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-12-05T17:21+00:00",
 "hasta": "2026-12-07T19:44+00:00",
 "temas": [
@@ -1210,11 +1110,11 @@
 ],
 "comunes": [
 "electoral",
-"junta",
 "melilla",
+"junta",
 "irregularidades",
-"reclamacion",
 "elecciones",
+"reclamacion",
 "admite",
 "protesta"
 ],
@@ -1246,19 +1146,97 @@
 ]
 },
 {
+"medios": 4,
+"desde": "2026-12-07T10:32+00:00",
+"hasta": "2026-12-08T00:36+00:00",
+"temas": [
+"territorio"
+],
+"comunes": [
+"pedir",
+"puede",
+"elegancia",
+"poderes",
+"traspaso",
+"filtrar",
+"acusa",
+"sanchez"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Malestar del PP con Moncloa por enfangar el traspaso de poderes: «No se les puede pedir un mínimo de elegancia»",
+"url": "https://www.abc.es/espana/malestar-pp-moncloa-enfagar-traspaso-poderes-puede-20261208013521-nt.html",
+"fecha": "2026-12-08T00:36+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El PP acusa al Gobierno de filtrar sus peticiones para el traspaso de poderes: «No se les puede pedir elegancia»",
+"url": "https://www.eldebate.com/espana/20261207/pp-acusa-gobierno-filtrar-peticiones-traspaso-poderes-no-les-puede-pedir-elegancia_489330.html",
+"fecha": "2026-12-07T10:32+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "\"No se le puede pedir elegancia ni en sus últimos días\": el PP acusa a Sánchez de filtrar el plan del traspaso de poderes",
+"url": "https://www.elespanol.com/espana/politica/20261207/no-puede-pedir-elegancia-ultimos-dias-pp-acusa-sanchez-filtrar-plan-traspaso-poderes/1003744486179_0.html",
+"fecha": "2026-12-07T10:58+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El PP carga contra el Ejecutivo por filtrar sus exigencias: \"No se puede pedir un mínimo de elegancia a Pedro Sánchez\"",
+"url": "https://www.libertaddigital.com/espana/2026-12-07/el-pp-carga-contra-el-ejecutivo-por-filtrar-sus-exigencias-no-se-puede-pedir-un-minimo-de-elegancia-a-pedro-sanchez-7502762/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-07T11:42+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-05T13:07+00:00",
+"hasta": "2026-12-05T14:33+00:00",
+"temas": [],
+"comunes": [
+"lleva",
+"ayuso",
+"urda",
+"accidente",
+"navidad",
+"madrid"
+],
+"titulares": [
+{
+"medio": "Libertad Digital",
+"titulo": "Ayuso lleva una réplica del árbol de Navidad de Sol a Urda y recuerda a las víctimas del accidente",
+"url": "https://www.libertaddigital.com/madrid/2026-12-05/ayuso-lleva-una-replica-del-arbol-de-navidad-de-sol-a-urda-y-recuerda-a-las-victimas-del-accidente-7502467/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-05T13:48+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Ayuso lleva la Navidad de Madrid a Urda tras el accidente mortal de tren: «Habéis dado una lección de humanidad»",
+"url": "https://okdiario.com/madrid/ayuso-lleva-navidad-madrid-urda-accidente-mortal-tren-habeis-dado-leccion-humanidad-21349948",
+"fecha": "2026-12-05T13:41+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Ayuso felicita a Urda por su respuesta en el accidente y lleva Navidad de Madrid",
+"url": "https://theobjective.com/espana/politica/2026-12-05/ayuso-felicita-urda-accidente-navidad/",
+"fecha": "2026-12-05T13:07+00:00"
+}
+]
+},
+{
 "medios": 3,
 "desde": "2026-12-05T17:42+00:00",
 "hasta": "2026-12-05T17:50+00:00",
 "temas": [],
 "comunes": [
 "lorenzo",
-"embestido",
-"muere",
-"toro",
-"san",
 "calatrava",
-"monteria",
-"cazador"
+"muere",
+"san",
+"embestido",
+"toro",
+"cazador",
+"monteria"
 ],
 "titulares": [
 {
@@ -1290,8 +1268,8 @@
 ],
 "comunes": [
 "blocus",
-"espana",
 "libertad",
+"espana",
 "considerado",
 "impulsor"
 ],
@@ -1318,42 +1296,6 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-04T22:57+00:00",
-"hasta": "2026-12-06T10:01+00:00",
-"temas": [
-"inmigracion"
-],
-"comunes": [
-"voto",
-"cera",
-"confirman",
-"psoe",
-"datos",
-"primeros"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Los primeros escrutinios del voto CERA confirman que el PSOE gana al PP en varias provincias",
-"url": "https://www.abc.es/espana/primeros-escrutinios-voto-cera-confirman-psoe-gana-20261205012844-nt.html",
-"fecha": "2026-12-05T00:29+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Los primeros datos del voto CERA confirman el bandazo favorable al PSOE tras el escándalo de la 'ley de nietos'",
-"url": "https://www.elespanol.com/espana/politica/20261204/primeros-datos-voto-cera-confirman-bandazo-favorable-psoe-escandalo-ley-nietos/1003744484794_0.html",
-"fecha": "2026-12-04T22:57+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Tertulia La Trinchera: Los datos confirman el pucherazo en Melilla y en el voto CERA",
-"url": "https://esradio.libertaddigital.com/la-trinchera-de-llamas/2026-12-06/tertulia-la-trinchera-los-datos-confirman-el-pucherazo-en-melilla-y-en-el-voto-cera-7502573/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-06T10:01+00:00"
-}
-]
-},
-{
-"medios": 3,
 "desde": "2026-12-06T11:27+00:00",
 "hasta": "2026-12-06T11:38+00:00",
 "temas": [
@@ -1361,9 +1303,9 @@
 "igualdad"
 ],
 "comunes": [
+"felicita",
 "mayoria",
 "armengol",
-"felicita",
 "nueva"
 ],
 "titulares": [
@@ -1384,6 +1326,42 @@
 "titulo": "Armengol defiende la Constitución como «éxito colectivo» y felicita a la «nueva mayoría»",
 "url": "https://theobjective.com/espana/politica/2026-12-06/armengol-constitucion-elecciones-generales-psoe/",
 "fecha": "2026-12-06T11:27+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-06T07:00+00:00",
+"hasta": "2026-12-06T11:42+00:00",
+"temas": [],
+"comunes": [
+"actos",
+"hora",
+"constitucion",
+"ultima",
+"declaraciones",
+"feijoo",
+"sanchez",
+"diciembre"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Día de la Constitución española, en directo: última hora de los actos en el Congreso de Diputados y discurso de Francina Armengol hoy",
+"url": "https://www.abc.es/espana/dia-constitucion-espanola-directo-ultima-hora-actos-20261206095007-di.html",
+"fecha": "2026-12-06T11:42+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Actos del Día de la Constitución, hoy 6 de diciembre: última hora de las declaraciones de Sánchez y Feijóo y reacciones políticas",
+"url": "https://www.lavanguardia.com/politica/20261206/11702099/dia-de-la-constitucion-6-diciembre-actos-protocolo-reacciones-ultima-hora-hoy-en-directo.html",
+"fecha": "2026-12-06T07:00+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Actos del Día de la Constitución, hoy 6 de diciembre, en directo: llegada de los líderes políticos, última hora de Sánchez y Feijóo y declaraciones",
+"url": "https://okdiario.com/espana/dia-constitucion-directo-sigue-minuto-minuto-ultima-hora-actos-congreso-sanchez-feioo-21352508",
+"fecha": "2026-12-06T11:05+00:00"
 }
 ]
 },
@@ -1430,12 +1408,12 @@
 "hasta": "2026-12-06T13:52+00:00",
 "temas": [],
 "comunes": [
-"congreso",
-"constitucion",
-"despedida",
-"vox",
 "sanchez",
-"armengol"
+"congreso",
+"vox",
+"armengol",
+"constitucion",
+"despedida"
 ],
 "titulares": [
 {
@@ -1465,11 +1443,11 @@
 "temas": [],
 "comunes": [
 "puerto",
-"ayuso",
-"vox",
 "negociaciones",
-"lleguen",
 "buen",
+"vox",
+"lleguen",
+"ayuso",
 "espera",
 "gobierno"
 ],
@@ -1501,10 +1479,10 @@
 "temas": [],
 "comunes": [
 "sevilla",
-"ave",
+"reabrir",
 "madrid",
 "navidad",
-"reabrir",
+"ave",
 "trabaja",
 "transportes"
 ],
@@ -1535,12 +1513,12 @@
 "hasta": "2026-12-06T21:25+00:00",
 "temas": [],
 "comunes": [
-"santander",
-"trabajo",
 "companero",
+"trabajo",
+"santander",
+"joven",
 "entrega",
 "policia",
-"joven",
 "mata"
 ],
 "titulares": [
@@ -1570,9 +1548,9 @@
 "hasta": "2026-12-07T06:19+00:00",
 "temas": [],
 "comunes": [
-"tripulantes",
-"avioneta",
 "pontevedra",
+"avioneta",
+"tripulantes",
 "mar",
 "cayo",
 "portuguesa",
@@ -1612,12 +1590,12 @@
 "comunes": [
 "lluvias",
 "dana",
-"avisos",
 "comunidad",
+"avisos",
 "valenciana",
-"andalucia",
 "lunes",
-"ceuta"
+"ceuta",
+"andalucia"
 ],
 "titulares": [
 {
@@ -1649,13 +1627,13 @@
 ],
 "comunes": [
 "electoral",
-"quejas",
-"vox",
-"junta",
-"29n",
 "melilla",
-"repetir",
-"descarta"
+"junta",
+"vox",
+"29n",
+"quejas",
+"supuestas",
+"tumba"
 ],
 "titulares": [
 {
@@ -1686,8 +1664,8 @@
 "inmigracion"
 ],
 "comunes": [
-"electoral",
 "acuerdo",
+"electoral",
 "vox",
 "primer",
 "censo",
@@ -1723,11 +1701,11 @@
 ],
 "comunes": [
 "feijoo",
-"gobierno",
-"ilegales",
-"competencias",
-"peticiones",
 "funciones",
+"peticiones",
+"gobierno",
+"competencias",
+"ilegales",
 "moncloa"
 ],
 "titulares": [
@@ -1753,62 +1731,22 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-07T10:32+00:00",
-"hasta": "2026-12-07T11:42+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"elegancia",
-"pedir",
-"filtrar",
-"puede",
-"traspaso",
-"poderes",
-"acusa",
-"sanchez"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "El PP acusa al Gobierno de filtrar sus peticiones para el traspaso de poderes: «No se les puede pedir elegancia»",
-"url": "https://www.eldebate.com/espana/20261207/pp-acusa-gobierno-filtrar-peticiones-traspaso-poderes-no-les-puede-pedir-elegancia_489330.html",
-"fecha": "2026-12-07T10:32+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "\"No se le puede pedir elegancia ni en sus últimos días\": el PP acusa a Sánchez de filtrar el plan del traspaso de poderes",
-"url": "https://www.elespanol.com/espana/politica/20261207/no-puede-pedir-elegancia-ultimos-dias-pp-acusa-sanchez-filtrar-plan-traspaso-poderes/1003744486179_0.html",
-"fecha": "2026-12-07T10:58+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El PP carga contra el Ejecutivo por filtrar sus exigencias: \"No se puede pedir un mínimo de elegancia a Pedro Sánchez\"",
-"url": "https://www.libertaddigital.com/espana/2026-12-07/el-pp-carga-contra-el-ejecutivo-por-filtrar-sus-exigencias-no-se-puede-pedir-un-minimo-de-elegancia-a-pedro-sanchez-7502762/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-07T11:42+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-06T07:49+00:00",
+"desde": "2026-12-06T07:17+00:00",
 "hasta": "2026-12-07T12:20+00:00",
 "temas": [],
 "comunes": [
-"hora",
-"directo",
-"ultima",
-"constitucion",
-"actos",
 "politica",
+"hora",
+"ultima",
+"directo",
 "actualidad"
 ],
 "titulares": [
 {
-"medio": "ABC",
-"titulo": "Día de la Constitución española, en directo: última hora de los actos en el Congreso de Diputados y discurso de Francina Armengol hoy",
-"url": "https://www.abc.es/espana/dia-constitucion-espanola-directo-ultima-hora-actos-20261206095007-di.html",
-"fecha": "2026-12-06T11:42+00:00"
+"medio": "El Español",
+"titulo": "Última hora política, en directo | Feijóo, sobre un posible acuerdo con Vox: \"Una coalición bien fundada y acordada da estabilidad\"",
+"url": "https://www.elespanol.com/espana/politica/20261206/ultima-hora-politica-directo-vox-regresa-actos-dia-constitucion-sin-presencia-lider-santiago-abascal/1003744485540_10.html",
+"fecha": "2026-12-06T07:17+00:00"
 },
 {
 "medio": "elDiario.es",
@@ -1823,7 +1761,43 @@
 "fecha": "2026-12-07T12:20+00:00"
 }
 ]
+},
+{
+"medios": 3,
+"desde": "2026-12-05T09:25+00:00",
+"hasta": "2026-12-07T12:33+00:00",
+"temas": [
+"inmigracion"
+],
+"comunes": [
+"melilla",
+"presunta",
+"votos",
+"compra",
+"iustitia",
+"europa"
+],
+"titulares": [
+{
+"medio": "COPE",
+"titulo": "Luis María Pardo, presidente de Iustitia Europa, sobre una presunta compra de votos por parte del PSOE en Melilla: \"Sería un delito electoral gravísimo y merece ser investigado\"",
+"url": "https://www.cope.es/programas/mediodia-cope/noticias/luis-maria-pardo-presidente-iustitia-europa-sobre-presunta-compra-votos-parte-psoe-melilla-seria-delito-electoral-gravisimo-merece-investigado-20261205_3489002.html",
+"fecha": "2026-12-05T13:56+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Moreno apoya la investigación sobre la presunta compra de votos en Melilla: «No es la primera vez que ocurre»",
+"url": "https://www.eldebate.com/espana/andalucia/20261207/moreno-apoya-investigacion-sobre-presunta-compra-votos-melilla-no-primera-vez-ocurre_489375.html",
+"fecha": "2026-12-07T12:33+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Iustitia Europa denuncia la presunta compra de votos en Melilla el 29N y pide la intervención de la UCO",
+"url": "https://www.larazon.es/espana/iustitia-europa-denuncia-presunta-compra-votos-melilla-29n-pide-intervencion-uco_202612056b13d8967de908406e5257fb.html",
+"fecha": "2026-12-05T09:25+00:00"
+}
+]
 }
 ],
-"recogidas": 1454
+"recogidas": 1438
 }

@@ -1,9 +1,9 @@
 {
-"actualizado": "2026-12-12T20:37+00:00",
+"actualizado": "2026-12-12T22:45+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 68,
-"COPE": 121,
+"COPE": 122,
 "El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 30,
@@ -35,8 +35,8 @@
 ],
 "comunes": [
 "vox",
-"junta",
 "electoral",
+"junta",
 "voto",
 "recursos",
 "exterior",
@@ -137,7 +137,7 @@
 "juez",
 "sanchez",
 "diez",
-"pedraz"
+"enero"
 ],
 "titulares": [
 {
@@ -306,11 +306,11 @@
 "temas": [],
 "comunes": [
 "nacional",
-"fundacion",
 "audiencia",
+"fundacion",
 "franco",
-"extincion",
 "suspende",
+"extincion",
 "cautelarmente",
 "francisco"
 ],
@@ -383,10 +383,10 @@
 "hasta": "2026-12-11T15:43+00:00",
 "temas": [],
 "comunes": [
-"santiago",
 "argentina",
 "enrique",
 "milei",
+"santiago",
 "denuncia",
 "gobierno",
 "deportado"
@@ -453,8 +453,8 @@
 "puigdemont",
 "degradacion",
 "ejemplo",
-"ultimo",
 "regreso",
+"ultimo",
 "psoe",
 "sometido"
 ],
@@ -511,10 +511,10 @@
 "territorio"
 ],
 "comunes": [
-"maragall",
 "pasqual",
-"grave",
+"maragall",
 "estado",
+"grave",
 "expresidente"
 ],
 "titulares": [
@@ -570,11 +570,11 @@
 "defensa"
 ],
 "comunes": [
-"caracas",
 "toledo",
 "alvarez",
-"corina",
+"caracas",
 "machado",
+"corina",
 "maria",
 "reunirse",
 "cayetana"
@@ -625,17 +625,79 @@
 ]
 },
 {
+"medios": 7,
+"desde": "2026-12-12T05:35+00:00",
+"hasta": "2026-12-12T21:18+00:00",
+"temas": [
+"defensa"
+],
+"comunes": [
+"alvarez",
+"toledo",
+"venezuela",
+"sanciones",
+"machado",
+"delcy",
+"politicos",
+"presos"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Álvarez de Toledo, junto a Corina Machado: \"Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez\"",
+"url": "https://www.20minutos.es/nacional/alvarez-toledo-junto-corina-machado-vamos-derribar-dictadura-delcy-derribamos-muro-sanchez_7072699_0.html",
+"fecha": "2026-12-12T21:18+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Álvarez de Toledo vincula la liberación de todos los presos políticos venezolanos y las elecciones al levantamiento de sanciones",
+"url": "https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html",
+"fecha": "2026-12-12T20:15+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Álvarez de Toledo llega a Venezuela para trasladar el respaldo del PP a Machado: \"Va a tener en España un aliado\"",
+"url": "https://www.elespanol.com/espana/politica/20261212/alvarez-toledo-llega-venezuela-trasladar-respaldo-pp-machado-va-tener-espana-aliado/1003744492123_0.html",
+"fecha": "2026-12-12T09:30+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos",
+"url": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html",
+"fecha": "2026-12-12T17:56+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
+"url": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
+"fecha": "2026-12-12T09:39+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Álvarez de Toledo llega a Venezuela para mostrar el respaldo de Feijóo a la oposición venezolana",
+"url": "https://www.lavanguardia.com/politica/20261212/11706709/alvarez-toledo-llega-venezuela-mostrar-respaldo-feijoo-oposicion-venezolana.html",
+"fecha": "2026-12-12T05:35+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Álvarez de Toledo exige mantener las sanciones a Venezuela mientras haya presos políticos",
+"url": "https://theobjective.com/espana/politica/2026-12-12/alvarez-toledo-sanciones-venezuela/",
+"fecha": "2026-12-12T10:00+00:00"
+}
+]
+},
+{
 "medios": 6,
 "desde": "2026-12-10T12:20+00:00",
 "hasta": "2026-12-10T17:28+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
 "europeo",
+"sanchez",
 "presupuesto",
+"consejo",
 "peticion",
-"costa",
-"consejo"
+"costa"
 ],
 "titulares": [
 {
@@ -683,12 +745,12 @@
 "temas": [],
 "comunes": [
 "sanchez",
-"delcy",
 "sanciones",
-"exige",
+"delcy",
 "feijoo",
-"oponga",
 "rodriguez",
+"oponga",
+"exige",
 "levantar"
 ],
 "titulares": [
@@ -739,13 +801,13 @@
 "defensa"
 ],
 "comunes": [
-"altos",
-"policia",
 "cargos",
+"policia",
+"altos",
 "marroquies",
+"identifica",
 "frontera",
 "ceuta",
-"identifica",
 "siete"
 ],
 "titulares": [
@@ -842,55 +904,56 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-12T05:35+00:00",
-"hasta": "2026-12-12T20:15+00:00",
+"desde": "2026-12-12T11:47+00:00",
+"hasta": "2026-12-12T21:34+00:00",
 "temas": [
-"defensa"
+"inmigracion"
 ],
 "comunes": [
-"toledo",
-"alvarez",
-"venezuela",
-"sanciones",
-"politicos",
-"presos"
+"feijoo",
+"centroderecha",
+"gobierno",
+"reformista",
+"avanza",
+"politica",
+"europea"
 ],
 "titulares": [
 {
-"medio": "ABC",
-"titulo": "Álvarez de Toledo vincula la liberación de todos los presos políticos venezolanos y las elecciones al levantamiento de sanciones",
-"url": "https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html",
-"fecha": "2026-12-12T20:15+00:00"
+"medio": "20minutos",
+"titulo": "Feijóo revela que formará un Gobierno de \"centroderecha reformista\" que defenderá una política europea de refuerzo fronterizo",
+"url": "https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html",
+"fecha": "2026-12-12T21:34+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Feijóo avanza un Gobierno de «centroderecha reformista y europeísta» en el Consejo Nacional de Forza Italia",
+"url": "https://www.eldebate.com/espana/20261212/feijoo-avanza-gobierno-centroderecha-reformista-europeista-consejo-nacional-forza-italia_491030.html",
+"fecha": "2026-12-12T12:13+00:00"
 },
 {
 "medio": "El Español",
-"titulo": "Álvarez de Toledo llega a Venezuela para trasladar el respaldo del PP a Machado: \"Va a tener en España un aliado\"",
-"url": "https://www.elespanol.com/espana/politica/20261212/alvarez-toledo-llega-venezuela-trasladar-respaldo-pp-machado-va-tener-espana-aliado/1003744492123_0.html",
-"fecha": "2026-12-12T09:30+00:00"
+"titulo": "Feijóo asegura que conformará \"un gobierno de centroderecha, reformista, europeísta y fiable\" en \"las próximas semanas\"",
+"url": "https://www.elespanol.com/espana/20261212/feijoo-asegura-conformara-gobierno-centroderecha-reformista-europeista-fiable-proximas-semanas/1003744492400_0.html",
+"fecha": "2026-12-12T13:11+00:00"
 },
 {
 "medio": "El Mundo",
-"titulo": "Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos",
-"url": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html",
-"fecha": "2026-12-12T17:56+00:00"
+"titulo": "Feijóo avanza un Gobierno de \"centroderecha reformista\" que defienda una política europea común de fronteras seguras",
+"url": "https://www.elmundo.es/espana/2026/12/12/6b1d3cf9fdddff162d8b45ae.html",
+"fecha": "2026-12-12T12:42+00:00"
 },
 {
-"medio": "elDiario.es",
-"titulo": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
-"url": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
-"fecha": "2026-12-12T09:39+00:00"
+"medio": "La Razón",
+"titulo": "Feijóo interviene en un acto de Forza Italia en pleno viaje de Abascal a Roma: \"España tendrá un gobierno de centroderecha\"",
+"url": "https://www.larazon.es/espana/feijoo-interviene-acto-forza-italia-pleno-viaje-abascal-roma-espana-tendra-gobierno-centroderecha_202612126b1d340da2718e0ca3204d94.html",
+"fecha": "2026-12-12T11:47+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "Álvarez de Toledo llega a Venezuela para mostrar el respaldo de Feijóo a la oposición venezolana",
-"url": "https://www.lavanguardia.com/politica/20261212/11706709/alvarez-toledo-llega-venezuela-mostrar-respaldo-feijoo-oposicion-venezolana.html",
-"fecha": "2026-12-12T05:35+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Álvarez de Toledo exige mantener las sanciones a Venezuela mientras haya presos políticos",
-"url": "https://theobjective.com/espana/politica/2026-12-12/alvarez-toledo-sanciones-venezuela/",
-"fecha": "2026-12-12T10:00+00:00"
+"medio": "OKdiario",
+"titulo": "Feijóo avanza un Gobierno de «centroderecha reformista» que defienda una política europea común de fronteras seguras",
+"url": "https://okdiario.com/espana/feijoo-avanza-gobierno-centroderecha-reformista-que-defienda-politica-europea-comun-fronteras-seguras-21388489",
+"fecha": "2026-12-12T15:04+00:00"
 }
 ]
 },
@@ -903,10 +966,10 @@
 ],
 "comunes": [
 "fiscalia",
-"munoz",
-"junta",
 "electoral",
 "ester",
+"munoz",
+"junta",
 "lleva",
 "posible",
 "voto"
@@ -954,9 +1017,9 @@
 "primeras",
 "reuniones",
 "total",
+"entendimiento",
 "animo",
 "correcta",
-"entendimiento",
 "linea"
 ],
 "titulares": [
@@ -1048,13 +1111,13 @@
 ],
 "comunes": [
 "recursos",
+"melilla",
 "electoral",
 "vox",
-"melilla",
 "junta",
 "resultado",
-"rechaza",
-"central"
+"central",
+"rechaza"
 ],
 "titulares": [
 {
@@ -1098,12 +1161,12 @@
 ],
 "comunes": [
 "ultima",
-"puigdemont",
-"directo",
 "hora",
+"directo",
+"puigdemont",
 "espana",
-"llegada",
 "amnistia",
+"llegada",
 "barcelona"
 ],
 "titulares": [
@@ -1140,56 +1203,6 @@
 ]
 },
 {
-"medios": 5,
-"desde": "2026-12-12T11:47+00:00",
-"hasta": "2026-12-12T15:04+00:00",
-"temas": [
-"inmigracion"
-],
-"comunes": [
-"feijoo",
-"gobierno",
-"centroderecha",
-"reformista",
-"avanza",
-"forza",
-"italia",
-"europeista"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "Feijóo avanza un Gobierno de «centroderecha reformista y europeísta» en el Consejo Nacional de Forza Italia",
-"url": "https://www.eldebate.com/espana/20261212/feijoo-avanza-gobierno-centroderecha-reformista-europeista-consejo-nacional-forza-italia_491030.html",
-"fecha": "2026-12-12T12:13+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Feijóo asegura que conformará \"un gobierno de centroderecha, reformista, europeísta y fiable\" en \"las próximas semanas\"",
-"url": "https://www.elespanol.com/espana/20261212/feijoo-asegura-conformara-gobierno-centroderecha-reformista-europeista-fiable-proximas-semanas/1003744492400_0.html",
-"fecha": "2026-12-12T13:11+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Feijóo avanza un Gobierno de \"centroderecha reformista\" que defienda una política europea común de fronteras seguras",
-"url": "https://www.elmundo.es/espana/2026/12/12/6b1d3cf9fdddff162d8b45ae.html",
-"fecha": "2026-12-12T12:42+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Feijóo interviene en un acto de Forza Italia en pleno viaje de Abascal a Roma: \"España tendrá un gobierno de centroderecha\"",
-"url": "https://www.larazon.es/espana/feijoo-interviene-acto-forza-italia-pleno-viaje-abascal-roma-espana-tendra-gobierno-centroderecha_202612126b1d340da2718e0ca3204d94.html",
-"fecha": "2026-12-12T11:47+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Feijóo avanza un Gobierno de «centroderecha reformista» que defienda una política europea común de fronteras seguras",
-"url": "https://okdiario.com/espana/feijoo-avanza-gobierno-centroderecha-reformista-que-defienda-politica-europea-comun-fronteras-seguras-21388489",
-"fecha": "2026-12-12T15:04+00:00"
-}
-]
-},
-{
 "medios": 4,
 "desde": "2026-12-10T11:58+00:00",
 "hasta": "2026-12-10T12:13+00:00",
@@ -1197,8 +1210,8 @@
 "territorio"
 ],
 "comunes": [
-"salvado",
 "amnistia",
+"salvado",
 "jove",
 "tsjc",
 "proces"
@@ -1277,14 +1290,14 @@
 "hasta": "2026-12-11T08:45+00:00",
 "temas": [],
 "comunes": [
+"tramite",
+"albares",
 "marlaska",
 "robles",
-"albares",
 "admite",
-"gobierno",
 "conflicto",
-"tramite",
-"senado"
+"senado",
+"gobierno"
 ],
 "titulares": [
 {
@@ -1323,9 +1336,9 @@
 ],
 "comunes": [
 "ultima",
+"hora",
 "politica",
 "directo",
-"hora",
 "actualidad",
 "vox",
 "negociaciones",
@@ -1366,12 +1379,12 @@
 "defensa"
 ],
 "comunes": [
-"etapa",
 "nueva",
-"israel",
 "feijoo",
-"relaciones",
+"etapa",
+"israel",
 "felicita",
+"relaciones",
 "einsenkot",
 "vaticina"
 ],
@@ -1408,10 +1421,10 @@
 "hasta": "2026-12-11T11:04+00:00",
 "temas": [],
 "comunes": [
-"ordonez",
 "primera",
-"ines",
 "fernandez",
+"ines",
+"ordonez",
 "mujer",
 "rae",
 "frente",
@@ -1450,14 +1463,14 @@
 "hasta": "2026-12-11T15:06+00:00",
 "temas": [],
 "comunes": [
-"intxaurrondo",
 "feijoo",
-"expediente",
+"intxaurrondo",
+"abre",
+"electoral",
 "segundo",
 "junta",
-"electoral",
-"abre",
-"ultimo"
+"expediente",
+"campana"
 ],
 "titulares": [
 {
@@ -1494,11 +1507,11 @@
 "inmigracion"
 ],
 "comunes": [
-"junta",
+"melilla",
 "electoral",
 "vox",
+"junta",
 "repetir",
-"melilla",
 "elecciones",
 "central"
 ],
@@ -1537,8 +1550,8 @@
 "empleo"
 ],
 "comunes": [
-"congreso",
 "puertas",
+"congreso",
 "abiertas",
 "abre"
 ],
@@ -1575,14 +1588,14 @@
 "hasta": "2026-12-12T20:17+00:00",
 "temas": [],
 "comunes": [
-"cambio",
 "abascal",
-"ocupar",
 "sitio",
-"promete",
-"profundo",
+"cambio",
+"ocupar",
 "tranquilo",
-"votado"
+"profundo",
+"promete",
+"afirma"
 ],
 "titulares": [
 {
@@ -1617,11 +1630,11 @@
 "hasta": "2026-12-10T07:45+00:00",
 "temas": [],
 "comunes": [
-"diputados",
-"congreso",
-"recursos",
 "retoma",
+"recursos",
 "vox",
+"congreso",
+"diputados",
 "credenciales"
 ],
 "titulares": [
@@ -1653,11 +1666,11 @@
 "inmigracion"
 ],
 "comunes": [
-"policia",
-"marroqui",
 "crisis",
-"ceuta",
 "parte",
+"ceuta",
+"marroqui",
+"policia",
 "gobierno",
 "genero",
 "hipotesis"
@@ -1691,11 +1704,11 @@
 "comunes": [
 "pacto",
 "socialistas",
-"abascal",
 "feijoo",
+"abascal",
 "negociaciones",
-"europeos",
 "vox",
+"europeos",
 "populares"
 ],
 "titulares": [
@@ -1725,10 +1738,10 @@
 "hasta": "2026-12-10T12:41+00:00",
 "temas": [],
 "comunes": [
-"europeo",
 "feijoo",
-"enero",
 "consejo",
+"enero",
+"europeo",
 "presidente",
 "posponer",
 "sanchez",
@@ -1761,13 +1774,13 @@
 "hasta": "2026-12-10T12:44+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
 "enero",
+"sanchez",
 "costa",
 "carta",
-"negociacion",
 "aplaza",
-"presupuesto"
+"presupuesto",
+"negociacion"
 ],
 "titulares": [
 {
@@ -1798,12 +1811,12 @@
 "inmigracion"
 ],
 "comunes": [
-"policia",
-"marroqui",
-"ceuta",
 "asalto",
-"apunta",
+"ceuta",
+"marroqui",
+"policia",
 "parte",
+"apunta",
 "gobierno"
 ],
 "titulares": [
@@ -1835,13 +1848,13 @@
 "impuestos"
 ],
 "comunes": [
-"fiscalia",
-"grado",
-"tercer",
-"recurre",
 "ainhoa",
+"grado",
+"fiscalia",
+"recurre",
+"tercer",
 "mugica",
-"prematuro",
+"eta",
 "exdirigente"
 ],
 "titulares": [
@@ -1873,12 +1886,12 @@
 "defensa"
 ],
 "comunes": [
-"israel",
-"convierte",
-"netanyahu",
-"primer",
 "ministro",
 "eisenkot",
+"israel",
+"primer",
+"convierte",
+"netanyahu",
 "desbanca"
 ],
 "titulares": [
@@ -1908,14 +1921,14 @@
 "hasta": "2026-12-11T09:57+00:00",
 "temas": [],
 "comunes": [
-"atico",
 "jueza",
-"comprar",
+"atico",
 "ayuso",
-"expediente",
-"madrid",
+"comprar",
+"reclama",
 "comunidad",
-"reclama"
+"madrid",
+"expediente"
 ],
 "titulares": [
 {
@@ -1948,8 +1961,8 @@
 "coacciones",
 "algeciras",
 "landaluce",
-"lleva",
-"tribunales"
+"tribunales",
+"lleva"
 ],
 "titulares": [
 {
@@ -1980,10 +1993,10 @@
 "sanidad"
 ],
 "comunes": [
+"fatima",
+"matute",
 "sanidad",
 "ministra",
-"matute",
-"fatima",
 "descarta",
 "feijoo",
 "producir"
@@ -2010,5 +2023,5 @@
 ]
 }
 ],
-"recogidas": 1860
+"recogidas": 1850
 }

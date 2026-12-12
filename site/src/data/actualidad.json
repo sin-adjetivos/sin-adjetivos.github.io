@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-11T23:57+00:00",
+"actualizado": "2026-12-12T06:37+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
@@ -10,14 +10,14 @@
 "El Mundo": 54,
 "El País": 19,
 "Europa Press": 10,
-"infoLibre": 52,
+"infoLibre": 53,
 "La Vanguardia": 100,
 "Libertad Digital": 77,
 "OKdiario": 50,
 "RTVE": 180,
 "The Objective": 20,
 "20minutos": 37,
-"El Debate": 116,
+"El Debate": 106,
 "La Razón": 15
 },
 "sin_feed": [
@@ -33,13 +33,13 @@
 "justicia"
 ],
 "comunes": [
-"cita",
 "cerdan",
+"cita",
 "leire",
-"sanchez",
-"dolset",
-"diez",
 "juez",
+"dolset",
+"sanchez",
+"diez",
 "pedraz"
 ],
 "titulares": [
@@ -132,7 +132,7 @@
 {
 "medios": 14,
 "desde": "2026-12-11T11:59+00:00",
-"hasta": "2026-12-11T19:24+00:00",
+"hasta": "2026-12-12T04:30+00:00",
 "temas": [
 "defensa",
 "territorio"
@@ -140,9 +140,9 @@
 "comunes": [
 "sanciones",
 "delcy",
-"sanchez",
-"rodriguez",
 "feijoo",
+"rodriguez",
+"sanchez",
 "pide"
 ],
 "titulares": [
@@ -234,6 +234,173 @@
 },
 {
 "medios": 11,
+"desde": "2026-12-11T04:48+00:00",
+"hasta": "2026-12-11T14:57+00:00",
+"temas": [
+"inmigracion",
+"defensa"
+],
+"comunes": [
+"vox",
+"electoral",
+"recursos",
+"junta",
+"rechaza",
+"voto",
+"melilla",
+"exterior"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "La Junta Electoral rechaza los recursos de PP y Vox contra la victoria del PSOE en Melilla y en otros 12 del voto exterior",
+"url": "https://www.20minutos.es/nacional/junta-electoral-rechaza-los-recursos-pp-vox-contra-victoria-psoe-melilla_7072301_0.html",
+"fecha": "2026-12-11T12:55+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "La Junta Electoral Central rechaza los recursos de PP y Vox contra la victoria del PSOE en Melilla el 29N",
+"url": "https://www.cope.es/actualidad/espana/noticias/junta-electoral-central-rechaza-recursos-pp-vox-victoria-psoe-melilla-29n-20261211_3492366.html",
+"fecha": "2026-12-11T13:17+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Junta Electoral rechaza los recursos de PP y Vox sobre las elecciones en Melilla y otros doce sobre el voto exterior",
+"url": "https://www.eldebate.com/espana/20261211/junta-electoral-rechaza-recursos-pp-vox-sobre-elecciones-melilla-otros-doce-sobre-voto-exterior_490748.html",
+"fecha": "2026-12-11T12:53+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "La Junta Electoral Central rechaza las primeras reclamaciones de Vox por el escrutinio del voto exterior",
+"url": "https://www.elespanol.com/espana/tribunales/20261211/junta-electoral-central-rechaza-primeras-reclamaciones-vox-escrutinio-voto-exterior/1003744490851_0.html",
+"fecha": "2026-12-11T12:35+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+"url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
+"fecha": "2026-12-11T14:57+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La Junta Electoral Central analiza los recursos de Vox contra el recuento del voto de los españoles en el exterior",
+"url": "https://www.europapress.es/nacional/noticia-junta-electoral-central-analiza-recursos-vox-contra-recuento-voto-espanoles-exterior-20261211074549.html",
+"fecha": "2026-12-11T06:45+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La Junta Electoral rechaza los recursos de PP y Vox sobre el voto en Melilla por falta de pruebas",
+"url": "https://www.infolibre.es/justicia/junta-electoral-rechaza-recursos-pp-vox-voto-melilla-falta-pruebas_1_2242383.html",
+"fecha": "2026-12-11T13:17+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "La Junta Electoral Central rechaza parte de los recursos de Vox contra el escrutinio del voto exterior",
+"url": "https://www.larazon.es/espana/junta-electoral-central-rechaza-parte-recursos-vox-escrutinio-voto-exterior_202612116b1beea3a2718e0ca31fa23e.html",
+"fecha": "2026-12-11T12:37+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "La JEC rechaza los recursos de PP y Vox sobre el supuesto pucherazo en Melilla",
+"url": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html",
+"fecha": "2026-12-11T13:17+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "La JEC rechaza los recursos de PP y Vox contra el resultado electoral en Melilla",
+"url": "https://www.libertaddigital.com/espana/2026-12-11/la-jec-rechaza-los-recursos-de-pp-y-vox-contra-el-resultado-electoral-en-melilla-7504523/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-11T13:31+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La Junta Electoral rechazará a partir de hoy todos los recursos de Vox contra los resultados del voto exterior",
+"url": "https://okdiario.com/espana/junta-electoral-rechazara-partir-hoy-todos-recursos-vox-contra-resultados-del-voto-exterior-21376610",
+"fecha": "2026-12-11T04:48+00:00"
+}
+]
+},
+{
+"medios": 10,
+"desde": "2026-12-09T11:13+00:00",
+"hasta": "2026-12-09T13:50+00:00",
+"temas": [
+"defensa",
+"territorio"
+],
+"comunes": [
+"feijoo",
+"sanchez",
+"lunes",
+"traspaso",
+"reuniran",
+"moncloa",
+"poderes"
+],
+"titulares": [
+{
+"medio": "COPE",
+"titulo": "Sánchez y Feijóo se reunirán el próximo lunes en Moncloa para abordar el traspaso de poderes",
+"url": "https://www.cope.es/actualidad/espana/noticias/sanchez-feijoo-reuniran-proximo-lunes-moncloa-abordar-traspaso-poderes-20261209_3490375.html",
+"fecha": "2026-12-09T13:08+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Sánchez y Feijóo se verán en Moncloa el lunes para avanzar en el traspaso de poderes",
+"url": "https://www.elconfidencial.com/espana/2026-12-09/sanchez-y-feijoo-se-veran-en-moncloa-el-lunes-para-avanzar-en-el-traspaso-de-poderes_4480715/",
+"fecha": "2026-12-09T12:37+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Sánchez y Feijóo se reunirán el lunes en la Moncloa con el traspaso de poderes caldeado",
+"url": "https://www.eldebate.com/espana/20261209/sanchez-feijoo-reuniran-moncloa-lunes-10-horas-traspaso-poderes_489844.html",
+"fecha": "2026-12-09T12:32+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
+"url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
+"fecha": "2026-12-09T13:50+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Sánchez y Feijóo se reunirán el lunes en La Moncloa entre acusaciones de deslealtad",
+"url": "https://elpais.com/espana/2026-12-09/el-pp-acusa-al-gobierno-en-funciones-de-deslealtad-absoluta-antes-del-traspaso-de-poderes.html",
+"fecha": "2026-12-09T11:13+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Sánchez y Feijóo se reunirán el lunes para iniciar el traspaso y Moncloa critica al PP por intentar gobernar por \"anticipado\"",
+"url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
+"fecha": "2026-12-09T11:38+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Sánchez y Feijóo se reunirán el lunes 14 de diciembre en Moncloa para empezar a trabajar en el traspaso de poderes",
+"url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reuniran-lunes-14-diciembre-moncloa-empezar-trabajar-traspaso-poderes-20261209133558.html",
+"fecha": "2026-12-09T12:35+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
+"url": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
+"fecha": "2026-12-09T12:40+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Feijóo y Sánchez se reunirán el próximo 14 de diciembre para el traspaso de poderes",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-09/feijoo-y-sanchez-se-reunira-el-proximo-14-de-diciembre-para-el-traspaso-de-poderes-7503370/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-09T12:49+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Sánchez recibirá a Feijóo el lunes en La Moncloa para iniciar el traspaso de poderes 17 días después de las elecciones",
+"url": "https://okdiario.com/espana/sanchez-recibira-feijoo-lunes-moncloa-iniciar-traspaso-poderes-17-dias-despues-elecciones-21366195",
+"fecha": "2026-12-09T13:06+00:00"
+}
+]
+},
+{
+"medios": 10,
 "desde": "2026-12-11T16:12+00:00",
 "hasta": "2026-12-11T21:05+00:00",
 "temas": [],
@@ -307,173 +474,6 @@
 "titulo": "La Audiencia Nacional suspende la extinción de la Fundación Francisco Franco",
 "url": "https://okdiario.com/espana/audiencia-nacional-suspende-extincion-fundacion-francisco-franco-21384183",
 "fecha": "2026-12-11T16:50+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El Gobierno recurrirá la paralización de la disolución de la Fundación Francisco Franco",
-"url": "https://theobjective.com/espana/politica/2026-12-11/gobierno-recurrira-paralizacion-disolucion-fundacion-franco/",
-"fecha": "2026-12-11T20:20+00:00"
-}
-]
-},
-{
-"medios": 10,
-"desde": "2026-12-09T11:13+00:00",
-"hasta": "2026-12-09T13:50+00:00",
-"temas": [
-"defensa",
-"territorio"
-],
-"comunes": [
-"sanchez",
-"feijoo",
-"lunes",
-"traspaso",
-"moncloa",
-"reuniran",
-"poderes"
-],
-"titulares": [
-{
-"medio": "COPE",
-"titulo": "Sánchez y Feijóo se reunirán el próximo lunes en Moncloa para abordar el traspaso de poderes",
-"url": "https://www.cope.es/actualidad/espana/noticias/sanchez-feijoo-reuniran-proximo-lunes-moncloa-abordar-traspaso-poderes-20261209_3490375.html",
-"fecha": "2026-12-09T13:08+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Sánchez y Feijóo se verán en Moncloa el lunes para avanzar en el traspaso de poderes",
-"url": "https://www.elconfidencial.com/espana/2026-12-09/sanchez-y-feijoo-se-veran-en-moncloa-el-lunes-para-avanzar-en-el-traspaso-de-poderes_4480715/",
-"fecha": "2026-12-09T12:37+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Sánchez y Feijóo se reunirán el lunes en la Moncloa con el traspaso de poderes caldeado",
-"url": "https://www.eldebate.com/espana/20261209/sanchez-feijoo-reuniran-moncloa-lunes-10-horas-traspaso-poderes_489844.html",
-"fecha": "2026-12-09T12:32+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
-"url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
-"fecha": "2026-12-09T13:50+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Sánchez y Feijóo se reunirán el lunes en La Moncloa entre acusaciones de deslealtad",
-"url": "https://elpais.com/espana/2026-12-09/el-pp-acusa-al-gobierno-en-funciones-de-deslealtad-absoluta-antes-del-traspaso-de-poderes.html",
-"fecha": "2026-12-09T11:13+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Sánchez y Feijóo se reunirán el lunes para iniciar el traspaso y Moncloa critica al PP por intentar gobernar por \"anticipado\"",
-"url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
-"fecha": "2026-12-09T11:38+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Sánchez y Feijóo se reunirán el lunes 14 de diciembre en Moncloa para empezar a trabajar en el traspaso de poderes",
-"url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reuniran-lunes-14-diciembre-moncloa-empezar-trabajar-traspaso-poderes-20261209133558.html",
-"fecha": "2026-12-09T12:35+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
-"url": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
-"fecha": "2026-12-09T12:40+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Feijóo y Sánchez se reunirán el próximo 14 de diciembre para el traspaso de poderes",
-"url": "https://www.libertaddigital.com/espana/politica/2026-12-09/feijoo-y-sanchez-se-reunira-el-proximo-14-de-diciembre-para-el-traspaso-de-poderes-7503370/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-09T12:49+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Sánchez recibirá a Feijóo el lunes en La Moncloa para iniciar el traspaso de poderes 17 días después de las elecciones",
-"url": "https://okdiario.com/espana/sanchez-recibira-feijoo-lunes-moncloa-iniciar-traspaso-poderes-17-dias-despues-elecciones-21366195",
-"fecha": "2026-12-09T13:06+00:00"
-}
-]
-},
-{
-"medios": 10,
-"desde": "2026-12-11T04:48+00:00",
-"hasta": "2026-12-11T14:57+00:00",
-"temas": [
-"inmigracion",
-"defensa"
-],
-"comunes": [
-"vox",
-"electoral",
-"recursos",
-"junta",
-"rechaza",
-"voto",
-"exterior",
-"melilla"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "La Junta Electoral rechaza los recursos de PP y Vox contra la victoria del PSOE en Melilla y en otros 12 del voto exterior",
-"url": "https://www.20minutos.es/nacional/junta-electoral-rechaza-los-recursos-pp-vox-contra-victoria-psoe-melilla_7072301_0.html",
-"fecha": "2026-12-11T12:55+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "La Junta Electoral Central rechaza los recursos de PP y Vox contra la victoria del PSOE en Melilla el 29N",
-"url": "https://www.cope.es/actualidad/espana/noticias/junta-electoral-central-rechaza-recursos-pp-vox-victoria-psoe-melilla-29n-20261211_3492366.html",
-"fecha": "2026-12-11T13:17+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Junta Electoral rechaza los recursos de PP y Vox sobre las elecciones en Melilla y otros doce sobre el voto exterior",
-"url": "https://www.eldebate.com/espana/20261211/junta-electoral-rechaza-recursos-pp-vox-sobre-elecciones-melilla-otros-doce-sobre-voto-exterior_490748.html",
-"fecha": "2026-12-11T12:53+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "La Junta Electoral Central rechaza las primeras reclamaciones de Vox por el escrutinio del voto exterior",
-"url": "https://www.elespanol.com/espana/tribunales/20261211/junta-electoral-central-rechaza-primeras-reclamaciones-vox-escrutinio-voto-exterior/1003744490851_0.html",
-"fecha": "2026-12-11T12:35+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
-"url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
-"fecha": "2026-12-11T14:57+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "La Junta Electoral Central analiza los recursos de Vox contra el recuento del voto de los españoles en el exterior",
-"url": "https://www.europapress.es/nacional/noticia-junta-electoral-central-analiza-recursos-vox-contra-recuento-voto-espanoles-exterior-20261211074549.html",
-"fecha": "2026-12-11T06:45+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "La Junta Electoral Central rechaza parte de los recursos de Vox contra el escrutinio del voto exterior",
-"url": "https://www.larazon.es/espana/junta-electoral-central-rechaza-parte-recursos-vox-escrutinio-voto-exterior_202612116b1beea3a2718e0ca31fa23e.html",
-"fecha": "2026-12-11T12:37+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "La JEC rechaza los recursos de PP y Vox sobre el supuesto pucherazo en Melilla",
-"url": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html",
-"fecha": "2026-12-11T13:17+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "La JEC rechaza los recursos de PP y Vox contra el resultado electoral en Melilla",
-"url": "https://www.libertaddigital.com/espana/2026-12-11/la-jec-rechaza-los-recursos-de-pp-y-vox-contra-el-resultado-electoral-en-melilla-7504523/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-11T13:31+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La Junta Electoral rechazará a partir de hoy todos los recursos de Vox contra los resultados del voto exterior",
-"url": "https://okdiario.com/espana/junta-electoral-rechazara-partir-hoy-todos-recursos-vox-contra-resultados-del-voto-exterior-21376610",
-"fecha": "2026-12-11T04:48+00:00"
 }
 ]
 },
@@ -483,9 +483,9 @@
 "hasta": "2026-12-09T20:16+00:00",
 "temas": [],
 "comunes": [
-"urtasun",
 "diputado",
 "acta",
+"urtasun",
 "recogera",
 "paso"
 ],
@@ -689,10 +689,10 @@
 "hasta": "2026-12-11T15:43+00:00",
 "temas": [],
 "comunes": [
-"milei",
-"santiago",
-"enrique",
 "argentina",
+"enrique",
+"santiago",
+"milei",
 "denuncia",
 "gobierno",
 "deportado"
@@ -759,9 +759,9 @@
 "vox",
 "entendida",
 "bien",
-"aboga",
-"gobierno",
-"anteponer"
+"egoismo",
+"anteponer",
+"aboga"
 ],
 "titulares": [
 {
@@ -814,12 +814,12 @@
 "hasta": "2026-12-11T04:00+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
 "europeo",
+"sanchez",
 "presupuesto",
-"consejo",
-"peticion",
 "costa",
+"peticion",
+"consejo",
 "feijoo"
 ],
 "titulares": [
@@ -876,12 +876,12 @@
 "justicia"
 ],
 "comunes": [
-"ceuta",
 "ayuso",
-"gobierno",
+"ceuta",
 "delegado",
-"menores",
+"gobierno",
 "denuncia",
+"menores",
 "traslado"
 ],
 "titulares": [
@@ -935,10 +935,10 @@
 "cargos",
 "policia",
 "altos",
-"ceuta",
-"marroquies",
 "identifica",
 "frontera",
+"marroquies",
+"ceuta",
 "siete"
 ],
 "titulares": [
@@ -986,13 +986,13 @@
 "hasta": "2026-12-11T15:06+00:00",
 "temas": [],
 "comunes": [
-"intxaurrondo",
 "feijoo",
-"electoral",
+"intxaurrondo",
 "junta",
-"segundo",
 "expediente",
+"electoral",
 "abre",
+"segundo",
 "silvia"
 ],
 "titulares": [
@@ -1045,8 +1045,8 @@
 "pasaporte",
 "begona",
 "opone",
-"gomez",
-"fiscalia"
+"fiscalia",
+"gomez"
 ],
 "titulares": [
 {
@@ -1150,14 +1150,14 @@
 "defensa"
 ],
 "comunes": [
-"toledo",
-"caracas",
 "alvarez",
-"corina",
+"caracas",
+"toledo",
 "machado",
+"corina",
 "reunirse",
-"maria",
-"cayetana"
+"cayetana",
+"maria"
 ],
 "titulares": [
 {
@@ -1206,9 +1206,9 @@
 "defensa"
 ],
 "comunes": [
-"diputados",
 "vox",
 "credenciales",
+"diputados",
 "congreso",
 "recursos",
 "entrega",
@@ -1256,13 +1256,13 @@
 "impuestos"
 ],
 "comunes": [
-"electoral",
 "ester",
-"junta",
-"munoz",
 "fiscalia",
+"junta",
+"electoral",
+"munoz",
 "lleva",
-"delito",
+"voto",
 "posible"
 ],
 "titulares": [
@@ -1305,12 +1305,12 @@
 "temas": [],
 "comunes": [
 "reuniones",
-"vox",
 "primeras",
+"vox",
 "formar",
 "presenciales",
+"total",
 "aseguran",
-"entendimiento",
 "animo"
 ],
 "titulares": [
@@ -1354,14 +1354,14 @@
 "territorio"
 ],
 "comunes": [
-"hora",
 "ultima",
+"hora",
 "directo",
 "politica",
 "gobierno",
-"paso",
-"urtasun",
-"diputado"
+"diputado",
+"recogera",
+"paso"
 ],
 "titulares": [
 {
@@ -1404,9 +1404,9 @@
 "territorio"
 ],
 "comunes": [
-"memoria",
 "democratica",
 "ley",
+"memoria",
 "amnistia",
 "derogar"
 ],
@@ -1451,11 +1451,11 @@
 "inmigracion"
 ],
 "comunes": [
-"melilla",
-"electoral",
-"junta",
 "repetir",
+"junta",
+"electoral",
 "vox",
+"melilla",
 "elecciones",
 "central"
 ],
@@ -1498,14 +1498,14 @@
 "hasta": "2026-12-09T17:35+00:00",
 "temas": [],
 "comunes": [
+"guridi",
+"lopez",
 "etarra",
 "lasa",
-"libertad",
 "condicional",
-"lopez",
-"guridi",
-"periodista",
-"calle"
+"libertad",
+"calle",
+"periodista"
 ],
 "titulares": [
 {
@@ -1542,12 +1542,12 @@
 "comunes": [
 "biedma",
 "muerte",
-"amenazas",
 "escolta",
+"amenazas",
 "juez",
-"interior",
 "recibe",
-"tus"
+"interior",
+"tendrian"
 ],
 "titulares": [
 {
@@ -1584,8 +1584,8 @@
 "territorio"
 ],
 "comunes": [
-"jove",
 "amnistia",
+"jove",
 "salvado",
 "tsjc",
 "proces"
@@ -1619,13 +1619,55 @@
 },
 {
 "medios": 4,
+"desde": "2026-12-09T17:14+00:00",
+"hasta": "2026-12-10T13:53+00:00",
+"temas": [],
+"comunes": [
+"balas",
+"uco",
+"reivindica",
+"ataques",
+"coronel",
+"audacia",
+"navidad",
+"pese"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "El coronel Balas reivindica la «audacia» y «rigor» de la UCO pese a sufrir «ataques e inconveniencias»",
+"url": "https://www.eldebate.com/espana/20261209/coronel-balas-reivindica-audacia-rigor-uco-pese-sufrir-ataques-e-inconveniencias_490037.html",
+"fecha": "2026-12-09T17:59+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Balas reivindica la labor de la UCO en la comida de Navidad ante los ataques del PSOE: \"La victoria es de los audaces\"",
+"url": "https://www.elespanol.com/espana/20261209/balas-reivindica-labor-uco-frente-ataques-gobierno-psoe-victoria-audaces/1003744488532_0.html",
+"fecha": "2026-12-09T17:14+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "El coronel Balas reivindica la \"audacia\" y \"rigor\" de la UCO pese a sufrir \"ataques e inconveniencias\"",
+"url": "https://www.europapress.es/nacional/noticia-coronel-balas-reivindica-audacia-rigor-uco-pese-sufrir-ataques-inconveniencias-20261209185519.html",
+"fecha": "2026-12-09T17:55+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El coronel Balas reivindica la \"audacia\" de la UCO y defiende el trabajo \"bien hecho\" en la copa de Navidad de la unidad",
+"url": "https://www.libertaddigital.com/espana/2026-12-10/el-coronel-balas-reivindica-la-audacia-de-la-uco-y-defiende-el-trabajo-bien-hecho-en-la-copa-de-navidad-de-la-unidad-7503910/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-10T13:53+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-12-10T09:58+00:00",
 "hasta": "2026-12-10T17:21+00:00",
 "temas": [],
 "comunes": [
-"correcta",
 "linea",
 "vox",
+"correcta",
 "negociaciones",
 "avanzan",
 "bruselas",
@@ -1666,9 +1708,9 @@
 "territorio"
 ],
 "comunes": [
+"pagar",
 "puigdemont",
 "conferencia",
-"pagar",
 "govern",
 "illa"
 ],
@@ -1708,9 +1750,9 @@
 "igualdad"
 ],
 "comunes": [
+"delgado",
 "heterosexuales",
 "hombres",
-"delgado",
 "emilio",
 "izquierda"
 ],
@@ -1747,14 +1789,14 @@
 "hasta": "2026-12-11T08:45+00:00",
 "temas": [],
 "comunes": [
-"albares",
-"conflicto",
-"robles",
 "senado",
-"gobierno",
+"robles",
 "marlaska",
 "tramite",
-"admite"
+"admite",
+"albares",
+"conflicto",
+"gobierno"
 ],
 "titulares": [
 {
@@ -1791,12 +1833,12 @@
 "defensa"
 ],
 "comunes": [
-"israel",
-"etapa",
 "felicita",
 "feijoo",
-"nueva",
+"israel",
+"etapa",
 "relaciones",
+"nueva",
 "einsenkot",
 "vaticina"
 ],
@@ -1833,9 +1875,9 @@
 "hasta": "2026-12-11T11:04+00:00",
 "temas": [],
 "comunes": [
-"ordonez",
-"primera",
 "fernandez",
+"primera",
+"ordonez",
 "ines",
 "mujer",
 "rae",
@@ -1875,13 +1917,13 @@
 "hasta": "2026-12-09T15:58+00:00",
 "temas": [],
 "comunes": [
+"saben",
 "supieron",
 "perder",
-"saben",
-"ganar",
 "armengol",
-"psoe",
+"ganar",
 "carga",
+"psoe",
 "elecciones"
 ],
 "titulares": [
@@ -1907,48 +1949,16 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-09T04:00+00:00",
-"hasta": "2026-12-09T16:32+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"traspaso",
-"funciones"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Las prisas del traspaso",
-"url": "https://www.20minutos.es/nacional/las-prisas-traspaso_7070909_3.html",
-"fecha": "2026-12-09T04:00+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Traspaso de funciones",
-"url": "https://www.cope.es/actualidad/linea-editorial/audios/traspaso-funciones-20261209_3489990.html",
-"fecha": "2026-12-09T06:38+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "El PP va al choque con el Gobierno en funciones por el traspaso de poderes",
-"url": "https://www.eldiario.es/politica/pp-choque-gobierno-traspaso-poderes_1_13724837.html",
-"fecha": "2026-12-09T16:32+00:00"
-}
-]
-},
-{
-"medios": 3,
 "desde": "2026-12-09T10:29+00:00",
 "hasta": "2026-12-09T18:25+00:00",
 "temas": [],
 "comunes": [
-"desmemoria",
 "riesgo",
+"desmemoria",
 "terrorismo",
-"felipe",
+"pide",
 "advierte",
-"pide"
+"felipe"
 ],
 "titulares": [
 {
@@ -1977,12 +1987,12 @@
 "hasta": "2026-12-09T18:37+00:00",
 "temas": [],
 "comunes": [
-"rio",
 "mujer",
 "marroqui",
-"confundirla",
+"rio",
+"trato",
 "expulsion",
-"trato"
+"confundirla"
 ],
 "titulares": [
 {
@@ -2013,14 +2023,14 @@
 "territorio"
 ],
 "comunes": [
+"cine",
 "puigdemont",
 "despedida",
-"cine",
 "acusa",
+"intereses",
 "acto",
 "espanoles",
-"vetar",
-"intereses"
+"vetar"
 ],
 "titulares": [
 {
@@ -2049,14 +2059,14 @@
 "hasta": "2026-12-10T12:41+00:00",
 "temas": [],
 "comunes": [
+"enero",
+"feijoo",
 "consejo",
 "europeo",
-"feijoo",
-"enero",
-"posponer",
 "presidente",
-"sanchez",
-"pide"
+"posponer",
+"pide",
+"sanchez"
 ],
 "titulares": [
 {
@@ -2081,30 +2091,65 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-10T12:06+00:00",
-"hasta": "2026-12-10T12:44+00:00",
+"desde": "2026-12-10T10:33+00:00",
+"hasta": "2026-12-10T13:06+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
-"enero",
-"costa",
-"carta",
-"negociacion",
-"presupuesto",
-"aplaza"
+"socialistas",
+"feijoo",
+"abascal",
+"pacto",
+"negociaciones",
+"vox",
+"malestar",
+"europeos"
 ],
 "titulares": [
 {
-"medio": "El Español",
-"titulo": "António Costa aplaza a enero la negociación del Presupuesto de la UE tras pedírselo Sánchez por carta de espaldas a Feijóo",
-"url": "https://www.elespanol.com/espana/politica/20261210/sanchez-pide-retrasar-enero-consejo-europeo-presidente-funciones-no-puede-tomar-decisiones/1003744489384_0.html",
-"fecha": "2026-12-10T12:12+00:00"
+"medio": "COPE",
+"titulo": "Malestar en Vox por el acuerdo alcanzado por el PP con los socialistas en Bruselas",
+"url": "https://www.cope.es/actualidad/espana/noticias/malestar-vox-acuerdo-alcanzado-pp-socialistas-bruselas-20261210_3491298.html",
+"fecha": "2026-12-10T13:06+00:00"
 },
 {
-"medio": "Europa Press",
-"titulo": "Costa aplaza a enero la negociación del presupuesto de la UE tras avisar Sánchez de que en funciones no puede cerrarlo",
-"url": "https://www.europapress.es/nacional/noticia-costa-aplaza-enero-negociacion-presupuesto-ue-avisar-sanchez-funciones-no-puede-cerrarlo-20261210134458.html",
-"fecha": "2026-12-10T12:44+00:00"
+"medio": "Libertad Digital",
+"titulo": "Malestar en Vox por el pacto del PPE con los socialistas europeos en plenas negociaciones de Feijóo y Abascal",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-10/malestar-en-vox-por-el-pacto-del-ppe-con-los-socialistas-europeos-en-plenas-negociaciones-de-feijoo-y-abascal-7503773/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-10T10:33+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Las negociaciones Feijóo-Abascal se enredan por el pacto a dos años de los ‘populares’ europeos con los socialistas",
+"url": "https://okdiario.com/espana/vox-tensa-negociacion-pp-muestra-perplejidad-pacto-socialistas-bruselas-21372919",
+"fecha": "2026-12-10T11:11+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-10T12:06+00:00",
+"hasta": "2026-12-10T13:23+00:00",
+"temas": [],
+"comunes": [
+"pide",
+"cumbre",
+"sanchez",
+"enero",
+"europea",
+"aplazar"
+],
+"titulares": [
+{
+"medio": "COPE",
+"titulo": "Sánchez pide a la UE aplazar la cumbre de diciembre: \"En funciones\" no puede adoptar ninguna decisión",
+"url": "https://www.cope.es/actualidad/espana/noticias/sanchez-pide-ue-aplazar-enero-cumbre-diciembre-pueda-feijoo-20261210_3491385.html",
+"fecha": "2026-12-10T13:23+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Sánchez pide aplazar a enero la cumbre europea: “España ya tendrá un nuevo gobierno”",
+"url": "https://www.lavanguardia.com/politica/20261210/11705026/sanchez-pide-aplazar-enero-cumbre-europea-espana-tendra-nuevo-gobierno.html",
+"fecha": "2026-12-10T12:37+00:00"
 },
 {
 "medio": "Libertad Digital",
@@ -2113,43 +2158,7 @@
 "fecha": "2026-12-10T12:06+00:00"
 }
 ]
-},
-{
-"medios": 3,
-"desde": "2026-12-09T17:55+00:00",
-"hasta": "2026-12-10T13:53+00:00",
-"temas": [],
-"comunes": [
-"coronel",
-"balas",
-"reivindica",
-"uco",
-"audacia",
-"sufrir",
-"pese",
-"rigor"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "El coronel Balas reivindica la «audacia» y «rigor» de la UCO pese a sufrir «ataques e inconveniencias»",
-"url": "https://www.eldebate.com/espana/20261209/coronel-balas-reivindica-audacia-rigor-uco-pese-sufrir-ataques-e-inconveniencias_490037.html",
-"fecha": "2026-12-09T17:59+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "El coronel Balas reivindica la \"audacia\" y \"rigor\" de la UCO pese a sufrir \"ataques e inconveniencias\"",
-"url": "https://www.europapress.es/nacional/noticia-coronel-balas-reivindica-audacia-rigor-uco-pese-sufrir-ataques-inconveniencias-20261209185519.html",
-"fecha": "2026-12-09T17:55+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El coronel Balas reivindica la \"audacia\" de la UCO y defiende el trabajo \"bien hecho\" en la copa de Navidad de la unidad",
-"url": "https://www.libertaddigital.com/espana/2026-12-10/el-coronel-balas-reivindica-la-audacia-de-la-uco-y-defiende-el-trabajo-bien-hecho-en-la-copa-de-navidad-de-la-unidad-7503910/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-10T13:53+00:00"
-}
-]
 }
 ],
-"recogidas": 1998
+"recogidas": 2024
 }

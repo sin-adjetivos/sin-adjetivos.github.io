@@ -1,5 +1,851 @@
 [
 {
+"medio": "El Confidencial",
+"titulo": "Muere un hombre tras huir en un atraco a una gasolinera en Olvera (Cádiz) con un coche robado a punta de pistola",
+"url": "https://www.elconfidencial.com/espana/andalucia/2026-12-14/atraco-gasolinera-olvera-accidente-mortal-1tna-1tps_4483566/",
+"fecha": "2026-12-14T08:59+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Cae en Sevilla una banda dedicada al robo de vehículos para su despiece con dos detenidos",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-14/sevilla-banda-robo-vehiculos/",
+"fecha": "2026-12-14T08:59+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Cae en Carmona (Sevilla) una banda dedicada al robo de vehículos para su despiece: hay dos detenidos",
+"url": "https://www.elconfidencial.com/espana/andalucia/2026-12-14/guardia-civil-robo-vehiculos-carmona-1tna-1tps_4483564/",
+"fecha": "2026-12-14T08:56+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Traspaso de poderes PP-PSOE, en directo: Reunión de Sánchez y Feijóo en Moncloa, reacciones y última hora",
+"url": "https://www.larazon.es/espana/traspaso-poderes-pppsoe-directo-reunion-sanchez-feijoo-moncloa-reacciones-ultima-hora_202612146b1f8e71086add055feaefce.html",
+"fecha": "2026-12-14T08:55+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Un muerto y una herida tras caer un turismo por un terraplén de 50 metros en León",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-14/muerto-herida-turismo-terraplen-leon/",
+"fecha": "2026-12-14T08:52+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "En directo | Sigue la ponencia y charla-coloquio de Juanma Moreno en el Foro ABC",
+"url": "https://www.abc.es/espana/andalucia/directo-sigue-ponencia-charlacoloquio-juanma-moreno-foro-20261214085447-dis.html",
+"fecha": "2026-12-14T08:51+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La herida del incendio de Burgohondo: «Décadas» para recuperar y «si todo va bien, el año que viene puede haber cierta regeneración»",
+"url": "https://www.abc.es/espana/castilla-leon/herida-incendio-burgohondo-decadas-recuperar-bien-ano-20261213094118-nt.html",
+"fecha": "2026-12-14T08:49+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "ELIS Murcia bate su récord de recogida de juguetes en su sexta campaña solidaria a favor de Cáritas",
+"url": "https://www.abc.es/espana/murcia/elis-murcia-bate-record-recogida-juguetes-sexta-20261214094716-nt.html",
+"fecha": "2026-12-14T08:48+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La senadora agredida sexualmente por Landaluce en un taxi rompe su silencio: «Alzo la voz para que se me respete»",
+"url": "https://www.eldebate.com/espana/andalucia/cadiz/20261214/senadora-agredida-sexualmente-landaluce-taxi-rompe-silencio-alzo-voz-me-respete_491321.html",
+"fecha": "2026-12-14T08:48+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Bidafarma inaugura en Camas un centro logístico con 32.000 referencias y 37 rutas de reparto",
+"url": "https://www.eldebate.com/espana/andalucia/sevilla/20261214/bidafarma-inaugura-camas-centro-logistico-32000-referencias-37-rutas-reparto_491325.html",
+"fecha": "2026-12-14T08:48+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Piden 3 años de cárcel a un adulto por besar en la boca a la hija de 8 años de unos amigos en Menorca",
+"url": "https://www.eldebate.com/espana/baleares/20261214/piden-3-anos-carcel-adulto-besar-boca-hija-8-anos-amigos-menorca_491326.html",
+"fecha": "2026-12-14T08:47+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El puerto de Ávila que ha registrado la temperatura más baja de España con 6,2 grados bajo cero",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261214/puerto-avila-registrado-temperatura-baja-espana-62-grados-bajo-cero_491323.html",
+"fecha": "2026-12-14T08:46+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Fe de Ratas de CyL",
+"url": "https://www.abc.es/espana/castilla-leon/ratas-cyl-20261210102857-nt.html",
+"fecha": "2026-12-14T08:45+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "José María Aznar, expresidente del Gobierno: \"Para un buen traspaso de poderes hay que conocer a España\"",
+"url": "https://www.larazon.es/espana/jose-maria-aznar-expresidente-gobierno-buen-traspaso-poderes-hay-que-conocer-espana_202612146b1fac99d217125ea39d2a99.html",
+"fecha": "2026-12-14T08:45+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "20 detenidos de una red que empadronó ilegalmente a 54 inmigrantes en Ciudad Real",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-14/detenidos-red-empadrono-ilegalmente-inmigrantes/",
+"fecha": "2026-12-14T08:44+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El último legado de Maragall, una fundación puntera en investigación contra el alzhéimer",
+"url": "https://www.abc.es/espana/cataluna/ultimo-legado-maragall-fundacion-puntera-investigacion-alzheimer-20261214091239-nt.html",
+"fecha": "2026-12-14T08:43+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Forcadell cruza la línea roja por la independencia: «Se debería asumir el riesgo de que pueda haber muertos»",
+"url": "https://www.eldebate.com/espana/cataluna/20261214/forcadell-cruza-linea-roja-independencia-deberia-asumir-riesgo-pueda-haber-muertos_491319.html",
+"fecha": "2026-12-14T08:43+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Garachico (Tenerife), mejor pueblo turístico del mundo por la ONU 2026",
+"url": "https://www.abc.es/espana/canarias/garachico-tenerife-mejor-pueblo-turistico-mundo-onu-20261214093924-nt.html",
+"fecha": "2026-12-14T08:40+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Entramos en el salón de Moncloa donde se reúnen hoy Feijóo y Sánchez: sofás en color blanco mate, mesa baja y mucha luminosidad",
+"url": "https://theobjective.com/gente/2026-12-14/salon-moncloa-reunen-feijoo-sanchez-sofas-blanco-mesa-luminosidad/",
+"fecha": "2026-12-14T08:40+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La Bolsa española cotiza casi plana tras la apertura al subir un mínimo 0,01%",
+"url": "https://theobjective.com/economia/2026-12-14/lbolsa-espanola-cotiza-casi-plana/",
+"fecha": "2026-12-14T08:36+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "⁠Gonzalo Bernardos, sobre la vuelta de Puigdemont a España: \"No le doy ninguna importancia porque es una pantalla pasada\"",
+"url": "https://www.larazon.es/espana/gonzalo-bernardos-vuelta-puigdemont-espana-doy-ninguna-importancia-porque-pantalla-pasada_202612146b1faa90a2718e0ca3217a6a.html",
+"fecha": "2026-12-14T08:36+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Detenido en Talavera por contratar a un sicario para matar a su hermano por una herencia",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/talavera/detenido-talavera-reina-contratar-sicario-matar-hermano-20261214093201-nt.html",
+"fecha": "2026-12-14T08:35+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Kallas desvela que viajará «muy pronto» a Israel y pone en valor «las primeras señales positivas»",
+"url": "https://theobjective.com/internacional/2026-12-14/kallas-viajara-israel-valor/",
+"fecha": "2026-12-14T08:35+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Declaraciones de Planas a su llegada al Consejo de Pesca de la UE en Bruselas, en directo",
+"url": "https://www.eldebate.com/espana/20261214/declaraciones-planas-llegada-consejo-pesca-ue-bruselas-directo_491308.html",
+"fecha": "2026-12-14T08:35+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "«Venta de drogas, abrimos 24 horas»: los carteles que inundan Santiago para denunciar un narcopiso",
+"url": "https://www.abc.es/espana/galicia/venta-drogas-abrimos-horas-carteles-inundan-santiago-20261214093421-nt.html",
+"fecha": "2026-12-14T08:34+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Així era de prop Pasqual Maragall",
+"url": "https://www.ara.cat/politica/aixi-prop-pasqual-maragall_129_5373888.html",
+"fecha": "2026-12-14T08:31+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Podcast | El Tinell de Maragall inició el muro que Sánchez perfeccionó",
+"url": "https://theobjective.com/podcasts/podcast-objetivo-al-dia/podcast-el-tinell-de-maragall-inicio-el-muro-que-sanchez-perfecciono/",
+"fecha": "2026-12-14T08:30+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Muere el conductor de un camión en un accidente en la A-305 en Baena (Córdoba)",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-14/muere-conductor-camion-accidente-baena/",
+"fecha": "2026-12-14T08:28+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Illa asegura que Maragall situó a Barcelona y Cataluña «a la vanguardia» de España y Europa",
+"url": "https://www.abc.es/espana/cataluna/illa-asegura-maragall-situo-barcelona-cataluna-vanguardia-20261214085512-nt.html",
+"fecha": "2026-12-14T08:26+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Illa llama a preservar el \"optimismo\" con el que Maragall defendió una \"Cataluña abierta\"",
+"url": "https://www.elconfidencial.com/espana/cataluna/2026-12-14/illa-homenaje-pasqual-maragall-1tps_4483524/",
+"fecha": "2026-12-14T08:26+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
+"url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
+"fecha": "2026-12-14T08:26+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La producción de la construcción cae un 17,2% en octubre y encadena meses de descensos",
+"url": "https://theobjective.com/economia/2026-12-14/produccion-construccion-cae-octubre/",
+"fecha": "2026-12-14T08:26+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Muere Pasqual Maragall, en directo | Última hora del fallecimiento del expresident de la Generalitat a los 85 años y las reacciones",
+"url": "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html",
+"fecha": "2026-12-14T08:23+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Abren nuevas diligencias contra Gallardo por contratar al amigo íntimo del hermano de Sánchez en la Diputación de Badajoz",
+"url": "https://www.abc.es/espana/extremadura/abren-nuevas-diligencias-gallardo-contratar-amigo-intimo-20261214092224-nt.html",
+"fecha": "2026-12-14T08:22+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "OBJETIVO AL DÍA | El Tinell de Maragall inició el muro que Sánchez perfeccionó",
+"url": "https://theobjective.com/opinion/2026-12-14/objetivo-dia-14-diciembre-maragall-muro-sanchez/",
+"fecha": "2026-12-14T08:21+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Última hora de la actualidad política, en directo hoy: reunión entre Feijóo y Sánchez para el traspaso de poderes y negociaciones del PP y Vox para formar Gobierno",
+"url": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-reunion-feijoo-sanchez-traspaso-poderes-negociaciones-del-pp-vox-formar-gobierno-21393705",
+"fecha": "2026-12-14T08:20+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La llegada de una neumática con 73 personas rompe ocho días de parón en la ruta canaria",
+"url": "https://www.abc.es/espana/canarias/llegada-neumatica-personas-rompe-ocho-dias-paron-20261214091905-nt.html",
+"fecha": "2026-12-14T08:19+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Un robo de cable provoca retrasos en los trenes de la Línea 1, 2 y 7 de Metrovalencia",
+"url": "https://theobjective.com/economia/transporte/2026-12-14/robo-cable-retrasos-metrovalencia/",
+"fecha": "2026-12-14T08:18+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Illa apela al legado de Maragall para que Cataluña siga liderando «la España plural y la Europa federal»",
+"url": "https://www.eldebate.com/espana/cataluna/20261214/illa-apela-legado-maragall-cataluna-siga-liderando-espana-plural-europa-federal_491316.html",
+"fecha": "2026-12-14T08:18+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Gabriel Rufián acusa al Estado de perseguir a dirigentes políticos y lanza una advertencia: «El siguiente puedes ser tú, querido camarada»",
+"url": "https://www.larazon.es/espana/gabriel-rufian-acusa-estado-perseguir-dirigentes-politicos-lanza-advertencia-siguiente-puedes-ser-querido-camarada_202612146b1fa2a9ecb81f0eaeeaf333.html",
+"fecha": "2026-12-14T08:18+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Mercadona confirma el origen de los turrones que vende esta Navidad en sus supermercados",
+"url": "https://www.abc.es/espana/comunidad-valenciana/mercadona-confirma-origen-turrones-vende-navidad-supermercados-20261214072517-nt.html",
+"fecha": "2026-12-14T08:17+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "El robo de cable de comunicaciones provoca retrasos en las líneas 1, 2 y 7 de Metrovalencia",
+"url": "https://www.20minutos.es/nacional/robo-cable-comunicaciones-provoca-retrasos-las-lineas-1-2-7-metrovalencia_7072981_0.html",
+"fecha": "2026-12-14T08:17+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "La costa murciana recibe más 4.600 inmigrantes en 2026 y el SUP reclama un \"refuerzo\" de 60 policías en Cartagena",
+"url": "https://www.elespanol.com/espana/murcia/20261214/costa-murciana-recibe-inmigrantes-irregulares-sup-reclama-refuerzo-policias-cartagena/1003744493275_0.html",
+"fecha": "2026-12-14T08:16+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Luis Vilches deleitó con su toreo en el VI tentadero solidario de la Escuela Cultural Taurina “Curro Guillén” de Utrera",
+"url": "https://www.cope.es/actualidad/toros/noticias/luis-vilches-deleito-toreo-vi-tentadero-solidario-escuela-cultural-taurina-curro-guillen-utrera-20261214_3493135.html",
+"fecha": "2026-12-14T08:14+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Reunión entre Pedro Sánchez y Feijóo en Moncloa, en directo: última hora del traspaso de poderes hoy",
+"url": "https://www.abc.es/espana/reunion-pedro-sanchez-feijoo-moncloa-directo-ultima-20261214084229-di.html",
+"fecha": "2026-12-14T08:12+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Cristina y Airy, las dos hijas de Pasqual Maragall que seguirán con su legado: una arquitecta al frente de su fundación, una cineasta marcada por Argentina y dos vidas lejos de la política",
+"url": "https://theobjective.com/gente/2026-12-14/cristina-airy-hijas-pasqual-maragall-legado-arquitecta-fundacion-cineasta-politica/",
+"fecha": "2026-12-14T08:12+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Carlos Luna, el escritor al que Toledo hechizó y que convirtió su Catedral en escenario de un thriller",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/carlos-luna-escritor-toledo-hechizo-convirtio-catedral-20261116081500-nt.html",
+"fecha": "2026-12-14T08:11+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Reunión Feijóo-Sánchez, en directo | Feijóo pedirá hoy a Sánchez que designe un equipo negociador para el traspaso de poderes",
+"url": "https://www.20minutos.es/nacional/reunion-feijoo-sanchez-directo-moncloa-ultimas-noticias-gobierno-pp-vox_7072976_6.html",
+"fecha": "2026-12-14T08:11+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "De Sánchez a Feijóo: la política española despide a Maragall y reivindica su legado",
+"url": "https://theobjective.com/espana/politica/2026-12-14/sanchez-feijoo-despide-maragall/",
+"fecha": "2026-12-14T08:10+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Muere el conductor de un camión en un accidente en la A-305 en Baena",
+"url": "https://www.elconfidencial.com/espana/2026-12-14/accidente-camion-baena-conductor-fallecido-1tna-1tps_4483499/",
+"fecha": "2026-12-14T08:07+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "El robo de cable de comunicaciones provoca retrasos en los trenes de la Línea 1, 2 y 7 de Metrovalencia",
+"url": "https://www.elconfidencial.com/espana/2026-12-14/averia-electrica-metrovalencia-retrasos-trenes-1tna-1tps_4483497/",
+"fecha": "2026-12-14T08:05+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Collboni: “Maragall fue el mejor alcalde de la historia de nuestra ciudad”",
+"url": "https://www.lavanguardia.com/politica/20261214/11707784/pasqual-maragall-collboni-alcalde-barcelona.html",
+"fecha": "2026-12-14T08:00+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Giro en el precio del abono transporte de la Comunidad de Madrid: así es como quedan las tarifas por zonas en 2027",
+"url": "https://okdiario.com/madrid/giro-precio-del-abono-transporte-comunidad-madrid-asi-como-quedan-tarifas-zonas-2027-21390710",
+"fecha": "2026-12-14T08:00+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Las raíces separadas de Richard y Alejandra Gere: él nació por casualidad en un rincón de Estados Unidos y ella, en una ciudad frente al mar gallego",
+"url": "https://theobjective.com/gente/2026-12-14/raices-separadas-richard-alejandra-gere-ciudades-estados-unidos-rincon-galicia/",
+"fecha": "2026-12-14T08:00+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Hasta el 22 de diciembre, la tradición navideña de Cádiz llena 28 pueblos: 47 zambombas en el programa Navidad Flamenca de la Diputación",
+"url": "https://www.elconfidencial.com/espana/andalucia/2026-12-14/zambombas-cadiz-navidad-flamenca-diputacion-programa-pueblos_4483442/",
+"fecha": "2026-12-14T07:57+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Maragall, un hombre que hizo historia en vida",
+"url": "https://www.larazon.es/espana/maragall-hombre-que-hizo-historia-vida_202612146b1fa061a2718e0ca32173fb.html",
+"fecha": "2026-12-14T07:55+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Mantener limpio Toledo costará casi 16 millones de euros en 2027",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/mantener-limpio-toledo-costara-millones-euros-2027-20261208074501-nt.html",
+"fecha": "2026-12-14T07:52+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La imagen inédita de una llamada histórica: \"Gracias, presidente\"",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1ed1effc6c8306768b457f.html",
+"fecha": "2026-12-14T07:49+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La \"herencia del sanchismo\" complica el traspaso de poder y la relación entre PP y PSOE hasta después de las autonómicas",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1ecdf8e9cf4a49348b457a.html",
+"fecha": "2026-12-14T07:49+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Illa enarbola el patriotismo de Maragall y su papel en la transformación de Barcelona y de Catalunya",
+"url": "https://www.lavanguardia.com/politica/20261214/11707805/illa-enarbola-patriotismo-maragall-papel-transformacion-barcelona-catalunya.html",
+"fecha": "2026-12-14T07:47+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Muere un camionero tras salirse de la carretera en Baena",
+"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261214/muere-camionero-salirse-carretera-baena_491314.html",
+"fecha": "2026-12-14T07:44+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "España logra aplazar el debate sobre las sanciones de la UE a Delcy Rodríguez",
+"url": "https://www.eldebate.com/espana/20261214/espana-logra-aplazar-debate-sobre-venezuela-deja-aire-sanciones-europa-delcy-rodriguez_491312.html",
+"fecha": "2026-12-14T07:42+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Un profesor de Adelante Andalucía se burla de la invasión de Ceuta: \"Estuve y un etarra yihadista me violó\"",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-14/un-profesor-de-adelante-andalucia-se-burla-de-la-invasion-de-ceuta-estuve-y-un-etarra-yihadista-me-violo-7505095/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T07:34+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "WhatsApp, Instagram y Facebook registran incidencias a nivel mundial",
+"url": "https://www.infolibre.es/politica/whatsapp-instagram-facebook-registran-incidencias-nivel-mundial_1_2242446.html",
+"fecha": "2026-12-14T07:33+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Bruselas aplaza el debate sobre Venezuela y retrasa la decisión del levantamiento de las sanciones a Delcy Rodríguez tras la petición del gobierno español",
+"url": "https://www.cope.es/actualidad/internacional/noticias/bruselas-aplaza-debate-sobre-venezuela-retrasa-decision-levantamiento-sanciones-delcy-rodriguez-peticion-gobierno-espanol-20261214_3493084.html",
+"fecha": "2026-12-14T07:31+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Última hora política, en directo: reunión entre Sánchez y Feijóo en Moncloa para el traspaso de poderes",
+"url": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-reunion-sanchez-feijoo-moncloa-traspaso-poderes-20261214082559.html",
+"fecha": "2026-12-14T07:25+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Muere una pareja de octogenarios tras salirse de la vía y caer al río en Barro (Pontevedra)",
+"url": "https://www.abc.es/espana/galicia/muere-pareja-octogenarios-tras-salirse-via-caer-20261214082449-nt.html",
+"fecha": "2026-12-14T07:24+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "La UE posposa l’aixecament de sancions a Delcy Rodríguez a petició del govern espanyol",
+"url": "https://www.ara.cat/politica/ue-posposa-l-aixecament-sancions-delcy-rodriguez-peticio-govern-espanyol_25_5942680.html",
+"fecha": "2026-12-14T07:24+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Muere el exalcalde de Barcelona y expresidente catalán Pasqual Maragall a los 85 años",
+"url": "https://www.infolibre.es/politica/muere-exalcalde-barcelona-expresidente-catalan-pasqual-maragall-85-anos_1_2242444.html",
+"fecha": "2026-12-14T07:24+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Última hora sobre la actualidad política, en directo",
+"url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13733867.html",
+"fecha": "2026-12-14T07:22+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Sánchez consigue que Bruselas posponga la votación sobre las sanciones a Delcy",
+"url": "https://theobjective.com/internacional/2026-12-14/bruselas-sanciones-delcy-presion-pp-sanchez/",
+"fecha": "2026-12-14T07:22+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La Coruña del futuro: medio siglo para reencontrarse con el mar",
+"url": "https://www.abc.es/espana/galicia/coruna-futuro-medio-siglo-reencontrarse-mar-20261214082100-nt.html",
+"fecha": "2026-12-14T07:21+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Kallas pospone la votación sobre las sanciones a Delcy Rodríguez a petición de España",
+"url": "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html",
+"fecha": "2026-12-14T07:20+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Cuba cierra su consulado en Santiago de Compostela",
+"url": "https://www.abc.es/espana/galicia/cuba-cierra-consulado-santiago-compostela-20261214081901-nt.html",
+"fecha": "2026-12-14T07:19+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El PPE rechaza que Vox se quede con Exteriores: \"No se puede pasar por ahí, han sacado un 16% de votos y no están entre los partidos más fuertes de Patriots\"",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1ec412fc6c83b1258b4579.html",
+"fecha": "2026-12-14T07:18+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La UE retrasa la votación sobre las sanciones a Delcy a petición de España pero Kallas insiste en que se deben levantar: \"No solemos sancionar a los jefes de Estado\"",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html",
+"fecha": "2026-12-14T07:15+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Multas de hasta 20.000 euros a los propietarios que tengan este tipo de calderas en Madrid y no las sustituyan a partir de 2027",
+"url": "https://okdiario.com/madrid/multas-hasta-20-000-euros-propietarios-que-tengan-este-tipo-calderas-madrid-no-sustituyan-partir-2027-21390803",
+"fecha": "2026-12-14T07:15+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El PSPV de Morant busca su sitio en el postsanchismo",
+"url": "https://www.abc.es/espana/comunidad-valenciana/pspv-morant-busca-sitio-postsanchismo-20261214081149-nt.html",
+"fecha": "2026-12-14T07:11+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "«Con la IA posicionamos a Galicia en el centro del mundo»",
+"url": "https://www.abc.es/espana/galicia/ia-posicionamos-galicia-centro-mundo-20261214080600-nt.html",
+"fecha": "2026-12-14T07:06+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Pablo, el coleccionista que vive Tintín como una «locura» desde hace 40 años: «Casi me cortan un dedo y lo siento menos»",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pablo-coleccionista-vive-tintin-locura-anos-cortan-20261212080501-nt.html",
+"fecha": "2026-12-14T07:05+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El Govern decreta 4 días de luto oficial en Cataluña por la muerte de Pasqual Maragall",
+"url": "https://theobjective.com/espana/cataluna/2026-12-14/4-dias-luto-cataluna-muerte-pasqual-maragall/",
+"fecha": "2026-12-14T07:05+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Renunciar a lo propio",
+"url": "https://www.abc.es/espana/galicia/renunciar-propio-20261214080436-nt.html",
+"fecha": "2026-12-14T07:04+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "WhatsApp, Instagram, Facebook y el resto de servicios de Meta sufren una caída que afecta a miles de usuarios en todo el mundo",
+"url": "https://www.cope.es/actualidad/tecnologia/noticias/whatsapp-instagram-facebook-resto-servicios-meta-sufren-caida-afecta-miles-usuarios-mundo-20261214_3493060.html",
+"fecha": "2026-12-14T07:03+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Las cinco Fiscalías de Castilla-La Mancha alertan de la falta de fiscales",
+"url": "https://www.abc.es/espana/castilla-la-mancha/cinco-fiscalias-castillala-mancha-alertan-falta-fiscales-20261029080002-nt.html",
+"fecha": "2026-12-14T07:00+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Precio de la gasolina hoy 14 de diciembre: localiza las gasolineras más baratas de Madrid",
+"url": "https://okdiario.com/madrid/precio-gasolina-hoy-14-diciembre-localiza-gasolineras-mas-baratas-madrid-21348906",
+"fecha": "2026-12-14T07:00+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La Junta de Andalucía confirma una ayuda de casi 400 euros al mes para los abuelos que cuidan de sus nietos: estos son los requisitos",
+"url": "https://okdiario.com/andalucia/junta-andalucia-confirma-ayuda-casi-400-euros-mes-abuelos-que-cuidan-sus-nietos-estos-son-requisitos-21382526",
+"fecha": "2026-12-14T07:00+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El refugio del Gran Wyoming está en un pueblo de Cuenca de 190 habitantes: rodeado de viñedos, con un paisaje abierto y mucho cereal",
+"url": "https://theobjective.com/gente/2026-12-14/refugio-gran-wyoming-pueblo-cuenca-vinedos-paisaje-abierto-cereal/",
+"fecha": "2026-12-14T07:00+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Juzgan a un hombre acusado de violar a una mujer inconsciente mientras se desangraba",
+"url": "https://www.abc.es/espana/comunidad-valenciana/alicante/juzgan-hombre-acusado-violar-mujer-inconsciente-desangraba-20261214075647-nt.html",
+"fecha": "2026-12-14T06:56+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Instagram, WhatsApp y Facebook sufren una caída que afecta a miles de usuarios",
+"url": "https://theobjective.com/tecnologia/2026-12-14/instagram-whatsapp-facebook-caida-usuarios/",
+"fecha": "2026-12-14T06:56+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La Generalitat decreta 4 días de luto en Cataluña a partir de este lunes por la muerte de Maragall",
+"url": "https://www.europapress.es/catalunya/noticia-generalitat-decreta-dias-luto-catalunya-partir-lunes-muerte-maragall-20261214075253.html",
+"fecha": "2026-12-14T06:52+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La niebla no da tregua y 5 comunidades siguen en aviso con visibilidad de 100-200 metros",
+"url": "https://theobjective.com/meteorologia/2026-12-14/niebla-5-comunidades-aviso-visibilidad/",
+"fecha": "2026-12-14T06:51+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "AEMET prevé nieblas matinales y cielos despejados en Zaragoza con viento del noroeste",
+"url": "https://okdiario.com/aragon/aemet-preve-nieblas-matinales-y-cielos-despejados-en-zaragoza-con-viento-del-noroeste-21393850",
+"fecha": "2026-12-14T06:50+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Catalunya decreta cuatro días de luto por la muerte de Pasqual Maragall",
+"url": "https://www.lavanguardia.com/politica/20261214/11707772/pasqual-maragall-muere-luto-catalunya-generalitat-decreto.html",
+"fecha": "2026-12-14T06:49+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Un profesor de jota se enfrenta a doce años de cárcel acusado de agresión sexual a una menor de una falla de Valencia",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261214/profesor-jota-enfrenta-doce-anos-carcel-acusado-agresion-sexual-menor-falla-valencia_491306.html",
+"fecha": "2026-12-14T06:41+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "AEMET prevé nubes y claros en Bilbao, con nieblas en el interior",
+"url": "https://okdiario.com/pais-vasco/aemet-preve-nubes-y-claros-en-bilbao-con-nieblas-en-el-interior-21393810",
+"fecha": "2026-12-14T06:39+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Entramos en el refugio que José Bono compartió con su exmujer: es una casa-palacio con mucha seguridad y a un paso de Toledo",
+"url": "https://theobjective.com/gente/2026-12-14/refugio-jose-bono-exmujer-casa-palacio-seguridad-paso-toledo/",
+"fecha": "2026-12-14T06:30+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Paso adelante para que País Vasco y Navarra tengan su moneda propia: sale el plan de Bildu apoyado por el PSOE",
+"url": "https://www.larazon.es/espana/paso-adelante-que-pais-vasco-navarra-tengan-moneda-propia-sale-plan-bildu-apoyado-psoe_202612146b1f114f9b69b52b4e3fbff7.html",
+"fecha": "2026-12-14T06:30+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Almenys 61 morts i 121 ferits en un terratrèmol al nord-est de la Xina",
+"url": "https://www.ara.cat/internacional/xina/almenys-61-morts-121-ferits-terratremol-nord-est-xina_1_5942555.html",
+"fecha": "2026-12-14T06:26+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "AEMET prevé cielos despejados y nieblas matinales en Barcelona",
+"url": "https://okdiario.com/cataluna/aemet-preve-cielos-despejados-y-nieblas-matinales-en-barcelona-21393771",
+"fecha": "2026-12-14T06:26+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Un anciano muere y una mujer resulta herida en el incendio de una vivienda en la Vall d'Uixó",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261214/anciano-muere-mujer-resulta-herida-incendio-vivienda-vall-duixo_491305.html",
+"fecha": "2026-12-14T06:16+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Creus que la riquesa porta la felicitat?",
+"url": "https://llegim.ara.cat/opinio/creus-riquesa-porta-felicitat_129_5937458.html",
+"fecha": "2026-12-14T06:15+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Los primeros cardenales del Pontificado",
+"url": "https://www.cope.es/actualidad/linea-editorial/audios/primeros-cardenales-pontificado-20261214_3493033.html",
+"fecha": "2026-12-14T06:13+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "AEMET prevé cielos despejados y poco viento en Andalucía, con algunas nubes bajas",
+"url": "https://okdiario.com/andalucia/aemet-preve-cielos-despejados-y-poco-viento-en-andalucia-con-algunas-nubes-bajas-21393734",
+"fecha": "2026-12-14T06:13+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Última hora política, en directo | Sánchez y Feijóo se reúnen en Moncloa para el traspaso de poderes entre reproches y desconfianza",
+"url": "https://www.elespanol.com/espana/politica/20261214/ultima-hora-politica-directo-sanchez-feijoo-reunen-moncloa-traspaso-poderes-reproches-desconfianza/1003744493238_10.html",
+"fecha": "2026-12-14T06:12+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Murcia estrena su depuradora 101 y consolida su liderazgo europeo en la regeneración de agua",
+"url": "https://www.libertaddigital.com/espana/murcia/2026-12-14/murcia-estrena-su-depuradora-101-y-consolida-su-liderazgo-europeo-en-la-regeneracion-de-agua-1b-7503541/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T06:02+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Nueve vecinos heridos leves en el incendio de un edificio de veinte plantas de la plaza de Tetuán de Barcelona",
+"url": "https://www.libertaddigital.com/sucesos/2026-12-14/nueve-vecinos-heridos-leves-en-el-incendio-de-un-edificio-de-veinte-plantas-de-la-plaza-de-tetuan-de-barcelona-7505078/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T06:01+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "L’homenatge amagat a Maragall als carrers de Barcelona",
+"url": "https://www.ara.cat/societat/barcelona/l-homenatge-amagat-maragall-als-carrers-barcelona_1_5941617.html",
+"fecha": "2026-12-14T06:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Les maragallades: ocurrències o genialitats?",
+"url": "https://www.ara.cat/politica/maragallades-ocurrencies-genialitats_1_5343963.html",
+"fecha": "2026-12-14T06:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Maragall i el president polonès",
+"url": "https://www.ara.cat/politica/maragall-president-polones_129_5941082.html",
+"fecha": "2026-12-14T06:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Els nous fàrmacs que frenen l’Alzheimer només estan disponibles en centres privats",
+"url": "https://www.ara.cat/societat/salut/nous-farmacs-frenen-l-alzheimer-nomes-disponibles-centres-privats_1_5937926.html",
+"fecha": "2026-12-14T06:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Espanya té la meitat d’empreses innovadores que la mitjana europea",
+"url": "https://www.ara.cat/economia/macroeconomia/espanya-meitat-d-empreses-innovadores-mitjana-europea_1_5940023.html",
+"fecha": "2026-12-14T06:00+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Andalucía impulsa las reclamaciones por código QR con Hoj@ al tiempo que mantiene las hojas en papel en los negocios",
+"url": "https://www.libertaddigital.com/andalucia/2026-12-14/np-andalucia-impulsa-las-reclamaciones-por-codigo-qr-con-hoj-mientras-mantiene-las-hojas-en-papel-en-los-negocios-7503934/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T06:00+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Precio de la gasolina hoy 14 de diciembre: localiza las gasolineras más baratas de Sevilla, Cádiz y otras ciudades de Andalucía",
+"url": "https://okdiario.com/andalucia/precio-gasolina-hoy-14-diciembre-localiza-gasolineras-mas-baratas-sevilla-cadiz-otras-ciudades-andalucia-21349589",
+"fecha": "2026-12-14T06:00+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La AEMET confirma otro día de ‘primavera’ en la Comunidad Valenciana: sol y subida de temperaturas",
+"url": "https://okdiario.com/comunidad-valenciana/aemet-confirma-otro-dia-primavera-comunidad-valenciana-sol-subida-temperaturas-21391125",
+"fecha": "2026-12-14T05:55+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Feijóo reprochará a Sánchez la política internacional en una reunión tensa a la que acude con escepticismo",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-14/feijoo-reprochara-a-sanchez-la-politica-internacional-en-una-reunion-tensa-a-la-que-acude-con-escepticismo-7504918/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T05:50+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "El TJUE hunde el intento de tres jueces de derechas del Constitucional de socavar la autoridad de su tribunal",
+"url": "https://www.infolibre.es/politica/tjue-hunde-tres-jueces-derechas-constitucional-socavar-autoridad-tribunal_1_2242190.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Prohibido hablar sobre las huelgas o el genocidio en Palestina: la censura en las aulas que aplica la derecha",
+"url": "https://www.infolibre.es/economia-y-sociedad/educacion/prohibido-hablar-huelgas-genocidio-palestina-censura-aulas-aplica-derecha_1_2242351.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La crisis de vivienda empuja al hacinamiento: de familias que viven en cuartos a bajos con decenas de personas",
+"url": "https://www.infolibre.es/economia-y-sociedad/crisis-vivienda-empuja-hacinamiento-familias-viven-cuartos-bajos-decenas-personas_1_2242384.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Los cardiólogos entierran el mito del consumo moderado de alcohol y recomiendan eliminarlo",
+"url": "https://www.infolibre.es/economia-y-sociedad/cardiologos-entierran-mito-consumo-moderado-alcohol-recomiendan-eliminarlo_1_2242395.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "El quién, el porqué y el para qué del 29N (I)",
+"url": "https://www.infolibre.es/opinion/ideas-propias/29n-i_129_2242217.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "¿Ha abandonado la izquierda al hombre heterosexual?",
+"url": "https://www.infolibre.es/opinion/columnas/torbellino-de-palabras/abandonado-izquierda-hombre-heterosexual_129_2242389.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Lo que el “viento” se lleVox",
+"url": "https://www.infolibre.es/opinion/plaza-publica/viento-llevox_129_2242321.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La neutralidad como coartada: la caza de brujas en los institutos de Madrid",
+"url": "https://www.infolibre.es/opinion/plaza-publica/neutralidad-coartada-caza-brujas-institutos-madrid_129_2242215.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Aumentan las llamadas a movilizarse el 19 de diciembre en Francia, pese a la censura en redes sociales",
+"url": "https://www.infolibre.es/mediapart/aumentan-llamadas-movilizarse-19-diciembre-francia-pese-censura-redes-sociales_1_2242399.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Ya hemos votado",
+"url": "https://www.infolibre.es/club-infolibre/librepensadores/hemos-votado_129_2242259.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Felipe González, un tamayazo porque yo lo valgo",
+"url": "https://www.infolibre.es/club-infolibre/librepensadores/felipe-gonzalez-tamayazo-valgo_129_2242265.html",
+"fecha": "2026-12-14T05:01+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Reencuentro total",
+"url": "https://www.lavanguardia.com/politica/20261214/11707485/reencuentro-total.html",
+"fecha": "2026-12-14T05:00+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
+"url": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+"fecha": "2026-12-14T05:00+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El ‘trasvase ideológico’ Madrid-Sevilla",
+"url": "https://www.lavanguardia.com/politica/20261214/11707475/trasvase-ideologico-madrid-sevilla.html",
+"fecha": "2026-12-14T05:00+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Europa como espacio seguro deseado",
+"url": "https://www.lavanguardia.com/politica/20261214/11707474/europa-espacio-seguro-deseado.html",
+"fecha": "2026-12-14T05:00+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "La Mesa de la Diputación Permanente se reúne para organizar la última sesión antes de la constitución de las Cortes",
+"url": "https://www.larazon.es/espana/mesa-diputacion-permanente-reune-organizar-ultima-sesion-antes-constitucion-cortes_202612146b1eb2919b69b52b4e3f9017.html",
+"fecha": "2026-12-14T05:00+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Los primeros cardenales del Pontificado",
+"url": "https://www.cope.es/actualidad/linea-editorial/audios/primeros-cardenales-pontificado-20261214_3493015.html",
+"fecha": "2026-12-14T04:55+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Un juez de Badajoz abre diligencias contra el socialista Gallardo por prevaricación por enchufar al amigo de David Sánchez",
+"url": "https://okdiario.com/espana/juez-badajoz-abre-diligencias-contra-socialista-gallardo-prevaricacion-enchufar-amigo-david-sanchez-21392495",
+"fecha": "2026-12-14T04:48+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Cake Minuesa destapa el mercado del voto en Melilla y los vecinos señalan al PSOE: «Cuando depositas el sobre, te dan 200 euros»",
+"url": "https://okdiario.com/espana/cake-minuesa-destapa-mercado-del-voto-melilla-vecinos-senalan-psoe-cuando-depositas-sobre-te-dan-200-euros-21392930",
+"fecha": "2026-12-14T04:46+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El Gobierno de Ayuso abre al uso público las nuevas zonas renovadas de la línea 7B tras invertir 3 millones",
+"url": "https://okdiario.com/madrid/gobierno-ayuso-abre-uso-publico-nuevas-zonas-renovadas-linea-7b-invertir-3-millones-21384538",
+"fecha": "2026-12-14T04:45+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Una edil del PP denuncia «acoso» del n.º 2 del PSOE en Granada tras lograr que se le investigue por corrupción",
+"url": "https://okdiario.com/espana/edil-del-pp-denuncia-acoso-del-n-o-2-del-psoe-granada-lograr-que-investigue-corrupcion-21384038",
+"fecha": "2026-12-14T04:45+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "El otro legado de Maragall: una fundación puntera contra un alzhéimer que borró su memoria",
+"url": "https://www.20minutos.es/cataluna/otro-legado-maragall-una-fundacion-puntera-contra-un-alzheimer-que-borro-su-memoria_7072927_0.html",
+"fecha": "2026-12-14T04:43+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Madrid reabre nuevas calles de San Fernando tras las obras de la Línea 7B de Metro",
+"url": "https://www.libertaddigital.com/madrid/2026-12-14/madrid-reabre-nuevas-calles-de-san-fernando-tras-las-obras-de-la-linea-7b-de-metro-7504542/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T04:39+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Los alcaldes del PSOE empujan para alejar la sustitución de Sánchez del 23-M",
+"url": "https://elpais.com/espana/2026-12-14/los-alcaldes-del-psoe-empujan-para-alejar-la-sustitucion-de-sanchez-del-23-m.html",
+"fecha": "2026-12-14T04:30+00:00"
+},
+{
+"medio": "El País",
+"titulo": "La amnistía encalla con nueve activistas tras finiquitar el perdón a la dirección política del ‘procés’",
+"url": "https://elpais.com/espana/catalunya/2026-12-14/la-amnistia-encalla-con-nueve-activistas-tras-finiquitar-el-perdon-a-la-direccion-politica-del-proces.html",
+"fecha": "2026-12-14T04:30+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Un 25% de los ‘centennials’ afirman que agredir a un político puede estar justificado",
+"url": "https://elpais.com/espana/2026-12-14/un-25-de-los-centennials-afirman-que-agredir-a-un-politico-puede-estar-justificado.html",
+"fecha": "2026-12-14T04:30+00:00"
+},
+{
 "medio": "The Objective",
 "titulo": "El retorno de lo objetivo",
 "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-14/retorno-objetivo-articulo-david-cerda/",
@@ -208,6 +1054,66 @@
 "titulo": "Claves del modelo hídrico de la Región de Murcia: ESAMUR, reutilización de agua y eficiencia con Inteligencia Artificial",
 "url": "https://www.20minutos.es/bc/modelo-hidrico-region-murcia-claves_7069905_5.html",
 "fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Mundial 2030 en Vigo: Caballero seduce a la FIFA sin el respaldo de la Xunta ni de la Diputación",
+"url": "https://www.elconfidencial.com/espana/galicia/2026-12-14/mundial-2030-en-vigo-caballero-seduce-a-la-fifa-sin-el-respaldo-de-la-xunta-ni-de-la-diputacion_4482476/",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Punto Ciego | Michael Reid: \"Los socios de la UE no echarán de menos a Sánchez. Ha aislado a España\"",
+"url": "https://www.elconfidencial.com/espana/2026-12-14/michael-reid-politica-exterior-sanchez_4482329/",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Mansouri vs. Hammouchi: la investigación sobre Ceuta aflora las guerras internas en la corte de Mohamed VI",
+"url": "https://www.elconfidencial.com/espana/2026-12-14/mansouri-vs-hammouchi-la-investigacion-sobre-ceuta-aflora-las-guerras-internas-en-la-corte-de-mohamed-vi_4482680/",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Madrid espera al cambio de Gobierno para la expulsión de 158 menas conflictivos sin tramitar con Sánchez",
+"url": "https://www.elconfidencial.com/espana/madrid/2026-12-14/madrid-cambio-de-gobierno-expulsion-menas-conflictivos_4481658/",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Huelva activa su gran proyecto de 300 millones para recuperar la ría",
+"url": "https://www.elconfidencial.com/espana/andalucia/2026-12-14/huelva-busca-cerca-de-200-millones-de-inversion-privada-para-conquistar-su-ria_4482526/",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "La vivienda nueva se dispara un 14,7% en Canarias y supera en 4,3 puntos la media nacional",
+"url": "https://www.libertaddigital.com/canarias/2026-12-14/la-vivienda-nueva-se-dispara-un-14-7-por-ciento-en-canarias-y-supera-en-4-3-puntos-la-media-nacional-7505075/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Los letales datos del jurado de Begoña Gómez: en 2023 se apropió del dominio, software y plataforma de la Complutense",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-14/los-letales-datos-del-jurado-de-begona-gomez-en-2023-se-apropio-del-dominio-software-y-plataforma-de-la-complutense-7504314/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "La vivienda resiste el encarecimiento de las hipotecas, aunque las compraventas empiezan a moderarse",
+"url": "https://www.20minutos.es/lainformacion/opinion/vivienda-resiste-encarecimiento-las-hipotecas-aunque-las-compraventas-empiezan-moderarse_7072327_3.html",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Los matemáticos se replantean su profesión ante la IA: \"Creíamos que no nos iba a ganar; la mayoría de nosotros estamos perdidos\"",
+"url": "https://www.20minutos.es/ciencia/los-matematicos-se-replantean-su-profesion-ante-ia-creiamos-que-no-nos-iba-ganar-mayoria-nosotros-estamos-perdidos_7070977_0.html",
+"fecha": "2026-12-14T04:00+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El juez Moreno acredita que el PSOE de Sánchez ha incumplido la Ley de financiación de partidos políticos",
+"url": "https://www.libertaddigital.com/espana/2026-12-14/el-juez-moreno-acredita-que-el-psoe-de-sanchez-ha-incumplido-la-ley-de-financiacion-de-partidos-politicos-7498468/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-14T03:47+00:00"
 },
 {
 "medio": "El Debate",
@@ -522,6 +1428,30 @@
 "fecha": "2026-12-14T00:59+00:00"
 },
 {
+"medio": "El Mundo",
+"titulo": "Factura de 61.000 euros y \"en plena Navidad\": la lucha vecinal contra el Gobierno para evitar el derribo 'in extremis' de casas en la playa",
+"url": "https://www.elmundo.es/comunidad-valenciana/2026/12/14/6b1e6b61fdddffce1d8b4596.html",
+"fecha": "2026-12-14T00:50+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Una cita tensa con Feijóo tras los \"días rarísimos\" de Sánchez en La Moncloa",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html",
+"fecha": "2026-12-14T00:36+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Financiación irregular del PSOE: el Tribunal de Cuentas entrega a la UCO el informe sobre las donaciones injustificadas de Ferraz",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html",
+"fecha": "2026-12-14T00:35+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Las familias, rehenes de una huelga educativa",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
+"fecha": "2026-12-14T00:35+00:00"
+},
+{
 "medio": "ABC",
 "titulo": "El ladrón de cartas Magic: cae al vender un mazo de 5.000 euros en una tienda de coleccionismo",
 "url": "https://www.abc.es/espana/madrid/ladron-cartas-magic-cae-vender-mazo-5000-20261214012658-nt.html",
@@ -615,6 +1545,12 @@
 "medio": "El Mundo",
 "titulo": "Un sector del PSOE quiere como portavoz en el Congreso a Armengol, que por ahora sólo se ha descartado como sucesora de Sánchez",
 "url": "https://www.elmundo.es/espana/2026/12/14/6b1e88f5fdddff36058b456f.html",
+"fecha": "2026-12-13T23:00+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Las contradicciones de los docentes marcan el final del juicio al British Council por presunto acoso a una alumna",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1ef8c9fdddff51138b4584.html",
 "fecha": "2026-12-13T23:00+00:00"
 },
 {
@@ -777,6 +1713,12 @@
 "medio": "El Debate",
 "titulo": "Muere Pasqual Maragall: de alcalde cosmopolita que logró unas Olimpiadas a rehén del independentismo",
 "url": "https://www.eldebate.com/espana/cataluna/20261213/pasqual-maragall-alcalde-cosmopolita-logro-olimpiadas-rehen-independentismo_491053.html",
+"fecha": "2026-12-13T21:53+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
+"url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
 "fecha": "2026-12-13T21:53+00:00"
 },
 {
@@ -1210,6 +2152,42 @@
 "titulo": "'La Marató' de TV3 recauda casi cuatro millones de euros para investigar las enfermedades neurodegenerativas y neuromusculares",
 "url": "https://www.abc.es/espana/cataluna/marato-tv3-recauda-cuatro-millones-euros-investigar-20261213192712-nt.html",
 "fecha": "2026-12-13T18:27+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Sánchez y Feijóo, un reencuentro para negociar el relevo en La Moncloa bajo la sombra del pacto PP-Vox",
+"url": "https://www.infolibre.es/politica/sanchez-feijoo-reencuentro-negociar-relevo-moncloa-sombra-pacto-pp-vox_1_2242314.html",
+"fecha": "2026-12-13T18:20+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "El 'caso Montoro' trata de despejar la incógnita sobre quién debe investigarlo",
+"url": "https://www.infolibre.es/politica/caso-montoro-trata-despejar-incognita-debe-investigarlo_1_2242362.html",
+"fecha": "2026-12-13T18:20+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Señales del retroceso autoritario que ya traen la derecha y la extrema derecha antes de gobernar",
+"url": "https://www.infolibre.es/politica/senales-retroceso-autoritario-traen-derecha-extrema-derecha-gobernar_1_2242411.html",
+"fecha": "2026-12-13T18:20+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "El cine español disfruta de un 2026 de récord a pesar de los ataques de la ultraderecha",
+"url": "https://www.infolibre.es/cultura/cine/cine-espanol-disfruta-2026-record-pesar-ataques-ultraderecha_1_2242310.html",
+"fecha": "2026-12-13T18:20+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "En la victoria, generosidad y en la derrota, inteligencia",
+"url": "https://www.infolibre.es/opinion/columnas/en-transicion/victoria-generosidad-derrota-inteligencia_129_2242367.html",
+"fecha": "2026-12-13T18:20+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "El problema del hardware",
+"url": "https://www.infolibre.es/opinion/columnas/oficio-de-impostores/problema-hardware_129_2242393.html",
+"fecha": "2026-12-13T18:20+00:00"
 },
 {
 "medio": "El Debate",
@@ -168388,65 +169366,5 @@
 "titulo": "EH Bildu se impondría con claridad el 29-N en el País Vasco y el PNV podría quedarse sin grupo propio",
 "url": "https://www.lavanguardia.com/local/paisvasco/20261030/11671955/eh-bildu-impondria-claridad-29-n-pais-vasco-pnv-perderia-dos-escanos.html",
 "fecha": "2026-10-30T10:06+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Govern y Comuns no logran pactar la ley contra la compra especulativa de vivienda y la enmendarán por separado",
-"url": "https://www.lavanguardia.com/politica/20261030/11671860/govern-comuns-logran-pactar-ley-compra-especulativa-vivienda-enmendaran-separado.html",
-"fecha": "2026-10-30T08:29+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "L'estratègia de Vox per treure rendiment de les víctimes de les tragèdies",
-"url": "https://www.ara.cat/politica/eleccions-generals/l-estrategia-vox-treure-rendiment-victimes-tragedies_1_5894139.html",
-"fecha": "2026-10-30T06:00+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Un canvi senzill que podria revolucionar el recompte de la nit electoral",
-"url": "https://www.ara.cat/politica/canvi-senzill-revolucionar-recompte-nit-electoral_129_5892204.html",
-"fecha": "2026-10-30T06:00+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Preocupació dels liberals de l’Eurocambra per la denúncia d’assetjament contra Comín",
-"url": "https://www.ara.cat/politica/preocupacio-dels-liberals-l-eurocambra-denuncia-d-assetjament-comin_1_5880882.html",
-"fecha": "2026-10-30T06:00+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Aliança Catalana avorta una rebel·lió interna amb expedients d'expulsió",
-"url": "https://www.ara.cat/politica/alianca-catalana-avorta-rebel-lio-interna-expedients-d-expulsio_1_5892938.html",
-"fecha": "2026-10-30T06:00+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "Los traumas de la Historia no se cubren con alfombras",
-"url": "https://www.infolibre.es/la-memoria-que-somos/la-democracia-ilustrada/traumas-historia-no-cubren-alfombras_1_2237917.html",
-"fecha": "2026-10-30T05:00+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Sánchez sostiene por ahora a Puente pese a la presión para que dimita",
-"url": "https://www.lavanguardia.com/politica/20261030/11671445/sanchez-sostiene-puente-pese-presion-dimita.html",
-"fecha": "2026-10-30T05:00+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El baile de sillas en Transportes, Renfe y Adif",
-"url": "https://www.lavanguardia.com/politica/20261030/11671444/baile-sillas-transportes-renfe-adif.html",
-"fecha": "2026-10-30T05:00+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Las claves del cóctel que desató la violencia en Bilbao y amenaza con repetirse",
-"url": "https://www.lavanguardia.com/local/paisvasco/20261030/11671376/claves-coctel-desato-violencia-bilbao-amenaza-repetirse.html",
-"fecha": "2026-10-30T05:00+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Paterna sorprende a promotores y se lleva en subasta un suelo de 15.000 m2 para hacer VPP",
-"url": "https://www.lavanguardia.com/local/valencia/20261030/11671024/paterna-sorprende-promotores-lleva-subasta-suelo-15-000-m2-vpp.html",
-"fecha": "2026-10-30T04:30+00:00"
 }
 ]

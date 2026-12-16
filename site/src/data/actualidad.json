@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-16T01:01+00:00",
+"actualizado": "2026-12-16T02:40+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 68,
@@ -35,8 +35,8 @@
 "kitchen",
 "diaz",
 "audiencia",
-"carcel",
 "condena",
+"carcel",
 "exministro",
 "nacional"
 ],
@@ -139,9 +139,9 @@
 "hasta": "2026-12-15T13:42+00:00",
 "temas": [],
 "comunes": [
-"zapatero",
-"joyas",
 "juez",
+"joyas",
+"zapatero",
 "peritos",
 "calama"
 ],
@@ -225,8 +225,8 @@
 "comunes": [
 "costas",
 "supremo",
-"ortiz",
 "garcia",
+"ortiz",
 "euros",
 "000",
 "pagar",
@@ -307,9 +307,9 @@
 "hasta": "2026-12-15T12:38+00:00",
 "temas": [],
 "comunes": [
+"minanco",
 "concejal",
 "operacion",
-"minanco",
 "sito",
 "detenido",
 "ribeira",
@@ -381,9 +381,9 @@
 "justicia"
 ],
 "comunes": [
+"supremo",
 "melilla",
 "vox",
-"supremo",
 "resultados",
 "recurre",
 "pide",
@@ -454,11 +454,11 @@
 "territorio"
 ],
 "comunes": [
-"negociador",
 "sanchez",
+"negociador",
+"feijoo",
 "equipo",
 "traspaso",
-"feijoo",
 "poderes",
 "pedira"
 ],
@@ -521,8 +521,8 @@
 "territorio"
 ],
 "comunes": [
-"maragall",
 "pasqual",
+"maragall",
 "muere",
 "expresidente",
 "barcelona",
@@ -587,14 +587,14 @@
 "defensa"
 ],
 "comunes": [
+"espanolas",
 "riesgo",
 "delcy",
-"espanolas",
-"inversiones",
 "feijoo",
-"venezuela",
+"inversiones",
 "ponga",
-"amenaza"
+"venezuela",
+"rodriguez"
 ],
 "titulares": [
 {
@@ -656,8 +656,8 @@
 "justicia"
 ],
 "comunes": [
-"ley",
 "nacido",
+"ley",
 "constitucional",
 "concebido",
 "ayuso",
@@ -714,14 +714,14 @@
 "hasta": "2026-12-15T19:35+00:00",
 "temas": [],
 "comunes": [
-"vox",
 "decide",
 "gobierno",
 "politicas",
+"vox",
 "europeo",
 "estaremos",
 "feijoo",
-"popular"
+"partido"
 ],
 "titulares": [
 {
@@ -779,13 +779,13 @@
 ],
 "comunes": [
 "directo",
-"hora",
 "ultima",
+"hora",
 "sanchez",
 "feijoo",
 "politica",
 "reunion",
-"traspaso"
+"poderes"
 ],
 "titulares": [
 {
@@ -832,14 +832,14 @@
 "hasta": "2026-12-15T14:22+00:00",
 "temas": [],
 "comunes": [
-"sevilla",
-"madrid",
 "linea",
+"madrid",
+"sevilla",
 "jueves",
-"velocidad",
 "alta",
+"velocidad",
 "adif",
-"urda"
+"accidente"
 ],
 "titulares": [
 {
@@ -887,9 +887,9 @@
 "temas": [],
 "comunes": [
 "leon",
-"castilla",
 "ayudas",
 "gobierno",
+"castilla",
 "cine",
 "impugnadas",
 "suspende",
@@ -942,11 +942,11 @@
 "impuestos"
 ],
 "comunes": [
-"pide",
-"moreno",
-"jose",
 "luis",
+"pide",
 "fiscalia",
+"jose",
+"moreno",
 "carcel",
 "multa",
 "millones"
@@ -998,12 +998,12 @@
 "defensa"
 ],
 "comunes": [
+"autonomicos",
 "presidentes",
 "sueldo",
-"autonomicos",
+"ocho",
 "2027",
 "subirse",
-"ocho",
 "preven",
 "menos"
 ],
@@ -1049,13 +1049,13 @@
 "educacion"
 ],
 "comunes": [
-"firma",
 "ayuso",
+"firma",
 "ingles",
-"profesores",
-"corte",
 "detenidos",
 "libros",
+"profesores",
+"corte",
 "goya"
 ],
 "titulares": [
@@ -1102,8 +1102,8 @@
 "pidio",
 "discrecion",
 "mayor",
-"familia",
 "partido",
+"familia",
 "caso"
 ],
 "titulares": [
@@ -1156,7 +1156,7 @@
 "testigo",
 "unidades",
 "dirigio",
-"declare"
+"jefe"
 ],
 "titulares": [
 {
@@ -1199,12 +1199,12 @@
 "comunes": [
 "adamuz",
 "iryo",
-"tren",
 "coches",
 "adif",
 "lunes",
+"tren",
 "inspeccion",
-"siniestrados"
+"preve"
 ],
 "titulares": [
 {
@@ -1249,9 +1249,9 @@
 ],
 "comunes": [
 "anticorrupcion",
+"malversacion",
 "zapatero",
 "joyas",
-"malversacion",
 "regalo",
 "insiste",
 "personal",
@@ -1296,13 +1296,13 @@
 "hasta": "2026-12-15T17:11+00:00",
 "temas": [],
 "comunes": [
-"gonzalez",
 "felipe",
 "nunca",
-"psoe",
+"gonzalez",
+"militancia",
 "partido",
 "suspendera",
-"militancia",
+"psoe",
 "desafia"
 ],
 "titulares": [
@@ -1344,14 +1344,14 @@
 "hasta": "2026-12-15T19:46+00:00",
 "temas": [],
 "comunes": [
-"maragall",
 "generalitat",
-"palau",
-"sera",
+"maragall",
 "pasqual",
+"sera",
+"palau",
 "capilla",
-"miercoles",
-"ardiente"
+"ardiente",
+"miercoles"
 ],
 "titulares": [
 {
@@ -1396,12 +1396,12 @@
 "comunes": [
 "condena",
 "lawfare",
-"partido",
 "somos",
-"fernandez",
+"partido",
 "diaz",
+"fernandez",
 "justicia",
-"respeta"
+"accion"
 ],
 "titulares": [
 {
@@ -1442,14 +1442,14 @@
 "hasta": "2026-12-14T08:48+00:00",
 "temas": [],
 "comunes": [
-"senadora",
 "landaluce",
-"discrecion",
-"silencio",
+"senadora",
+"perez",
 "rompe",
+"discrecion",
 "carmen",
-"pedi",
-"perez"
+"silencio",
+"pedi"
 ],
 "titulares": [
 {
@@ -1486,13 +1486,13 @@
 "territorio"
 ],
 "comunes": [
+"desconfianza",
 "sanchez",
 "moncloa",
 "feijoo",
-"desconfianza",
-"traspaso",
-"poderes",
 "reunen",
+"poderes",
+"traspaso",
 "clima"
 ],
 "titulares": [
@@ -1530,9 +1530,9 @@
 "territorio"
 ],
 "comunes": [
+"luto",
 "decreta",
 "muerte",
-"luto",
 "maragall",
 "pasqual",
 "cataluna"
@@ -1572,14 +1572,14 @@
 "justicia"
 ],
 "comunes": [
+"gallardo",
 "sanchez",
 "amigo",
-"gallardo",
-"abre",
 "badajoz",
 "david",
 "diligencias",
-"contratar"
+"abre",
+"diputacion"
 ],
 "titulares": [
 {
@@ -1617,14 +1617,14 @@
 "territorio"
 ],
 "comunes": [
+"rey",
+"nuevos",
 "independencia",
 "fiscales",
-"nuevos",
-"rey",
-"sentido",
-"defender",
+"deber",
 "legalidad",
-"anima"
+"anima",
+"ejercer"
 ],
 "titulares": [
 {
@@ -1659,14 +1659,14 @@
 "hasta": "2026-12-14T18:46+00:00",
 "temas": [],
 "comunes": [
-"gonzalez",
-"javier",
 "ferrari",
-"rtve",
+"javier",
+"gonzalez",
 "muere",
-"onda",
+"rtve",
 "general",
-"cero"
+"cero",
+"onda"
 ],
 "titulares": [
 {
@@ -1702,8 +1702,8 @@
 "temas": [],
 "comunes": [
 "pasqual",
-"president",
-"gracias"
+"gracias",
+"president"
 ],
 "titulares": [
 {
@@ -1740,14 +1740,14 @@
 "energia"
 ],
 "comunes": [
+"local",
+"positivo",
 "policia",
 "badajoz",
-"positivo",
-"local",
 "drogas",
-"coche",
+"accidente",
 "jefe",
-"oficial"
+"coche"
 ],
 "titulares": [
 {
@@ -1784,12 +1784,12 @@
 "defensa"
 ],
 "comunes": [
-"venezuela",
 "indultos",
 "paso",
-"buena",
+"venezuela",
+"direccion",
 "feijoo",
-"direccion"
+"buena"
 ],
 "titulares": [
 {
@@ -1824,10 +1824,10 @@
 "hasta": "2026-12-15T11:49+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
-"ortiz",
 "indultar",
+"sanchez",
 "garcia",
+"ortiz",
 "feijoo"
 ],
 "titulares": [
@@ -1863,12 +1863,12 @@
 "hasta": "2026-12-15T12:34+00:00",
 "temas": [],
 "comunes": [
-"andic",
 "reconstruyen",
+"andic",
 "caida",
 "mossos",
-"jonathan",
 "presencia",
+"jonathan",
 "drones",
 "montserrat"
 ],
@@ -1905,12 +1905,12 @@
 "hasta": "2026-12-15T19:23+00:00",
 "temas": [],
 "comunes": [
-"negra",
-"bola",
-"goya",
 "arrasa",
-"iguala",
+"goya",
+"bola",
+"negra",
 "record",
+"iguala",
 "nominaciones",
 "2027"
 ],
@@ -1947,12 +1947,12 @@
 "hasta": "2026-12-13T09:50+00:00",
 "temas": [],
 "comunes": [
-"policia",
 "supremo",
-"madrid",
-"barcelona",
-"cobre",
 "avala",
+"barcelona",
+"madrid",
+"cobre",
+"policia",
 "complemento",
 "especifico"
 ],
@@ -1986,11 +1986,11 @@
 ],
 "comunes": [
 "alicante",
-"policia",
 "desmantela",
+"policia",
 "empadronamientos",
-"vendia",
-"red"
+"red",
+"vendia"
 ],
 "titulares": [
 {
@@ -2019,14 +2019,14 @@
 "hasta": "2026-12-13T11:19+00:00",
 "temas": [],
 "comunes": [
+"pnv",
+"formen",
+"partido",
+"grupo",
 "clavijo",
 "congreso",
-"partido",
-"formen",
-"grupo",
-"pnv",
 "pondra",
-"obstaculos"
+"lazos"
 ],
 "titulares": [
 {
@@ -2055,12 +2055,12 @@
 "hasta": "2026-12-13T17:26+00:00",
 "temas": [],
 "comunes": [
-"toledo",
-"muere",
 "persona",
-"vehiculo",
-"atrapada",
+"muere",
+"toledo",
 "incendiado",
+"atrapada",
+"vehiculo",
 "coche"
 ],
 "titulares": [
@@ -2090,14 +2090,14 @@
 "hasta": "2026-12-13T20:24+00:00",
 "temas": [],
 "comunes": [
-"pedrosa",
-"juan",
 "luis",
-"pontevedra",
 "alcalde",
+"pontevedra",
+"juan",
+"pedrosa",
 "muere",
-"1999",
-"1995"
+"1995",
+"1999"
 ],
 "titulares": [
 {
@@ -2121,5 +2121,5 @@
 ]
 }
 ],
-"recogidas": 1982
+"recogidas": 1977
 }

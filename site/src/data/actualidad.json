@@ -1,16 +1,16 @@
 {
-"actualizado": "2026-12-16T06:39+00:00",
+"actualizado": "2026-12-16T09:15+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 68,
 "COPE": 117,
-"El Confidencial": 13,
+"El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 30,
 "El Mundo": 53,
 "El País": 19,
 "Europa Press": 10,
-"infoLibre": 48,
+"infoLibre": 49,
 "La Vanguardia": 100,
 "Libertad Digital": 77,
 "OKdiario": 50,
@@ -139,9 +139,9 @@
 "hasta": "2026-12-15T13:42+00:00",
 "temas": [],
 "comunes": [
-"joyas",
 "juez",
 "zapatero",
+"joyas",
 "peritos",
 "calama"
 ],
@@ -229,8 +229,8 @@
 "ortiz",
 "euros",
 "000",
-"pagar",
-"debe"
+"debe",
+"pagar"
 ],
 "titulares": [
 {
@@ -381,13 +381,13 @@
 "justicia"
 ],
 "comunes": [
-"supremo",
 "melilla",
+"supremo",
 "vox",
 "resultados",
 "recurre",
-"pide",
-"elecciones"
+"elecciones",
+"pide"
 ],
 "titulares": [
 {
@@ -455,10 +455,10 @@
 ],
 "comunes": [
 "traspaso",
-"negociador",
 "equipo",
 "sanchez",
 "feijoo",
+"negociador",
 "poderes",
 "pedira"
 ],
@@ -523,12 +523,12 @@
 "comunes": [
 "inversiones",
 "espanolas",
-"delcy",
-"riesgo",
 "feijoo",
-"ponga",
+"riesgo",
+"delcy",
 "venezuela",
-"rodriguez"
+"ponga",
+"amenaza"
 ],
 "titulares": [
 {
@@ -589,8 +589,8 @@
 "territorio"
 ],
 "comunes": [
-"pasqual",
 "maragall",
+"pasqual",
 "muere",
 "expresidente",
 "barcelona",
@@ -653,14 +653,14 @@
 "hasta": "2026-12-15T19:35+00:00",
 "temas": [],
 "comunes": [
-"decide",
 "gobierno",
 "politicas",
+"decide",
 "vox",
 "europeo",
 "estaremos",
 "feijoo",
-"partido"
+"popular"
 ],
 "titulares": [
 {
@@ -716,10 +716,10 @@
 "justicia"
 ],
 "comunes": [
-"ley",
 "nacido",
-"concebido",
+"ley",
 "constitucional",
+"concebido",
 "ayuso",
 "suspende"
 ],
@@ -770,126 +770,14 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-14T07:22+00:00",
-"hasta": "2026-12-15T09:55+00:00",
-"temas": [
-"impuestos",
-"territorio",
-"justicia"
-],
-"comunes": [
-"hora",
-"ultima",
-"directo",
-"sanchez",
-"feijoo",
-"politica",
-"traspaso",
-"reunion"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Reunión entre Pedro Sánchez y Feijóo en Moncloa, en directo: última hora del traspaso de poderes hoy",
-"url": "https://www.abc.es/espana/reunion-pedro-sanchez-feijoo-moncloa-directo-ultima-20261214084229-di.html",
-"fecha": "2026-12-14T08:12+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Última hora política, en directo | El PP critica el \"silencio\" y la \"no respuesta\" de Sánchez tras preguntarle Feijóo si va a indultar al exfiscal general",
-"url": "https://www.elespanol.com/espana/politica/20261215/ultima-hora-politica-directo-pp-critica-silencio-no-respuesta-sanchez-preguntarle-feijoo-va-indultar-exfiscal-general/1003744494730_10.html",
-"fecha": "2026-12-15T07:01+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Última hora sobre la actualidad política, en directo",
-"url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13733867.html",
-"fecha": "2026-12-14T07:22+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Última hora política, en directo: reunión entre Sánchez y Feijóo en Moncloa para el traspaso de poderes",
-"url": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-reunion-sanchez-feijoo-moncloa-traspaso-poderes-20261214082559.html",
-"fecha": "2026-12-14T07:25+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Traspaso de poderes PP-PSOE, en directo: Reunión de Sánchez y Feijóo en Moncloa, reacciones y última hora",
-"url": "https://www.larazon.es/espana/traspaso-poderes-pppsoe-directo-reunion-sanchez-feijoo-moncloa-reacciones-ultima-hora_202612146b1f8e71086add055feaefce.html",
-"fecha": "2026-12-14T08:55+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Última hora de la actualidad política, en directo hoy: reunión entre Feijóo y Sánchez para el traspaso de poderes y negociaciones del PP y Vox para formar Gobierno",
-"url": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-reunion-feijoo-sanchez-traspaso-poderes-negociaciones-del-pp-vox-formar-gobierno-21393705",
-"fecha": "2026-12-14T08:20+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-15T08:55+00:00",
-"hasta": "2026-12-15T14:22+00:00",
-"temas": [],
-"comunes": [
-"linea",
-"sevilla",
-"madrid",
-"jueves",
-"velocidad",
-"alta",
-"adif",
-"urda"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Adif confirma que este jueves se restablece la circulación en la línea de alta velocidad Madrid-Sevilla tras el accidente de Urda",
-"url": "https://www.20minutos.es/nacional/adif-confirma-que-este-jueves-se-restablece-circulacion-linea-alta-velocidad-madrid-sevilla-tras-accidente-urda_7073547_0.html",
-"fecha": "2026-12-15T08:55+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Adif confirma que la línea de alta velocidad Madrid-Sevilla volverá a operar este jueves",
-"url": "https://www.cope.es/actualidad/espana/noticias/adif-confirma-linea-alta-velocidad-madrid-sevilla-volvera-operar-jueves-20261215_3493931.html",
-"fecha": "2026-12-15T09:53+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "La línea de alta velocidad Madrid-Sevilla reabre el jueves 17, tras el accidente de Urda",
-"url": "https://www.infolibre.es/politica/linea-alta-velocidad-madrid-sevilla-reabre-jueves-17-accidente-urda_1_2242785.html",
-"fecha": "2026-12-15T09:33+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Adif reabrirá este jueves 17 de diciembre la línea de alta velocidad Madrid-Sevilla",
-"url": "https://www.libertaddigital.com/espana/2026-12-15/adif-reabrira-este-jueves-17-de-diciembre-la-linea-de-alta-velocidad-madrid-sevilla-7505638/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-15T09:16+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La línea Madrid-Sevilla reabrirá este jueves 48 días después del accidente de Urda",
-"url": "https://okdiario.com/espana/linea-madrid-sevilla-reabrira-este-jueves-48-dias-despues-del-accidente-urda-21402813",
-"fecha": "2026-12-15T09:17+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "ADIF reabrirá la línea de alta velocidad entre Madrid y Sevilla el 17 de diciembre",
-"url": "https://theobjective.com/economia/transporte/2026-12-15/adif-alta-velocidad-diciembre/",
-"fecha": "2026-12-15T09:01+00:00"
-}
-]
-},
-{
-"medios": 6,
 "desde": "2026-12-15T08:57+00:00",
 "hasta": "2026-12-15T17:23+00:00",
 "temas": [],
 "comunes": [
 "gobierno",
+"leon",
 "castilla",
 "cine",
-"leon",
 "ayudas",
 "impugnadas",
 "suspende",
@@ -942,11 +830,11 @@
 "impuestos"
 ],
 "comunes": [
-"luis",
-"moreno",
-"pide",
-"jose",
 "fiscalia",
+"luis",
+"pide",
+"moreno",
+"jose",
 "carcel",
 "millones",
 "multa"
@@ -991,6 +879,118 @@
 ]
 },
 {
+"medios": 6,
+"desde": "2026-12-15T08:55+00:00",
+"hasta": "2026-12-16T04:45+00:00",
+"temas": [],
+"comunes": [
+"linea",
+"sevilla",
+"madrid",
+"velocidad",
+"jueves",
+"alta",
+"adif",
+"accidente"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Adif confirma que este jueves se restablece la circulación en la línea de alta velocidad Madrid-Sevilla tras el accidente de Urda",
+"url": "https://www.20minutos.es/nacional/adif-confirma-que-este-jueves-se-restablece-circulacion-linea-alta-velocidad-madrid-sevilla-tras-accidente-urda_7073547_0.html",
+"fecha": "2026-12-15T08:55+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Adif confirma que la línea de alta velocidad Madrid-Sevilla volverá a operar este jueves",
+"url": "https://www.cope.es/actualidad/espana/noticias/adif-confirma-linea-alta-velocidad-madrid-sevilla-volvera-operar-jueves-20261215_3493931.html",
+"fecha": "2026-12-15T09:53+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La línea de alta velocidad Madrid-Sevilla reabre el jueves 17, tras el accidente de Urda",
+"url": "https://www.infolibre.es/politica/linea-alta-velocidad-madrid-sevilla-reabre-jueves-17-accidente-urda_1_2242785.html",
+"fecha": "2026-12-15T09:33+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Adif reabrirá este jueves 17 de diciembre la línea de alta velocidad Madrid-Sevilla",
+"url": "https://www.libertaddigital.com/espana/2026-12-15/adif-reabrira-este-jueves-17-de-diciembre-la-linea-de-alta-velocidad-madrid-sevilla-7505638/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-15T09:16+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La línea Madrid-Sevilla reabrirá este jueves 48 días después del accidente de Urda",
+"url": "https://okdiario.com/espana/linea-madrid-sevilla-reabrira-este-jueves-48-dias-despues-del-accidente-urda-21402813",
+"fecha": "2026-12-15T09:17+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "ADIF reabrirá la línea de alta velocidad entre Madrid y Sevilla el 17 de diciembre",
+"url": "https://theobjective.com/economia/transporte/2026-12-15/adif-alta-velocidad-diciembre/",
+"fecha": "2026-12-15T09:01+00:00"
+}
+]
+},
+{
+"medios": 6,
+"desde": "2026-12-14T07:22+00:00",
+"hasta": "2026-12-16T09:00+00:00",
+"temas": [
+"impuestos",
+"territorio",
+"justicia"
+],
+"comunes": [
+"ultima",
+"directo",
+"hora",
+"sanchez",
+"feijoo",
+"politica",
+"traspaso",
+"reunion"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Reunión entre Pedro Sánchez y Feijóo en Moncloa, en directo: última hora del traspaso de poderes hoy",
+"url": "https://www.abc.es/espana/reunion-pedro-sanchez-feijoo-moncloa-directo-ultima-20261214084229-di.html",
+"fecha": "2026-12-14T08:12+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Última hora política, en directo | El PP critica el \"silencio\" y la \"no respuesta\" de Sánchez tras preguntarle Feijóo si va a indultar al exfiscal general",
+"url": "https://www.elespanol.com/espana/politica/20261215/ultima-hora-politica-directo-pp-critica-silencio-no-respuesta-sanchez-preguntarle-feijoo-va-indultar-exfiscal-general/1003744494730_10.html",
+"fecha": "2026-12-15T07:01+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Última hora sobre la actualidad política, en directo",
+"url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13733867.html",
+"fecha": "2026-12-14T07:22+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Última hora política, en directo: reunión entre Sánchez y Feijóo en Moncloa para el traspaso de poderes",
+"url": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-reunion-sanchez-feijoo-moncloa-traspaso-poderes-20261214082559.html",
+"fecha": "2026-12-14T07:25+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Traspaso de poderes PP-PSOE, en directo: Reunión de Sánchez y Feijóo en Moncloa, reacciones y última hora",
+"url": "https://www.larazon.es/espana/traspaso-poderes-pppsoe-directo-reunion-sanchez-feijoo-moncloa-reacciones-ultima-hora_202612146b1f8e71086add055feaefce.html",
+"fecha": "2026-12-14T08:55+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Última hora de la actualidad política, en directo hoy: reunión entre Feijóo y Sánchez para el traspaso de poderes y negociaciones del PP y Vox para formar Gobierno",
+"url": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-reunion-feijoo-sanchez-traspaso-poderes-negociaciones-del-pp-vox-formar-gobierno-21393705",
+"fecha": "2026-12-14T08:20+00:00"
+}
+]
+},
+{
 "medios": 5,
 "desde": "2026-12-13T09:39+00:00",
 "hasta": "2026-12-13T11:09+00:00",
@@ -999,8 +999,8 @@
 ],
 "comunes": [
 "sueldo",
-"presidentes",
 "autonomicos",
+"presidentes",
 "ocho",
 "subirse",
 "2027",
@@ -1052,10 +1052,10 @@
 "ayuso",
 "firma",
 "ingles",
-"profesores",
-"libros",
-"corte",
 "detenidos",
+"libros",
+"profesores",
+"corte",
 "goya"
 ],
 "titulares": [
@@ -1097,8 +1097,8 @@
 "hasta": "2026-12-14T12:15+00:00",
 "temas": [],
 "comunes": [
-"landaluce",
 "senadora",
+"landaluce",
 "pidio",
 "discrecion",
 "mayor",
@@ -1148,8 +1148,8 @@
 "iryo",
 "adamuz",
 "lunes",
-"tren",
 "coches",
+"tren",
 "adif",
 "inspeccion",
 "preve"
@@ -1196,10 +1196,10 @@
 "justicia"
 ],
 "comunes": [
-"joyas",
 "malversacion",
-"anticorrupcion",
 "zapatero",
+"anticorrupcion",
+"joyas",
 "insiste",
 "regalo",
 "personal",
@@ -1244,11 +1244,11 @@
 "hasta": "2026-12-15T17:11+00:00",
 "temas": [],
 "comunes": [
-"nunca",
-"felipe",
 "gonzalez",
-"militancia",
+"felipe",
+"nunca",
 "suspendera",
+"militancia",
 "partido",
 "psoe",
 "desafia"
@@ -1292,14 +1292,14 @@
 "hasta": "2026-12-15T19:46+00:00",
 "temas": [],
 "comunes": [
-"generalitat",
 "maragall",
+"generalitat",
+"sera",
 "pasqual",
 "palau",
-"sera",
-"miercoles",
 "ardiente",
-"capilla"
+"capilla",
+"miercoles"
 ],
 "titulares": [
 {
@@ -1335,19 +1335,69 @@
 ]
 },
 {
+"medios": 5,
+"desde": "2026-12-16T08:45+00:00",
+"hasta": "2026-12-16T09:14+00:00",
+"temas": [
+"impuestos"
+],
+"comunes": [
+"europea",
+"fiscalia",
+"pide",
+"inmunidad",
+"buxade",
+"eurocamara",
+"levantar",
+"investigado"
+],
+"titulares": [
+{
+"medio": "El Confidencial",
+"titulo": "La Fiscalía Europea pide retirar inmunidad de Buxadé (Vox) por contratos de asistentes",
+"url": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
+"fecha": "2026-12-16T09:14+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Fiscalía Europea pide al Parlamento que suspenda la inmunidad de Buxadé para abrir una investigación",
+"url": "https://www.eldebate.com/espana/20261216/fiscalia-europea-pide-parlamento-suspenda-inmunidad-buxade-abrir-investigacion_492203.html",
+"fecha": "2026-12-16T09:03+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Jorge Buxadé, jefe de la delegación de Vox, para ser investigado",
+"url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+"fecha": "2026-12-16T09:00+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
+"url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
+"fecha": "2026-12-16T09:05+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
+"url": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
+"fecha": "2026-12-16T08:45+00:00"
+}
+]
+},
+{
 "medios": 4,
 "desde": "2026-12-13T16:23+00:00",
 "hasta": "2026-12-14T08:48+00:00",
 "temas": [],
 "comunes": [
-"landaluce",
 "senadora",
-"rompe",
+"landaluce",
 "perez",
 "pedi",
-"carmen",
+"rompe",
 "silencio",
-"discrecion"
+"discrecion",
+"carmen"
 ],
 "titulares": [
 {
@@ -1384,10 +1434,10 @@
 "territorio"
 ],
 "comunes": [
-"desconfianza",
 "sanchez",
-"moncloa",
 "feijoo",
+"moncloa",
+"desconfianza",
 "traspaso",
 "reunen",
 "poderes",
@@ -1429,8 +1479,8 @@
 ],
 "comunes": [
 "luto",
-"decreta",
 "muerte",
+"decreta",
 "maragall",
 "pasqual",
 "cataluna"
@@ -1471,13 +1521,13 @@
 ],
 "comunes": [
 "amigo",
-"gallardo",
 "sanchez",
-"badajoz",
+"gallardo",
 "abre",
-"diligencias",
+"badajoz",
 "david",
-"contratar"
+"diligencias",
+"nuevas"
 ],
 "titulares": [
 {
@@ -1516,13 +1566,13 @@
 ],
 "comunes": [
 "rey",
+"nuevos",
 "fiscales",
 "independencia",
-"nuevos",
 "sentido",
-"ejercer",
+"anima",
 "deber",
-"defender"
+"ejercer"
 ],
 "titulares": [
 {
@@ -1562,9 +1612,9 @@
 "ferrari",
 "muere",
 "rtve",
+"general",
 "cero",
-"onda",
-"general"
+"onda"
 ],
 "titulares": [
 {
@@ -1599,8 +1649,8 @@
 "hasta": "2026-12-15T09:51+00:00",
 "temas": [],
 "comunes": [
-"pasqual",
 "president",
+"pasqual",
 "gracias"
 ],
 "titulares": [
@@ -1638,13 +1688,13 @@
 "energia"
 ],
 "comunes": [
-"badajoz",
-"positivo",
-"local",
-"drogas",
 "policia",
-"coche",
+"local",
+"positivo",
+"drogas",
+"badajoz",
 "oficial",
+"accidente",
 "jefe"
 ],
 "titulares": [
@@ -1682,12 +1732,12 @@
 "defensa"
 ],
 "comunes": [
-"buena",
-"paso",
 "direccion",
-"indultos",
 "venezuela",
-"feijoo"
+"paso",
+"feijoo",
+"indultos",
+"buena"
 ],
 "titulares": [
 {
@@ -1718,40 +1768,44 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-14T19:58+00:00",
-"hasta": "2026-12-15T11:49+00:00",
-"temas": [],
+"desde": "2026-12-14T12:30+00:00",
+"hasta": "2026-12-15T10:53+00:00",
+"temas": [
+"territorio"
+],
 "comunes": [
-"garcia",
-"ortiz",
-"indultar",
+"traspaso",
+"feijoo",
+"poderes",
+"incluye",
+"vox",
 "sanchez",
-"feijoo"
+"abascal"
 ],
 "titulares": [
 {
 "medio": "20minutos",
-"titulo": "El Gobierno no descarta indultar a García Ortiz la semana que viene pese a la oposición expresa de Feijóo en su reunión con Sánchez",
-"url": "https://www.20minutos.es/nacional/gobierno-no-descarta-indultar-garcia-ortiz-semana-que-viene-pese-oposicion-expresa-feijoo-su-reunion-con-sanchez_7073692_0.html",
-"fecha": "2026-12-15T11:49+00:00"
+"titulo": "Feijóo y Sánchez designan sus equipos para el traspaso de poderes y el PP incluye a Vox en las conversaciones",
+"url": "https://www.20minutos.es/nacional/sanchez-encarga-diego-rubio-felix-bolanos-traspaso-con-pp-moncloa-tilda-su-reunion-con-feijoo-cordial_7073164_0.html",
+"fecha": "2026-12-14T12:30+00:00"
 },
 {
-"medio": "El Debate",
-"titulo": "Compromís presiona a Sánchez para indultar a García Ortiz por Navidad",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261215/compromis-presiona-sanchez-indultar-garcia-ortiz-navidad_491845.html",
+"medio": "Europa Press",
+"titulo": "Feijóo incluye a Vox en el traspaso de poderes y Abascal designará a un cargo para recibir esa información",
+"url": "https://www.europapress.es/nacional/noticia-feijoo-propone-vox-forme-parte-traspaso-poderes-abascal-designara-persona-partido-20261214144616.html",
+"fecha": "2026-12-14T13:46+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Feijóo cuenta con Abascal para el traspaso de poderes",
+"url": "https://www.libertaddigital.com/espana/2026-12-15/feijoo-cuenta-con-abascal-para-el-traspaso-de-poderes-7505687/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
 "fecha": "2026-12-15T10:53+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "El PP “toma nota” del silencio de Sánchez al pedirle Feijóo no indultar a García Ortiz",
-"url": "https://www.lavanguardia.com/politica/20261215/11708768/pp-toma-nota-silencio-sanchez-pedirle-feijoo-indultar-garcia-ortiz.html",
-"fecha": "2026-12-15T08:08+00:00"
-},
-{
 "medio": "OKdiario",
-"titulo": "Sánchez se niega a garantizar a Feijóo que no vaya a indultar a García Ortiz",
-"url": "https://okdiario.com/espana/sanchez-niega-garantizar-feijoo-que-no-vaya-indultar-garcia-ortiz-21399664",
-"fecha": "2026-12-14T19:58+00:00"
+"titulo": "Feijóo no se fía de Sánchez, le exige que no indulte a García Ortiz e incluye a Vox en el traspaso de poderes",
+"url": "https://okdiario.com/espana/feijoo-no-fia-sanchez-exige-que-no-indulte-garcia-ortiz-incluye-vox-traspaso-poderes-21395921",
+"fecha": "2026-12-14T13:16+00:00"
 }
 ]
 },
@@ -1767,8 +1821,8 @@
 "andic",
 "presencia",
 "jonathan",
-"drones",
-"montserrat"
+"montserrat",
+"drones"
 ],
 "titulares": [
 {
@@ -1804,11 +1858,11 @@
 "temas": [],
 "comunes": [
 "negra",
-"bola",
 "goya",
 "arrasa",
-"record",
+"bola",
 "iguala",
+"record",
 "nominaciones",
 "2027"
 ],
@@ -1836,6 +1890,50 @@
 "titulo": "‘La bola negra’ arrasa con 20 nominaciones a los Goya 2027",
 "url": "https://theobjective.com/cultura/cine/2026-12-15/la-bola-negra-nominaciones-goya-2027/",
 "fecha": "2026-12-15T10:33+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-12-15T15:01+00:00",
+"hasta": "2026-12-15T17:12+00:00",
+"temas": [
+"justicia"
+],
+"comunes": [
+"lawfare",
+"condena",
+"partido",
+"somos",
+"justicia",
+"fernandez",
+"diaz",
+"accion"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El PP dice que respeta la acción de la justicia tras la condena a Fernández Díaz: \"No somos el partido del lawfare\"",
+"url": "https://www.20minutos.es/nacional/pp-dice-que-respeta-accion-justicia-tras-condena-fernandez-diaz-no-somos-partido-lawfare_7073839_0.html",
+"fecha": "2026-12-15T15:43+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El PP señala que respeta la acción de la Justicia tras la condena por Kitchen: «No somos el partido del lawfare»",
+"url": "https://www.eldebate.com/espana/20261215/pp-senala-respeta-accion-justicia-condena-kitchen-no-somos-partido-lawfare_492059.html",
+"fecha": "2026-12-15T17:12+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "El PP, tras la condena por la 'Kitchen' al ministro de Rajoy: \"Respetamos a la Justicia. No somos el partido del lawfare\"",
+"url": "https://www.elespanol.com/espana/politica/20261215/pp-condena-kitchen-ministro-rajoy-respetamos-justicia-no-partido-lawfare/1003744495779_0.html",
+"fecha": "2026-12-15T16:54+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El PP afirma tras la condena a Fernández Díaz que “no somos el partido del 'lawfare'” y el PSOE pide explicaciones",
+"url": "https://www.lavanguardia.com/politica/20261215/11709231/psoe-exige-feijoo-pp-explicaciones-necesarias-condena-fernandez-diaz.html",
+"fecha": "2026-12-15T15:01+00:00"
 }
 ]
 },
@@ -1884,81 +1982,85 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-15T15:01+00:00",
-"hasta": "2026-12-16T03:30+00:00",
+"desde": "2026-12-15T20:46+00:00",
+"hasta": "2026-12-16T06:22+00:00",
 "temas": [
-"justicia"
+"defensa"
 ],
 "comunes": [
-"somos",
-"condena",
-"partido",
-"lawfare",
-"justicia",
-"diaz",
-"fernandez",
-"accion"
+"venezuela",
+"feijoo",
+"elecciones",
+"rodriguez",
+"libres",
+"vamos",
+"haya",
+"parar"
 ],
 "titulares": [
 {
-"medio": "20minutos",
-"titulo": "El PP dice que respeta la acción de la justicia tras la condena a Fernández Díaz: \"No somos el partido del lawfare\"",
-"url": "https://www.20minutos.es/nacional/pp-dice-que-respeta-accion-justicia-tras-condena-fernandez-diaz-no-somos-partido-lawfare_7073839_0.html",
-"fecha": "2026-12-15T15:43+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El PP señala que respeta la acción de la Justicia tras la condena por Kitchen: «No somos el partido del lawfare»",
-"url": "https://www.eldebate.com/espana/20261215/pp-senala-respeta-accion-justicia-condena-kitchen-no-somos-partido-lawfare_492059.html",
-"fecha": "2026-12-15T17:12+00:00"
-},
-{
 "medio": "El Español",
-"titulo": "El PP, tras la condena por la 'Kitchen' al ministro de Rajoy: \"Respetamos a la Justicia. No somos el partido del lawfare\"",
-"url": "https://www.elespanol.com/espana/politica/20261215/pp-condena-kitchen-ministro-rajoy-respetamos-justicia-no-partido-lawfare/1003744495779_0.html",
-"fecha": "2026-12-15T16:54+00:00"
+"titulo": "Última hora política, en directo | Feijóo, tras la advertencia de Delcy Rodríguez: \"No vamos a parar hasta conseguir que haya elecciones libres en Venezuela\"",
+"url": "https://www.elespanol.com/espana/politica/20261216/ultima-hora-politica-directo-feijoo-advertencia-delcy-rodriguez-no-vamos-parar-conseguir-elecciones-libres-venezuela/1003744496435_10.html",
+"fecha": "2026-12-16T06:22+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "El PP afirma tras la condena a Fernández Díaz que “no somos el partido del 'lawfare'” y el PSOE pide explicaciones",
-"url": "https://www.lavanguardia.com/politica/20261215/11709231/psoe-exige-feijoo-pp-explicaciones-necesarias-condena-fernandez-diaz.html",
-"fecha": "2026-12-15T15:01+00:00"
+"medio": "La Razón",
+"titulo": "Feijóo afirma que no parará hasta conseguir que haya elecciones libres en Venezuela",
+"url": "https://www.larazon.es/espana/feijoo-afirma-que-parara-conseguir-que-haya-elecciones-libres-venezuela_202612156b21b180240ec7200c5ab56c.html",
+"fecha": "2026-12-15T21:30+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Feijóo responde a las amenazas de Delcy Rodríguez: \"No vamos a parar hasta que haya elecciones libres en Venezuela\"",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-15/feijoo-responde-a-las-amenazas-de-delcy-rodriguez-no-vamos-a-parar-hasta-que-haya-elecciones-libres-en-venezuela-7506058/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-15T20:46+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Feijóo advierte a Delcy Rodríguez: «No vamos a parar hasta conseguir una Venezuela libre»",
+"url": "https://theobjective.com/espana/politica/2026-12-15/feijoo-venezuela-presos-2/",
+"fecha": "2026-12-15T20:55+00:00"
 }
 ]
 },
 {
-"medios": 3,
-"desde": "2026-12-13T07:16+00:00",
-"hasta": "2026-12-13T10:16+00:00",
+"medios": 4,
+"desde": "2026-12-14T10:07+00:00",
+"hasta": "2026-12-16T08:02+00:00",
 "temas": [
-"inmigracion"
+"pensiones"
 ],
 "comunes": [
-"alicante",
-"desmantela",
-"policia",
-"vendia",
-"red",
-"empadronamientos"
+"subida",
+"pensiones",
+"aprobara",
+"gobierno"
 ],
 "titulares": [
 {
-"medio": "ABC",
-"titulo": "La Policía Nacional desmantela dos importantes puntos de venta de droga en Alicante",
-"url": "https://www.abc.es/espana/comunidad-valenciana/alicante/policia-nacional-desmantela-dos-importantes-puntos-venta-20261213081640-nt.html",
-"fecha": "2026-12-13T07:16+00:00"
+"medio": "20minutos",
+"titulo": "El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027",
+"url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
+"fecha": "2026-12-14T10:07+00:00"
 },
 {
-"medio": "El Debate",
-"titulo": "Cae en Alicante una red que vendía empadronamientos falsos para acceder a la regularización extraordinaria",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261213/cae-alicante-red-vendia-empadronamientos-falsos-acceder-regularizacion-extraordinaria_491142.html",
-"fecha": "2026-12-13T10:16+00:00"
+"medio": "COPE",
+"titulo": "Subida y reforma de las pensiones",
+"url": "https://www.cope.es/actualidad/linea-editorial/noticias/subida-reforma-pensiones-20261215_3494040.html",
+"fecha": "2026-12-15T11:13+00:00"
 },
 {
-"medio": "Libertad Digital",
-"titulo": "La Policía desmantela en Alicante una red que vendía empadronamientos a inmigrantes",
-"url": "https://www.libertaddigital.com/sucesos/2026-12-13/la-policia-desmantela-en-alicante-una-red-que-vendia-empadronamientos-a-inmigrantes-7504923/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-13T09:51+00:00"
+"medio": "Europa Press",
+"titulo": "Última hora política, en directo: el Gobierno aprobará hoy la subida de las pensiones y siguen las negociaciones PP-Vox",
+"url": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-gobierno-aprobara-hoy-subida-pensiones-siguen-negociaciones-pp-vox-20261215083011.html",
+"fecha": "2026-12-15T07:30+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El BOE publica la subida de las pensiones, pendiente de la convalidación parlamentaria",
+"url": "https://theobjective.com/espana/2026-12-16/boe-subida-pensiones/",
+"fecha": "2026-12-16T08:02+00:00"
 }
 ]
 },
@@ -1968,13 +2070,13 @@
 "hasta": "2026-12-13T11:19+00:00",
 "temas": [],
 "comunes": [
+"congreso",
+"formen",
+"partido",
+"clavijo",
 "pnv",
 "pondra",
 "grupo",
-"clavijo",
-"partido",
-"formen",
-"congreso",
 "lazos"
 ],
 "titulares": [
@@ -2008,8 +2110,8 @@
 "toledo",
 "persona",
 "vehiculo",
-"atrapada",
 "incendiado",
+"atrapada",
 "coche"
 ],
 "titulares": [
@@ -2032,76 +2134,7 @@
 "fecha": "2026-12-13T17:26+00:00"
 }
 ]
-},
-{
-"medios": 3,
-"desde": "2026-12-13T16:50+00:00",
-"hasta": "2026-12-13T20:24+00:00",
-"temas": [],
-"comunes": [
-"juan",
-"luis",
-"pontevedra",
-"pedrosa",
-"alcalde",
-"muere",
-"1995",
-"1999"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Fallece a los 71 años Juan Luis Pedrosa, alcalde de Pontevedra entre 1995 y 1999",
-"url": "https://www.abc.es/espana/galicia/fallece-anos-juan-luis-pedrosa-alcalde-pontevedra-20261213185614-nt.html",
-"fecha": "2026-12-13T17:56+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Muere a los 71 años Juan Luis Pedrosa, el último alcalde del PP en Pontevedra antes de la etapa de Lores",
-"url": "https://www.eldebate.com/espana/galicia/20261213/muere-71-anos-juan-luis-pedrosa-ultimo-alcalde-pp-pontevedra-antes-etapa-lores_491257.html",
-"fecha": "2026-12-13T16:50+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Muere a los 71 años Juan Luis Pedrosa, alcalde de Pontevedra con el PP entre 1995 y 1999",
-"url": "https://www.libertaddigital.com/espana/2026-12-13/muere-a-los-71-anos-juan-luis-pedrosa-alcalde-de-pontevedra-con-el-pp-entre-1995-y-1999-7505050/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-13T20:24+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-13T19:21+00:00",
-"hasta": "2026-12-14T03:30+00:00",
-"temas": [],
-"comunes": [
-"despide",
-"barcelona",
-"sagrada",
-"familia",
-"omella"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Omella se despide de Barcelona con una eucaristía en la Sagrada Familia: «Gracias, perdón, paz y adiós»",
-"url": "https://www.abc.es/espana/cataluna/omella-despide-barcelona-eucarestia-sagrada-familia-gracias-20261213202006-nt.html",
-"fecha": "2026-12-13T19:21+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Omella se despide de Barcelona con una misa multitudinaria en la Sagrada Familia: «¡Vivid siempre alegres!»",
-"url": "https://www.eldebate.com/espana/cataluna/20261214/omella-despide-barcelona-misa-multitudinaria-sagrada-familia-vivid-siempre-alegres_490673.html",
-"fecha": "2026-12-14T03:30+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "El cardenal Omella se despide en la Sagrada Familia tras 11 años como arzobispo de Barcelona",
-"url": "https://www.elmundo.es/cataluna/2026/12/13/6b1ef2f9fdddffa36f8b4587.html",
-"fecha": "2026-12-13T19:57+00:00"
-}
-]
 }
 ],
-"recogidas": 2010
+"recogidas": 2052
 }

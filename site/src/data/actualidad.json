@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-16T17:37+00:00",
+"actualizado": "2026-12-16T21:50+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 68,
@@ -16,7 +16,7 @@
 "OKdiario": 50,
 "RTVE": 180,
 "The Objective": 20,
-"20minutos": 31,
+"20minutos": 30,
 "El Debate": 116,
 "La Razón": 15
 },
@@ -28,7 +28,7 @@
 {
 "medios": 15,
 "desde": "2026-12-15T13:41+00:00",
-"hasta": "2026-12-16T17:23+00:00",
+"hasta": "2026-12-16T21:02+00:00",
 "temas": [],
 "comunes": [
 "fernandez",
@@ -143,8 +143,8 @@
 ],
 "comunes": [
 "buxade",
-"pide",
 "fiscalia",
+"pide",
 "inmunidad",
 "europea",
 "levantar",
@@ -243,8 +243,8 @@
 "hasta": "2026-12-15T13:42+00:00",
 "temas": [],
 "comunes": [
-"juez",
 "joyas",
+"juez",
 "zapatero",
 "peritos",
 "calama"
@@ -329,12 +329,12 @@
 "comunes": [
 "costas",
 "supremo",
-"garcia",
 "ortiz",
+"garcia",
 "euros",
 "000",
-"pagar",
-"debe"
+"debe",
+"pagar"
 ],
 "titulares": [
 {
@@ -415,12 +415,12 @@
 ],
 "comunes": [
 "vox",
-"melilla",
 "supremo",
+"melilla",
 "resultados",
 "recurre",
-"pide",
-"elecciones"
+"elecciones",
+"pide"
 ],
 "titulares": [
 {
@@ -486,14 +486,163 @@
 ]
 },
 {
+"medios": 10,
+"desde": "2026-12-15T21:43+00:00",
+"hasta": "2026-12-16T19:37+00:00",
+"temas": [],
+"comunes": [
+"amplio",
+"frente",
+"colau",
+"congreso",
+"portavoz",
+"ada",
+"sera"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
+"url": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
+"fecha": "2026-12-16T18:16+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso",
+"url": "https://www.abc.es/espana/ada-colau-portavoz-grupo-plurinacional-frente-amplio-20261216193655-nt.html",
+"fecha": "2026-12-16T19:37+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Frente Amplio confirma que Ada Colau será su portavoz en el Congreso",
+"url": "https://www.eldebate.com/espana/20261216/frente-amplio-confirma-ada-colau-sera-portavoz-congreso_492579.html",
+"fecha": "2026-12-16T18:33+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El Frente Amplio nombra a Colau portavoz en el Congreso y aplaza los roles de Emilio Delgado y los demás partidos en el grupo",
+"url": "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html",
+"fecha": "2026-12-16T18:45+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El Frente Amplio echa a andar en el Congreso con un cónclave para definir el rol de Ada Colau y Emilio Delgado",
+"url": "https://www.eldiario.es/politica/frente-amplio-echa-andar-congreso-conclave-definir-rol-ada-colau-emilio-delgado_1_13738849.html",
+"fecha": "2026-12-15T21:43+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
+"url": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
+"fecha": "2026-12-16T18:35+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Ada Colau será la portavoz de Frente Amplio en el Congreso",
+"url": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
+"fecha": "2026-12-16T18:31+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Colau, designada portavoz del Frente Amplio en el Congreso, anuncia una oposición sin tregua a Feijóo",
+"url": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html",
+"fecha": "2026-12-16T18:30+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Frente Amplio nombra portavoz a Colau para liderar la ofensiva contra el Gobierno de Feijóo",
+"url": "https://www.libertaddigital.com/espana/2026-12-16/frente-amplio-nombra-portavoz-a-colau-para-liderar-la-ofensiva-contra-el-gobierno-de-feijoo-7506590/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-16T19:28+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Ada Colau será la portavoz por Frente Amplio en el Congreso en la próxima legislatura",
+"url": "https://theobjective.com/espana/politica/2026-12-16/colau-portavoz-frente-amplio-congreso/",
+"fecha": "2026-12-16T19:14+00:00"
+}
+]
+},
+{
+"medios": 9,
+"desde": "2026-12-13T21:53+00:00",
+"hasta": "2026-12-16T06:28+00:00",
+"temas": [
+"territorio"
+],
+"comunes": [
+"maragall",
+"pasqual",
+"barcelona",
+"muere",
+"expresidente",
+"generalitat"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
+"url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
+"fecha": "2026-12-13T21:53+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Muere Pasqual Maragall, expresidente de Cataluña, a los 85 años",
+"url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html",
+"fecha": "2026-12-13T22:16+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Acto de despedida a Pasqual Maragall, expresidente de la Generalitat de Catalunya, en directo",
+"url": "https://www.eldebate.com/espana/cataluna/20261215/acto-despedida-pasqual-maragall-expresidente-generalitat-catalunya-directo_492086.html",
+"fecha": "2026-12-15T17:21+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Sánchez acudirá a la capilla ardiente de Pasqual Maragall en Barcelona",
+"url": "https://www.europapress.es/nacional/noticia-sanchez-acudira-capilla-ardiente-pasqual-maragall-barcelona-20261216072821.html",
+"fecha": "2026-12-16T06:28+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Muere el exalcalde de Barcelona y expresidente catalán Pasqual Maragall a los 85 años",
+"url": "https://www.infolibre.es/politica/muere-exalcalde-barcelona-expresidente-catalan-pasqual-maragall-85-anos_1_2242444.html",
+"fecha": "2026-12-14T07:24+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Muere Pasqual Maragall a los 85 años, última hora en directo: reacciones al fallecimiento del expresidente de la Generalitat",
+"url": "https://www.lavanguardia.com/politica/20261213/11706850/muere-pasqual-maragall-85-anos-ultima-hora-directo-reacciones-fallecimiento-expresidente-generalitat.html",
+"fecha": "2026-12-13T21:58+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "La Barcelona de Maragall era esto",
+"url": "https://www.libertaddigital.com/cataluna/2026-12-15/jose-garcia-dominguez-la-barcelona-de-maragall-era-esto-7506026/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-15T21:03+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Muere Pasqual Maragall a los 85 años, ex presidente de la Generalitat y alcalde de la Barcelona olímpica",
+"url": "https://okdiario.com/espana/muere-pasqual-maragall-85-anos-ex-presidente-generalitat-alcalde-barcelona-olimpica-21393203",
+"fecha": "2026-12-13T22:00+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Muere Pasqual Maragall, el alcalde que hizo olímpica a Barcelona",
+"url": "https://theobjective.com/espana/2026-12-13/muere-pasqual-maragall-alcalde-olimpiadas-barcelona/",
+"fecha": "2026-12-13T21:57+00:00"
+}
+]
+},
+{
 "medios": 9,
 "desde": "2026-12-15T08:58+00:00",
 "hasta": "2026-12-16T15:17+00:00",
 "temas": [],
 "comunes": [
 "concejal",
-"minanco",
 "operacion",
+"minanco",
 "sito",
 "detenido",
 "ribeira",
@@ -565,13 +714,13 @@
 ],
 "comunes": [
 "feijoo",
-"espanolas",
-"riesgo",
 "inversiones",
+"riesgo",
 "delcy",
-"venezuela",
+"espanolas",
 "ponga",
-"rodriguez"
+"venezuela",
+"amenaza"
 ],
 "titulares": [
 {
@@ -625,85 +774,19 @@
 ]
 },
 {
-"medios": 8,
-"desde": "2026-12-13T21:47+00:00",
-"hasta": "2026-12-16T05:00+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"pasqual",
-"maragall",
-"muere",
-"expresidente",
-"barcelona",
-"generalitat"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
-"url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
-"fecha": "2026-12-13T21:53+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Muere Pasqual Maragall, expresidente de Cataluña, a los 85 años",
-"url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html",
-"fecha": "2026-12-13T22:16+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Acto de despedida a Pasqual Maragall, expresidente de la Generalitat de Catalunya, en directo",
-"url": "https://www.eldebate.com/espana/cataluna/20261215/acto-despedida-pasqual-maragall-expresidente-generalitat-catalunya-directo_492086.html",
-"fecha": "2026-12-15T17:21+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "Muere el exalcalde de Barcelona y expresidente catalán Pasqual Maragall a los 85 años",
-"url": "https://www.infolibre.es/politica/muere-exalcalde-barcelona-expresidente-catalan-pasqual-maragall-85-anos_1_2242444.html",
-"fecha": "2026-12-14T07:24+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Muere Pasqual Maragall a los 85 años, última hora en directo: reacciones al fallecimiento del expresidente de la Generalitat",
-"url": "https://www.lavanguardia.com/politica/20261213/11706850/muere-pasqual-maragall-85-anos-ultima-hora-directo-reacciones-fallecimiento-expresidente-generalitat.html",
-"fecha": "2026-12-13T21:58+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Muere Pasqual Maragall, expresidente de la Generalidad y exalcalde de Barcelona",
-"url": "https://www.libertaddigital.com/cataluna/2026-12-13/muere-pasqual-maragall-expresidente-de-la-generalidad-y-exalcalde-de-barcelona-7504846/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-13T21:47+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Muere Pasqual Maragall a los 85 años, ex presidente de la Generalitat y alcalde de la Barcelona olímpica",
-"url": "https://okdiario.com/espana/muere-pasqual-maragall-85-anos-ex-presidente-generalitat-alcalde-barcelona-olimpica-21393203",
-"fecha": "2026-12-13T22:00+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Muere Pasqual Maragall, el alcalde que hizo olímpica a Barcelona",
-"url": "https://theobjective.com/espana/2026-12-13/muere-pasqual-maragall-alcalde-olimpiadas-barcelona/",
-"fecha": "2026-12-13T21:57+00:00"
-}
-]
-},
-{
 "medios": 7,
 "desde": "2026-12-14T18:24+00:00",
 "hasta": "2026-12-15T19:35+00:00",
 "temas": [],
 "comunes": [
-"decide",
+"gobierno",
 "vox",
 "politicas",
-"gobierno",
+"decide",
 "europeo",
 "feijoo",
 "estaremos",
-"partido"
+"popular"
 ],
 "titulares": [
 {
@@ -753,16 +836,16 @@
 {
 "medios": 7,
 "desde": "2026-12-15T11:54+00:00",
-"hasta": "2026-12-16T13:19+00:00",
+"hasta": "2026-12-16T17:16+00:00",
 "temas": [
 "pensiones",
 "justicia"
 ],
 "comunes": [
-"nacido",
 "ley",
-"concebido",
+"nacido",
 "constitucional",
+"concebido",
 "ayuso",
 "suspende"
 ],
@@ -814,18 +897,25 @@
 {
 "medios": 7,
 "desde": "2026-12-16T04:48+00:00",
-"hasta": "2026-12-16T17:12+00:00",
+"hasta": "2026-12-16T18:00+00:00",
 "temas": [],
 "comunes": [
 "tezanos",
-"juez",
-"cis",
 "abre",
-"denuncia",
+"cis",
+"diligencias",
 "malversacion",
-"diligencias"
+"juzgado",
+"juez",
+"denuncia"
 ],
 "titulares": [
+{
+"medio": "20minutos",
+"titulo": "Un juzgado abre diligencias contra Tezanos por las encuestas del CIS y cita a Manos Limpias para que aporte pruebas",
+"url": "https://www.20minutos.es/nacional/un-juzgado-abre-diligencias-contra-tezanos-por-las-encuestas-cis-cita-manos-limpias-para-que-aporte-pruebas_7074461_0.html",
+"fecha": "2026-12-16T18:00+00:00"
+},
 {
 "medio": "ABC",
 "titulo": "Un juzgado abre diligencias contra Tezanos por supuesta manipulación de las encuestas",
@@ -833,16 +923,10 @@
 "fecha": "2026-12-16T17:12+00:00"
 },
 {
-"medio": "Ara",
-"titulo": "Un jutge cita el líder de Manos Limpias perquè ratifiqui una denúncia contra Tezanos",
-"url": "https://www.ara.cat/politica/jutge-cita-lider-manos-limpias-perque-ratifiqui-denuncia-tezanos_25_5945168.html",
-"fecha": "2026-12-16T12:19+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Un juez cita a Manos Limpias por su denuncia contra Tezanos por delito electoral",
-"url": "https://www.eldebate.com/espana/20261216/juez-cita-manos-limpias-denuncia-contra-tezanos-delito-electoral_492304.html",
-"fecha": "2026-12-16T11:28+00:00"
+"medio": "El Mundo",
+"titulo": "Un juzgado abre diligencias contra Tezanos y cita a Manos Limpias para que aporte pruebas en su denuncia por prevaricación, falsedad y malversación",
+"url": "https://www.elmundo.es/espana/2026/12/16/6b22c74fe85eced0258b45ae.html",
+"fecha": "2026-12-16T17:17+00:00"
 },
 {
 "medio": "La Razón",
@@ -877,12 +961,12 @@
 "temas": [],
 "comunes": [
 "gobierno",
-"castilla",
-"leon",
 "ayudas",
 "cine",
-"suspende",
+"castilla",
+"leon",
 "impugnadas",
+"suspende",
 "adoctrinamiento"
 ],
 "titulares": [
@@ -932,9 +1016,9 @@
 "impuestos"
 ],
 "comunes": [
-"moreno",
-"pide",
 "fiscalia",
+"pide",
+"moreno",
 "luis",
 "jose",
 "carcel",
@@ -986,14 +1070,14 @@
 "hasta": "2026-12-16T04:45+00:00",
 "temas": [],
 "comunes": [
-"sevilla",
 "madrid",
 "linea",
-"alta",
+"sevilla",
 "jueves",
 "velocidad",
+"alta",
 "adif",
-"urda"
+"accidente"
 ],
 "titulares": [
 {
@@ -1044,9 +1128,9 @@
 "justicia"
 ],
 "comunes": [
-"hora",
 "directo",
 "ultima",
+"hora",
 "feijoo",
 "sanchez",
 "politica",
@@ -1100,10 +1184,10 @@
 "territorio"
 ],
 "comunes": [
-"lluis",
 "vox",
-"poderes",
 "traspaso",
+"lluis",
+"poderes",
 "montse",
 "elige",
 "reunion",
@@ -1149,6 +1233,109 @@
 ]
 },
 {
+"medios": 6,
+"desde": "2026-12-13T22:17+00:00",
+"hasta": "2026-12-16T19:27+00:00",
+"temas": [],
+"comunes": [
+"maragall",
+"generalitat",
+"palau",
+"sera",
+"pasqual",
+"ardiente",
+"capilla"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "La gran afluencia de barceloneses obliga a alargar el horario de la capilla ardiente para despedir a Maragall",
+"url": "https://www.abc.es/espana/cataluna/gran-afluencia-barceloneses-obliga-alargar-horario-capilla-20261216202704-nt.html",
+"fecha": "2026-12-16T19:27+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "La vetlla pública per Pasqual Maragall serà dimecres al Palau de la Generalitat",
+"url": "https://www.ara.cat/politica/vetlla-publica-pasqual-maragall-sera-dimecres-palau-generalitat_1_5942467.html",
+"fecha": "2026-12-13T22:17+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Así será la despedida a Pasqual Maragall en el Palau de la Generalitat entre el martes y el jueves",
+"url": "https://www.eldebate.com/espana/cataluna/20261214/asi-sera-despedida-pasqual-maragall-palau-generalitat-entre-martes-jueves_491299.html",
+"fecha": "2026-12-14T03:16+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "El féretro de Maragall descansa en la Generalitat, que abre este miércoles la capilla ardiente",
+"url": "https://www.europapress.es/catalunya/noticia-feretro-maragall-descansa-generalitat-abre-miercoles-capilla-ardiente-20261215195506.html",
+"fecha": "2026-12-15T18:55+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "La capilla ardiente de Pasqual Maragall será el miércoles en el Palau de la Generalitat",
+"url": "https://www.lavanguardia.com/politica/20261213/11707529/capilla-ardiente-pasqual-maragall-sera-miercoles-palau-generalitat.html",
+"fecha": "2026-12-13T22:21+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El féretro de Maragall ya descansa en la Generalitat",
+"url": "https://theobjective.com/espana/cataluna/2026-12-15/feretro-maragall-descansa-generalitat/",
+"fecha": "2026-12-15T19:46+00:00"
+}
+]
+},
+{
+"medios": 5,
+"desde": "2026-12-14T07:15+00:00",
+"hasta": "2026-12-14T07:42+00:00",
+"temas": [
+"defensa"
+],
+"comunes": [
+"delcy",
+"sanciones",
+"votacion",
+"peticion",
+"espana",
+"rodriguez",
+"retrasa",
+"kallas"
+],
+"titulares": [
+{
+"medio": "COPE",
+"titulo": "Bruselas aplaza el debate sobre Venezuela y retrasa la decisión del levantamiento de las sanciones a Delcy Rodríguez tras la petición del gobierno español",
+"url": "https://www.cope.es/actualidad/internacional/noticias/bruselas-aplaza-debate-sobre-venezuela-retrasa-decision-levantamiento-sanciones-delcy-rodriguez-peticion-gobierno-espanol-20261214_3493084.html",
+"fecha": "2026-12-14T07:31+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "España logra aplazar el debate sobre las sanciones de la UE a Delcy Rodríguez",
+"url": "https://www.eldebate.com/espana/20261214/espana-logra-aplazar-debate-sobre-venezuela-deja-aire-sanciones-europa-delcy-rodriguez_491312.html",
+"fecha": "2026-12-14T07:42+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La UE retrasa la votación sobre las sanciones a Delcy a petición de España pero Kallas insiste en que se deben levantar: \"No solemos sancionar a los jefes de Estado\"",
+"url": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html",
+"fecha": "2026-12-14T07:15+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Kallas pospone la votación sobre las sanciones a Delcy Rodríguez a petición de España",
+"url": "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html",
+"fecha": "2026-12-14T07:20+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Sánchez consigue que Bruselas posponga la votación sobre las sanciones a Delcy",
+"url": "https://theobjective.com/internacional/2026-12-14/bruselas-sanciones-delcy-presion-pp-sanchez/",
+"fecha": "2026-12-14T07:22+00:00"
+}
+]
+},
+{
 "medios": 5,
 "desde": "2026-12-14T16:50+00:00",
 "hasta": "2026-12-15T14:14+00:00",
@@ -1158,11 +1345,11 @@
 ],
 "comunes": [
 "anticorrupcion",
-"malversacion",
 "joyas",
+"malversacion",
 "zapatero",
-"regalo",
 "insiste",
+"regalo",
 "personal",
 "impute"
 ],
@@ -1205,13 +1392,13 @@
 "hasta": "2026-12-15T17:11+00:00",
 "temas": [],
 "comunes": [
-"felipe",
-"gonzalez",
 "nunca",
-"suspendera",
-"psoe",
+"gonzalez",
+"felipe",
 "militancia",
 "partido",
+"suspendera",
+"psoe",
 "desafia"
 ],
 "titulares": [
@@ -1256,14 +1443,14 @@
 "energia"
 ],
 "comunes": [
-"drogas",
-"local",
 "badajoz",
-"positivo",
+"local",
 "policia",
+"positivo",
+"drogas",
 "jefe",
-"coche",
-"oficial"
+"accidente",
+"coche"
 ],
 "titulares": [
 {
@@ -1300,66 +1487,18 @@
 },
 {
 "medios": 5,
-"desde": "2026-12-13T18:29+00:00",
-"hasta": "2026-12-16T12:34+00:00",
-"temas": [],
-"comunes": [
-"senadora",
-"landaluce",
-"carmen",
-"perez",
-"discrecion",
-"pidio",
-"caso",
-"mayor"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "La senadora Carmen Pérez asegura que Landaluce la agredió y que pidió al PP \"la mayor discreción\"",
-"url": "https://www.20minutos.es/nacional/senadora-carmen-perez-asegura-que-landaluce-agredio-que-pidio-pp-mayor-discrecion_7072890_0.html",
-"fecha": "2026-12-13T18:59+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "La senadora Carmen Pérez dice que pidió al PP \"la mayor discreción\" en el caso Landaluce por su familia",
-"url": "https://www.elespanol.com/espana/andalucia/20261213/senadora-carmen-perez-dice-pidio-pp-mayor-discrecion-caso-landaluce-familia/1003744493141_0.html",
-"fecha": "2026-12-13T20:02+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Moreno defiende la actuación de su partido en el ‘caso Landaluce’: “La víctima ahora es senadora, él no”",
-"url": "https://elpais.com/espana/2026-12-14/moreno-defiende-la-actuacion-de-su-partido-en-el-caso-landaluce-la-victima-ahora-es-senadora-el-no.html",
-"fecha": "2026-12-14T12:15+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "La senadora del PP Carmen Pérez acusa a José Ignacio Landaluce de agresión sexual",
-"url": "https://www.lavanguardia.com/politica/20261213/11707465/senadora-pp-carmen-perez-acusa-landaluce-agresion-sexual.html",
-"fecha": "2026-12-13T18:29+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Una senadora del PP dice que pidió al partido «discreción» en el caso Landaluce por su familia",
-"url": "https://theobjective.com/espana/politica/2026-12-13/senadora-pp-partido-caso-landaluce-familia/",
-"fecha": "2026-12-13T19:01+00:00"
-}
-]
-},
-{
-"medios": 5,
 "desde": "2026-12-16T11:21+00:00",
 "hasta": "2026-12-16T13:50+00:00",
 "temas": [],
 "comunes": [
-"rajoy",
-"hace",
 "responsabilidades",
+"hace",
+"rajoy",
 "politicas",
 "sustanciaron",
 "cuantos",
 "kitchen",
-"fernandez"
+"respeta"
 ],
 "titulares": [
 {
@@ -1400,8 +1539,8 @@
 "hasta": "2026-12-16T14:36+00:00",
 "temas": [],
 "comunes": [
-"soria",
 "dominican",
+"soria",
 "play",
 "don",
 "detenidos",
@@ -1448,13 +1587,13 @@
 "hasta": "2026-12-16T15:48+00:00",
 "temas": [],
 "comunes": [
-"bien",
 "mal",
+"bien",
 "rajoy",
 "kitchen",
-"respeto",
-"parezcan",
 "decisiones",
+"parezcan",
+"respeto",
 "sentencia"
 ],
 "titulares": [
@@ -1498,9 +1637,9 @@
 "territorio"
 ],
 "comunes": [
-"decreta",
-"luto",
 "muerte",
+"luto",
+"decreta",
 "maragall",
 "pasqual",
 "cataluna"
@@ -1543,11 +1682,11 @@
 "amigo",
 "gallardo",
 "sanchez",
-"diligencias",
-"david",
 "badajoz",
 "abre",
-"nuevas"
+"david",
+"diligencias",
+"contratar"
 ],
 "titulares": [
 {
@@ -1585,14 +1724,14 @@
 "territorio"
 ],
 "comunes": [
-"independencia",
 "rey",
-"nuevos",
 "fiscales",
-"deber",
-"sentido",
+"nuevos",
+"independencia",
+"anima",
 "ejercer",
-"legalidad"
+"deber",
+"sentido"
 ],
 "titulares": [
 {
@@ -1627,8 +1766,8 @@
 "hasta": "2026-12-14T18:46+00:00",
 "temas": [],
 "comunes": [
-"javier",
 "gonzalez",
+"javier",
 "ferrari",
 "rtve",
 "muere",
@@ -1669,9 +1808,9 @@
 "hasta": "2026-12-15T09:51+00:00",
 "temas": [],
 "comunes": [
-"pasqual",
+"gracias",
 "president",
-"gracias"
+"pasqual"
 ],
 "titulares": [
 {
@@ -1708,12 +1847,12 @@
 "defensa"
 ],
 "comunes": [
-"direccion",
 "buena",
-"paso",
 "feijoo",
-"venezuela",
-"indultos"
+"paso",
+"direccion",
+"indultos",
+"venezuela"
 ],
 "titulares": [
 {
@@ -1751,8 +1890,8 @@
 ],
 "comunes": [
 "feijoo",
-"poderes",
 "traspaso",
+"poderes",
 "vox",
 "incluye",
 "sanchez",
@@ -1787,13 +1926,52 @@
 },
 {
 "medios": 4,
+"desde": "2026-12-14T19:58+00:00",
+"hasta": "2026-12-15T11:49+00:00",
+"temas": [],
+"comunes": [
+"ortiz",
+"sanchez",
+"indultar",
+"garcia",
+"feijoo"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El Gobierno no descarta indultar a García Ortiz la semana que viene pese a la oposición expresa de Feijóo en su reunión con Sánchez",
+"url": "https://www.20minutos.es/nacional/gobierno-no-descarta-indultar-garcia-ortiz-semana-que-viene-pese-oposicion-expresa-feijoo-su-reunion-con-sanchez_7073692_0.html",
+"fecha": "2026-12-15T11:49+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Compromís presiona a Sánchez para indultar a García Ortiz por Navidad",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261215/compromis-presiona-sanchez-indultar-garcia-ortiz-navidad_491845.html",
+"fecha": "2026-12-15T10:53+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El PP “toma nota” del silencio de Sánchez al pedirle Feijóo no indultar a García Ortiz",
+"url": "https://www.lavanguardia.com/politica/20261215/11708768/pp-toma-nota-silencio-sanchez-pedirle-feijoo-indultar-garcia-ortiz.html",
+"fecha": "2026-12-15T08:08+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Sánchez se niega a garantizar a Feijóo que no vaya a indultar a García Ortiz",
+"url": "https://okdiario.com/espana/sanchez-niega-garantizar-feijoo-que-no-vaya-indultar-garcia-ortiz-21399664",
+"fecha": "2026-12-14T19:58+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-12-15T10:02+00:00",
 "hasta": "2026-12-15T12:34+00:00",
 "temas": [],
 "comunes": [
-"caida",
 "andic",
 "mossos",
+"caida",
 "reconstruyen",
 "presencia",
 "jonathan",
@@ -1833,10 +2011,10 @@
 "hasta": "2026-12-15T12:57+00:00",
 "temas": [],
 "comunes": [
-"negra",
-"goya",
 "bola",
 "arrasa",
+"negra",
+"goya",
 "record",
 "iguala",
 "nominaciones",
@@ -1871,59 +2049,16 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-15T12:10+00:00",
-"hasta": "2026-12-16T03:30+00:00",
-"temas": [
-"impuestos",
-"justicia"
-],
-"comunes": [
-"general",
-"indulto",
-"fiscal",
-"estado",
-"deja",
-"gobierno"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "El Gobierno lleva al límite el indulto al ex fiscal general del Estado",
-"url": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html",
-"fecha": "2026-12-16T00:20+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El Gobierno de Feijóo replicará al previsible indulto del ex fiscal general con una nueva Ley del Indulto",
-"url": "https://www.eldebate.com/espana/20261216/gobierno-feijoo-replicara-previsible-indulto-ex-fiscal-general-nueva-ley-indulto_492123.html",
-"fecha": "2026-12-16T03:30+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Moncloa deja en el aire el indulto al fiscal general del Estado",
-"url": "https://www.larazon.es/espana/moncloa-deja-aire-indulto-fiscal-general-estado_202612156b212e27d217125ea39e1507.html",
-"fecha": "2026-12-15T12:10+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
-"url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html",
-"fecha": "2026-12-15T12:31+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-12-15T15:01+00:00",
-"hasta": "2026-12-16T03:30+00:00",
+"hasta": "2026-12-15T17:12+00:00",
 "temas": [
 "justicia"
 ],
 "comunes": [
 "lawfare",
+"somos",
 "condena",
 "partido",
-"somos",
 "justicia",
 "fernandez",
 "diaz",
@@ -1958,6 +2093,49 @@
 },
 {
 "medios": 4,
+"desde": "2026-12-15T12:10+00:00",
+"hasta": "2026-12-16T03:30+00:00",
+"temas": [
+"impuestos",
+"justicia"
+],
+"comunes": [
+"indulto",
+"general",
+"fiscal",
+"deja",
+"estado",
+"gobierno"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "El Gobierno lleva al límite el indulto al ex fiscal general del Estado",
+"url": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html",
+"fecha": "2026-12-16T00:20+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El Gobierno de Feijóo replicará al previsible indulto del ex fiscal general con una nueva Ley del Indulto",
+"url": "https://www.eldebate.com/espana/20261216/gobierno-feijoo-replicara-previsible-indulto-ex-fiscal-general-nueva-ley-indulto_492123.html",
+"fecha": "2026-12-16T03:30+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Moncloa deja en el aire el indulto al fiscal general del Estado",
+"url": "https://www.larazon.es/espana/moncloa-deja-aire-indulto-fiscal-general-estado_202612156b212e27d217125ea39e1507.html",
+"fecha": "2026-12-15T12:10+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
+"url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html",
+"fecha": "2026-12-15T12:31+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-12-15T20:46+00:00",
 "hasta": "2026-12-16T06:22+00:00",
 "temas": [
@@ -1966,12 +2144,12 @@
 "comunes": [
 "feijoo",
 "venezuela",
-"rodriguez",
-"vamos",
+"parar",
 "elecciones",
-"delcy",
 "libres",
-"parar"
+"vamos",
+"delcy",
+"rodriguez"
 ],
 "titulares": [
 {
@@ -2049,14 +2227,14 @@
 "territorio"
 ],
 "comunes": [
-"aguas",
-"embarcaciones",
 "canarias",
+"embarcaciones",
+"aguas",
 "tres",
 "inmigrantes",
+"proximas",
 "rescatan",
-"322",
-"proximas"
+"322"
 ],
 "titulares": [
 {
@@ -2084,126 +2262,7 @@
 "fecha": "2026-12-15T08:56+00:00"
 }
 ]
-},
-{
-"medios": 4,
-"desde": "2026-12-16T08:10+00:00",
-"hasta": "2026-12-16T15:16+00:00",
-"temas": [],
-"comunes": [
-"desaparicion",
-"hombre",
-"detenido",
-"palma",
-"mallorca",
-"cuerpo",
-"admite"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "El detenido por la desaparición de un hombre en Mallorca admite haber quemado el cuerpo",
-"url": "https://www.abc.es/espana/baleares/detenido-desaparicion-hombre-mallorca-admite-haber-quemado-20261216160226-nt.html",
-"fecha": "2026-12-16T15:02+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Detienen a un hombre por su posible implicación en la desaparición de un varón en Palma",
-"url": "https://www.elconfidencial.com/espana/2026-12-16/detenido-palma-desaparicion-varon-1tna-1tps_4485357/",
-"fecha": "2026-12-16T08:10+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El detenido por la desaparición de un hombre en Mallorca admite que quemó su cuerpo",
-"url": "https://www.eldebate.com/espana/baleares/20261216/detenido-desaparicion-hombre-mallorca-admite-quemo-cuerpo_492407.html",
-"fecha": "2026-12-16T13:59+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Detenido un hombre en Palma por la desaparición de un vecino hace un mes",
-"url": "https://theobjective.com/sociedad/suceso/2026-12-16/detenido-hombre-palma-desaparicion-vecino/",
-"fecha": "2026-12-16T08:44+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-12-16T15:12+00:00",
-"hasta": "2026-12-16T15:47+00:00",
-"temas": [],
-"comunes": [
-"nacho",
-"vidal",
-"sexual",
-"agresion",
-"porno"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Detienen a Nacho Vidal por un presunto delito de agresión sexual",
-"url": "https://www.abc.es/espana/comunidad-valenciana/detienen-nacho-vidal-presunto-delito-agresion-sexual-20261216163208-nt.html",
-"fecha": "2026-12-16T15:46+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Detenen l’actor porno Nacho Vidal per presumpta agressió sexual",
-"url": "https://www.ara.cat/societat/violencia-masclista/detenen-l-actor-porno-nacho-vidal-presumpta-agressio-sexual_1_5945436.html",
-"fecha": "2026-12-16T15:47+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Guardia Civil detiene a Nacho Vidal por agresión sexual",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261216/guardia-civil-detiene-nacho-vidal-agresion-sexual_492449.html",
-"fecha": "2026-12-16T15:12+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Detenido el actor porno Nacho Vidal por una presunta agresión sexual",
-"url": "https://theobjective.com/sociedad/suceso/2026-12-16/detenido-nacho-vidal-agresion-sexual/",
-"fecha": "2026-12-16T15:31+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-12-16T05:00+00:00",
-"hasta": "2026-12-16T16:03+00:00",
-"temas": [],
-"comunes": [
-"ardiente",
-"capilla",
-"maragall",
-"pasqual",
-"sanchez"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Sánchez visita la capilla ardiente de Maragall y reivindica su labor en la lucha contra el Alzhéimer",
-"url": "https://www.abc.es/espana/cataluna/sanchez-visita-capilla-ardiente-maragall-reivindica-labor-20261216145250-nt.html",
-"fecha": "2026-12-16T15:51+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Miles de personas se acercarán hoy a la capilla ardiente de Pasqual Maragall para darle su último adiós",
-"url": "https://www.eldebate.com/espana/cataluna/20261216/miles-personas-acercaran-hoy-capilla-ardiente-pasqual-maragall-darle-ultimo-adios_492186.html",
-"fecha": "2026-12-16T08:31+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Sánchez acudirá a la capilla ardiente de Pasqual Maragall en Barcelona",
-"url": "https://www.europapress.es/nacional/noticia-sanchez-acudira-capilla-ardiente-pasqual-maragall-barcelona-20261216072821.html",
-"fecha": "2026-12-16T06:28+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "La capilla ardiente, tal como Maragall la quiso",
-"url": "https://www.lavanguardia.com/politica/20261216/11709048/capilla-ardiente-maragall-quiso.html",
-"fecha": "2026-12-16T05:00+00:00"
-}
-]
 }
 ],
-"recogidas": 2275
+"recogidas": 2308
 }

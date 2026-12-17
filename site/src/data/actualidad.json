@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-17T18:30+00:00",
+"actualizado": "2026-12-17T23:43+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
@@ -7,16 +7,16 @@
 "El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 30,
-"El Mundo": 54,
+"El Mundo": 55,
 "El País": 19,
 "Europa Press": 10,
-"infoLibre": 51,
+"infoLibre": 52,
 "La Vanguardia": 100,
 "Libertad Digital": 77,
 "OKdiario": 50,
 "RTVE": 180,
 "The Objective": 20,
-"20minutos": 37,
+"20minutos": 31,
 "El Debate": 116,
 "La Razón": 15
 },
@@ -26,15 +26,15 @@
 ],
 "grupos": [
 {
-"medios": 15,
+"medios": 14,
 "desde": "2026-12-15T13:41+00:00",
 "hasta": "2026-12-16T23:05+00:00",
 "temas": [],
 "comunes": [
-"fernandez",
 "kitchen",
-"diaz",
+"fernandez",
 "audiencia",
+"diaz",
 "carcel",
 "condena",
 "exministro",
@@ -70,12 +70,6 @@
 "titulo": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díez y a su ex 'número dos' por 'Kitchen'",
 "url": "https://www.eldebate.com/espana/20261215/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diez-ex-numero-dos-kitchen_491970.html",
 "fecha": "2026-12-15T13:48+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Condenados a 12 años de prisión el exministro Fernández Díaz y su 'número 2' por el espionaje contra Luis Bárcenas",
-"url": "https://www.elespanol.com/espana/tribunales/20261215/condenados-anos-prision-exministro-fernandez-diaz-numero-espionaje-barcenas/1003744495558_0.html",
-"fecha": "2026-12-15T13:41+00:00"
 },
 {
 "medio": "El Mundo",
@@ -134,21 +128,21 @@
 ]
 },
 {
-"medios": 14,
+"medios": 13,
 "desde": "2026-12-16T08:45+00:00",
 "hasta": "2026-12-17T13:10+00:00",
 "temas": [
-"impuestos",
-"justicia"
+"impuestos"
 ],
 "comunes": [
+"pide",
 "buxade",
 "inmunidad",
 "fiscalia",
-"pide",
 "europea",
 "levantar",
-"jorge"
+"eurocamara",
+"investigado"
 ],
 "titulares": [
 {
@@ -195,9 +189,9 @@
 },
 {
 "medio": "El País",
-"titulo": "Así funcionará el levantamiento de inmunidad de Jorge Buxadé en el Parlamento Europeo",
-"url": "https://elpais.com/espana/2026-12-16/asi-funcionara-el-levantamiento-de-inmunidad-de-jorge-buxade-en-el-parlamento-europeo.html",
-"fecha": "2026-12-16T13:27+00:00"
+"titulo": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé",
+"url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+"fecha": "2026-12-16T14:06+00:00"
 },
 {
 "medio": "elDiario.es",
@@ -228,12 +222,98 @@
 "titulo": "La Fiscalía Europea pide retirar la inmunidad a Buxadé por una investigación sobre dos contratos de Vox",
 "url": "https://www.libertaddigital.com/espana/politica/2026-12-16/la-fiscalia-europea-pide-retirar-la-inmunidad-a-buxade-por-una-investigacion-sobre-dos-contratos-de-vox-7506180/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
 "fecha": "2026-12-16T09:27+00:00"
+}
+]
 },
 {
-"medio": "OKdiario",
-"titulo": "La Fiscalía Europea pide investigar a Buxadé y Vox acusa a Sánchez de venganza por denunciar la corrupción del Gobierno",
-"url": "https://okdiario.com/espana/fiscalia-europea-pide-investigar-buxade-vox-senala-gobierno-como-inductor-haber-denunciado-corrupcion-21414303",
-"fecha": "2026-12-16T13:00+00:00"
+"medios": 12,
+"desde": "2026-12-17T08:20+00:00",
+"hasta": "2026-12-17T21:11+00:00",
+"temas": [
+"impuestos",
+"territorio",
+"justicia"
+],
+"comunes": [
+"vox",
+"sede",
+"europea",
+"fiscalia",
+"udef",
+"buxade"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "La UDEF abandona la sede de Vox tras diez horas de diligencias por la investigación sobre Jorge Buxadé",
+"url": "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
+"fecha": "2026-12-17T19:37+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
+"url": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html",
+"fecha": "2026-12-17T11:22+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "La Fiscalía Europea y la Policía acuden a la sede de Vox tras pedir investigar al eurodiputado Jorge Buxadé",
+"url": "https://www.cope.es/actualidad/espana/noticias/fiscalia-europea-policia-acuden-sede-vox-pedir-investigar-eurodiputado-jorge-buxade-20261217_3495501.html",
+"fecha": "2026-12-17T08:30+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Fiscalía Europea acude a la sede de Vox para investigar un presunto fraude en los contratos europeos",
+"url": "https://www.eldebate.com/espana/20261217/fiscalia-europea-acude-sede-vox-investigar-presunto-fraude-contratos-europeos_492638.html",
+"fecha": "2026-12-17T08:33+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por los contratos de sus asistentes",
+"url": "https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html",
+"fecha": "2026-12-17T08:50+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+"url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
+"fecha": "2026-12-17T11:19+00:00"
+},
+{
+"medio": "El País",
+"titulo": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+"url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
+"fecha": "2026-12-17T08:44+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Volcado de correos y contratos incautados: las horas de la UDEF dentro de la sede de Vox",
+"url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html",
+"fecha": "2026-12-17T21:11+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La Policía acude a la sede de Vox después de que la Fiscalía Europea pida investigar a Buxadé por presunto fraude",
+"url": "https://www.europapress.es/nacional/noticia-fiscalia-europea-acude-sede-vox-pedir-investigar-buxade-20261217092023.html",
+"fecha": "2026-12-17T08:20+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La UDEF entra en la sede de Vox en busca de documentos sobre un caso de corrupción",
+"url": "https://www.infolibre.es/politica/fiscalia-europea-acude-sede-vox-presunto-fraude-presupuesto-ue_1_2242889.html",
+"fecha": "2026-12-17T08:50+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Traspaso de poderes, en directo: el Gobierno y el PP se reúnen en Moncloa mientras la Fiscalía Europea investiga a Vox",
+"url": "https://www.larazon.es/espana/traspaso-poderes-directo-gobierno-reunen-moncloa-mientras-fiscalia-europea-investiga-vox_202612176b23e126187d0d4959ba1a28.html",
+"fecha": "2026-12-17T13:40+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "La Fiscalía Europea envía a la UDEF a la sede de Vox por presunto fraude al presupuesto de la UE",
+"url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
+"fecha": "2026-12-17T08:29+00:00"
 }
 ]
 },
@@ -243,8 +323,8 @@
 "hasta": "2026-12-15T13:42+00:00",
 "temas": [],
 "comunes": [
-"zapatero",
 "juez",
+"zapatero",
 "joyas",
 "peritos",
 "calama"
@@ -415,12 +495,12 @@
 ],
 "comunes": [
 "vox",
-"melilla",
 "supremo",
+"melilla",
 "resultados",
 "recurre",
-"elecciones",
-"pide"
+"pide",
+"elecciones"
 ],
 "titulares": [
 {
@@ -487,89 +567,12 @@
 },
 {
 "medios": 10,
-"desde": "2026-12-15T21:43+00:00",
-"hasta": "2026-12-16T19:37+00:00",
-"temas": [],
-"comunes": [
-"amplio",
-"colau",
-"frente",
-"congreso",
-"portavoz",
-"ada",
-"sera"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Colau será la portavoz en el Congreso de un Frente Amplio que buscará atraer a votantes de PP y Vox \"perjudicados\" por sus políticas",
-"url": "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html",
-"fecha": "2026-12-16T18:16+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso",
-"url": "https://www.abc.es/espana/ada-colau-portavoz-grupo-plurinacional-frente-amplio-20261216193655-nt.html",
-"fecha": "2026-12-16T19:37+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Frente Amplio confirma que Ada Colau será su portavoz en el Congreso",
-"url": "https://www.eldebate.com/espana/20261216/frente-amplio-confirma-ada-colau-sera-portavoz-congreso_492579.html",
-"fecha": "2026-12-16T18:33+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "El Frente Amplio nombra a Colau portavoz en el Congreso y aplaza los roles de Emilio Delgado y los demás partidos en el grupo",
-"url": "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html",
-"fecha": "2026-12-16T18:45+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "El Frente Amplio echa a andar en el Congreso con un cónclave para definir el rol de Ada Colau y Emilio Delgado",
-"url": "https://www.eldiario.es/politica/frente-amplio-echa-andar-congreso-conclave-definir-rol-ada-colau-emilio-delgado_1_13738849.html",
-"fecha": "2026-12-15T21:43+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
-"url": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
-"fecha": "2026-12-16T18:35+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "Ada Colau será la portavoz de Frente Amplio en el Congreso",
-"url": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
-"fecha": "2026-12-16T18:31+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Colau, designada portavoz del Frente Amplio en el Congreso, anuncia una oposición sin tregua a Feijóo",
-"url": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html",
-"fecha": "2026-12-16T18:30+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Frente Amplio nombra portavoz a Colau para liderar la ofensiva contra el Gobierno de Feijóo",
-"url": "https://www.libertaddigital.com/espana/2026-12-16/frente-amplio-nombra-portavoz-a-colau-para-liderar-la-ofensiva-contra-el-gobierno-de-feijoo-7506590/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-16T19:28+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Ada Colau será la portavoz por Frente Amplio en el Congreso en la próxima legislatura",
-"url": "https://theobjective.com/espana/politica/2026-12-16/colau-portavoz-frente-amplio-congreso/",
-"fecha": "2026-12-16T19:14+00:00"
-}
-]
-},
-{
-"medios": 10,
 "desde": "2026-12-15T08:58+00:00",
-"hasta": "2026-12-17T15:14+00:00",
+"hasta": "2026-12-17T17:45+00:00",
 "temas": [],
 "comunes": [
-"concejal",
 "minanco",
+"concejal",
 "operacion",
 "sito",
 "detenido",
@@ -636,6 +639,77 @@
 "titulo": "Detienen a un concejal del PP en la operación policial en la que cayó Sito Miñanco",
 "url": "https://theobjective.com/sociedad/suceso/2026-12-15/detienen-concejal-pp-operacion-sito-minanco/",
 "fecha": "2026-12-15T09:08+00:00"
+}
+]
+},
+{
+"medios": 9,
+"desde": "2026-12-16T17:45+00:00",
+"hasta": "2026-12-16T19:37+00:00",
+"temas": [],
+"comunes": [
+"frente",
+"colau",
+"amplio",
+"portavoz",
+"congreso",
+"ada",
+"sera"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso",
+"url": "https://www.abc.es/espana/ada-colau-portavoz-grupo-plurinacional-frente-amplio-20261216193655-nt.html",
+"fecha": "2026-12-16T19:37+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Frente Amplio confirma que Ada Colau será su portavoz en el Congreso",
+"url": "https://www.eldebate.com/espana/20261216/frente-amplio-confirma-ada-colau-sera-portavoz-congreso_492579.html",
+"fecha": "2026-12-16T18:33+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El Frente Amplio nombra a Colau portavoz en el Congreso y aplaza los roles de Emilio Delgado y los demás partidos en el grupo",
+"url": "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html",
+"fecha": "2026-12-16T18:45+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El Frente Amplio designa a Colau como portavoz en el Congreso y ella promete no dar \"ni un minuto de tregua\" a Feijóo",
+"url": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
+"fecha": "2026-12-16T17:45+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
+"url": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
+"fecha": "2026-12-16T18:35+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Ada Colau será la portavoz de Frente Amplio en el Congreso",
+"url": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
+"fecha": "2026-12-16T18:31+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Colau, designada portavoz del Frente Amplio en el Congreso, anuncia una oposición sin tregua a Feijóo",
+"url": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html",
+"fecha": "2026-12-16T18:30+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Frente Amplio nombra portavoz a Colau para liderar la ofensiva contra el Gobierno de Feijóo",
+"url": "https://www.libertaddigital.com/espana/2026-12-16/frente-amplio-nombra-portavoz-a-colau-para-liderar-la-ofensiva-contra-el-gobierno-de-feijoo-7506590/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-16T19:28+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Ada Colau será la portavoz por Frente Amplio en el Congreso en la próxima legislatura",
+"url": "https://theobjective.com/espana/politica/2026-12-16/colau-portavoz-frente-amplio-congreso/",
+"fecha": "2026-12-16T19:14+00:00"
 }
 ]
 },
@@ -712,81 +786,6 @@
 ]
 },
 {
-"medios": 9,
-"desde": "2026-12-17T08:20+00:00",
-"hasta": "2026-12-17T16:34+00:00",
-"temas": [
-"impuestos",
-"justicia"
-],
-"comunes": [
-"vox",
-"sede",
-"europea",
-"fiscalia",
-"buxade",
-"fraude",
-"investigar",
-"udef"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
-"url": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html",
-"fecha": "2026-12-17T11:22+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "La Fiscalía Europea y la Policía acuden a la sede de Vox tras pedir investigar al eurodiputado Jorge Buxadé",
-"url": "https://www.cope.es/actualidad/espana/noticias/fiscalia-europea-policia-acuden-sede-vox-pedir-investigar-eurodiputado-jorge-buxade-20261217_3495501.html",
-"fecha": "2026-12-17T08:30+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Fiscalía Europea acude a la sede de Vox para investigar un presunto fraude en los contratos europeos",
-"url": "https://www.eldebate.com/espana/20261217/fiscalia-europea-acude-sede-vox-investigar-presunto-fraude-contratos-europeos_492638.html",
-"fecha": "2026-12-17T08:33+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por los contratos de sus asistentes",
-"url": "https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html",
-"fecha": "2026-12-17T08:50+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
-"url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
-"fecha": "2026-12-17T11:19+00:00"
-},
-{
-"medio": "El País",
-"titulo": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
-"url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
-"fecha": "2026-12-17T08:44+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "La Policía acude a la sede de Vox después de que la Fiscalía Europea pida investigar a Buxadé por presunto fraude",
-"url": "https://www.europapress.es/nacional/noticia-fiscalia-europea-acude-sede-vox-pedir-investigar-buxade-20261217092023.html",
-"fecha": "2026-12-17T08:20+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "La UDEF entra en la sede de Vox en busca de documentos sobre un caso de corrupción",
-"url": "https://www.infolibre.es/politica/fiscalia-europea-acude-sede-vox-presunto-fraude-presupuesto-ue_1_2242889.html",
-"fecha": "2026-12-17T08:50+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "La Fiscalía Europea envía a la UDEF a la sede de Vox por presunto fraude al presupuesto de la UE",
-"url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
-"fecha": "2026-12-17T08:29+00:00"
-}
-]
-},
-{
 "medios": 8,
 "desde": "2026-12-15T18:34+00:00",
 "hasta": "2026-12-15T23:00+00:00",
@@ -794,14 +793,14 @@
 "defensa"
 ],
 "comunes": [
-"espanolas",
-"delcy",
-"inversiones",
-"feijoo",
 "riesgo",
-"ponga",
+"feijoo",
+"espanolas",
+"inversiones",
+"delcy",
 "venezuela",
-"rodriguez"
+"ponga",
+"amenaza"
 ],
 "titulares": [
 {
@@ -929,11 +928,11 @@
 "comunes": [
 "carlos",
 "juan",
-"papa",
 "recibira",
-"xiv",
-"audiencia",
+"papa",
 "leon",
+"audiencia",
+"xiv",
 "sabado"
 ],
 "titulares": [
@@ -1053,14 +1052,14 @@
 "hasta": "2026-12-17T13:42+00:00",
 "temas": [],
 "comunes": [
+"madrid",
 "sevilla",
 "linea",
-"madrid",
 "alta",
-"velocidad",
 "adif",
+"velocidad",
 "jueves",
-"urda"
+"accidente"
 ],
 "titulares": [
 {
@@ -1121,8 +1120,8 @@
 "vehiculo",
 "volcar",
 "militar",
-"soldado",
-"campo"
+"campo",
+"soldado"
 ],
 "titulares": [
 {
@@ -1175,13 +1174,13 @@
 "hasta": "2026-12-15T17:23+00:00",
 "temas": [],
 "comunes": [
-"castilla",
-"gobierno",
 "leon",
 "ayudas",
 "cine",
-"suspende",
+"castilla",
+"gobierno",
 "impugnadas",
+"suspende",
 "adoctrinamiento"
 ],
 "titulares": [
@@ -1231,14 +1230,14 @@
 "impuestos"
 ],
 "comunes": [
-"moreno",
-"fiscalia",
 "pide",
 "luis",
+"moreno",
+"fiscalia",
 "jose",
 "carcel",
-"multa",
-"millones"
+"millones",
+"multa"
 ],
 "titulares": [
 {
@@ -1281,59 +1280,108 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-17T14:23+00:00",
-"hasta": "2026-12-17T15:58+00:00",
-"temas": [
-"inmigracion",
-"impuestos",
-"defensa"
-],
+"desde": "2026-12-15T05:00+00:00",
+"hasta": "2026-12-16T15:48+00:00",
+"temas": [],
 "comunes": [
-"ceuta",
-"fiscalia",
-"pide",
-"investigar",
-"personas",
-"movimientos",
-"vinculadas",
-"seguridad"
+"bien",
+"mal",
+"rajoy",
+"kitchen",
+"sentencia",
+"caso",
+"decisiones",
+"respeto"
 ],
 "titulares": [
 {
 "medio": "20minutos",
-"titulo": "La Fiscalía pide investigar los movimientos de espías y agentes de Marruecos presentes en Ceuta durante la entrada masiva",
-"url": "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html",
-"fecha": "2026-12-17T15:58+00:00"
+"titulo": "Rajoy respeta la sentencia del 'caso Kitchen' más allá de que le parezca \"bien o mal\" y dice que el procedimiento no ha terminado",
+"url": "https://www.20minutos.es/nacional/rajoy-respeta-sentencia-caso-kitchen-mas-alla-que-le-parezca-bien-mal-dice-que-procedimiento-no-ha-terminado_7074194_0.html",
+"fecha": "2026-12-16T11:27+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Rajoy, tras la condena a Fernández Díaz por la 'Kitchen': «Respeto las decisiones judiciales, me parezcan bien o mal»",
+"url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
+"fecha": "2026-12-16T15:48+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+"url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
+"fecha": "2026-12-16T12:52+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Rajoy afirma que \"respeta\" la sentencia contra la operación Kitchen le parezca \"bien o mal\"",
+"url": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html",
+"fecha": "2026-12-16T11:24+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Maragall, para bien y para mal",
+"url": "https://www.lavanguardia.com/politica/20261215/11708418/maragall-mal.html",
+"fecha": "2026-12-15T05:00+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Rajoy, tras la condena a Fernández Díaz por el ‘caso Kitchen’: «Respeto las decisiones judiciales, me parezcan bien o mal»",
+"url": "https://okdiario.com/espana/rajoy-condena-fernandez-diaz-caso-kitchen-respeto-decisiones-judiciales-parezcan-bien-o-mal-21413731",
+"fecha": "2026-12-16T12:16+00:00"
+}
+]
+},
+{
+"medios": 6,
+"desde": "2026-12-15T19:33+00:00",
+"hasta": "2026-12-17T19:18+00:00",
+"temas": [],
+"comunes": [
+"mesa",
+"congreso",
+"frente",
+"psoe",
+"amplio",
+"cuatro",
+"puestos"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Colau pide al PSOE uno de los cuatro puestos que le podrían tocar en la Mesa del Congreso",
+"url": "https://www.abc.es/espana/colau-pide-psoe-cuatro-puestos-corresponden-mesa-20261217193451-nt.html",
+"fecha": "2026-12-17T19:18+00:00"
 },
 {
 "medio": "El Debate",
-"titulo": "La Fiscalía pide investigar a 38 personas vinculadas a la seguridad marroquí por la invasión a Ceuta",
-"url": "https://www.eldebate.com/espana/20261217/fiscalia-pide-investigar-38-personas-vinculadas-seguridad-marroqui-invasion-ceuta_492857.html",
-"fecha": "2026-12-17T14:23+00:00"
+"titulo": "Frente Amplio plantea al PSOE un pacto para tener un puesto en la Mesa del Congreso",
+"url": "https://www.eldebate.com/espana/20261217/frente-amplio-plantea-psoe-pacto-tener-puesto-mesa-congreso_492929.html",
+"fecha": "2026-12-17T16:33+00:00"
 },
 {
 "medio": "El Mundo",
-"titulo": "La Fiscalía pide investigar los movimientos de 38 personas vinculadas con \"organismos de seguridad marroquíes\" ante la entrada masiva en Ceuta",
-"url": "https://www.elmundo.es/espana/2026/12/17/6b23f14321efa04b4f8b4578.html",
-"fecha": "2026-12-17T14:46+00:00"
+"titulo": "Frente Amplio propone a su diputada Carme Gomila como miembro de la Mesa del Congreso",
+"url": "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html",
+"fecha": "2026-12-17T17:16+00:00"
 },
 {
-"medio": "Europa Press",
-"titulo": "Fiscalía pide investigar los movimientos de 38 personas vinculadas con Marruecos ante la entrada masiva en Ceuta",
-"url": "https://www.europapress.es/nacional/noticia-fiscalia-pide-investigar-movimientos-38-personas-vinculadas-marruecos-entrada-masiva-ceuta-20261217152916.html",
-"fecha": "2026-12-17T14:29+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "La Fiscalía pide investigar los movimientos de 38 personas de la seguridad marroquí en Ceuta",
-"url": "https://www.infolibre.es/justicia/fiscalia-pide-investigar-movimientos-38-personas-seguridad-marroqui-ceuta_1_2242913.html",
-"fecha": "2026-12-17T14:57+00:00"
+"medio": "elDiario.es",
+"titulo": "El Frente Amplio pide al PSOE que le ceda uno de los cuatro puestos de la izquierda en la Mesa del Congreso",
+"url": "https://www.eldiario.es/politica/frente-amplio-pide-psoe-le-ceda-cuatro-puestos-izquierda-mesa-congreso_1_13744604.html",
+"fecha": "2026-12-17T15:57+00:00"
 },
 {
 "medio": "Libertad Digital",
-"titulo": "La Fiscalía pide investigar a 38 supuestos agentes de inteligencia marroquíes que organizaron la invasión de Ceuta",
-"url": "https://www.libertaddigital.com/espana/2026-12-17/la-fiscalia-pide-investigar-a-38-supuestos-agentes-de-inteligencia-marroquies-que-organizaron-la-invasion-de-ceuta-7506961/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-17T15:14+00:00"
+"titulo": "El PSOE aspira a controlar cuatro puestos de la Mesa del Congreso frente a la mayoría de PP y Vox",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-15/el-psoe-aspira-a-controlar-cuatro-puestos-de-la-mesa-del-congreso-frente-a-la-mayoria-de-pp-y-vox-7506017/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-15T19:33+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Frente Amplio plantea al PSOE un pacto para tener un puesto en la Mesa del Congreso",
+"url": "https://theobjective.com/espana/politica/2026-12-17/frente-amplio-psoe-pacto-mesa-congreso/",
+"fecha": "2026-12-17T17:56+00:00"
 }
 ]
 },
@@ -1344,12 +1392,12 @@
 "temas": [],
 "comunes": [
 "gonzalez",
-"nunca",
 "felipe",
+"nunca",
+"militancia",
+"partido",
 "suspendera",
 "psoe",
-"partido",
-"militancia",
 "desafia"
 ],
 "titulares": [
@@ -1387,117 +1435,18 @@
 },
 {
 "medios": 5,
-"desde": "2026-12-14T18:37+00:00",
-"hasta": "2026-12-15T19:35+00:00",
-"temas": [],
-"comunes": [
-"gobierno",
-"vox",
-"politicas",
-"decide",
-"europeo",
-"feijoo",
-"estaremos",
-"avisa"
-],
-"titulares": [
-{
-"medio": "El Mundo",
-"titulo": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
-"url": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-"fecha": "2026-12-14T18:47+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Vox amenaza a Feijóo: \"Si el Partido Popular Europeo decide las políticas del PP, no estaremos en ese gobierno\"",
-"url": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
-"fecha": "2026-12-14T18:50+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Vox advierte de que no entrará a un Gobierno de Feijóo si es el PPE \"quien decide sus políticas\"",
-"url": "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
-"fecha": "2026-12-14T18:41+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Vox avisa que si el PP europeo “decide las políticas del PP”, no entrarán en el gobierno",
-"url": "https://www.lavanguardia.com/politica/20261214/11708439/vox-avisa-pp-europeo-decide-politicas-pp-entraran-gobierno.html",
-"fecha": "2026-12-14T18:37+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Vox, a Feijóo: «Si el PP europeo decide las políticas del PP, no estaremos en ese gobierno»",
-"url": "https://theobjective.com/espana/politica/2026-12-14/vox-feijoo-pp-europeo-politicas-pp-no-estaremos-gobierno/",
-"fecha": "2026-12-14T18:42+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-14T20:48+00:00",
-"hasta": "2026-12-16T12:12+00:00",
-"temas": [
-"pensiones",
-"energia"
-],
-"comunes": [
-"positivo",
-"local",
-"drogas",
-"policia",
-"badajoz",
-"jefe",
-"oficial",
-"accidente"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "El jefe de la Policía Local de Badajoz da positivo en drogas tras estrellar un coche oficial contra un árbol",
-"url": "https://www.abc.es/espana/extremadura/jefe-policia-local-badajoz-positivo-drogas-tras-20261215105608-nt.html",
-"fecha": "2026-12-15T09:56+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Aprobada la suspensión del jefe de la Policía Local de Badajoz tras dar positivo en drogas",
-"url": "https://www.eldebate.com/espana/20261216/aprobada-suspension-jefe-policia-local-badajoz-dar-positivo-drogas_492340.html",
-"fecha": "2026-12-16T12:12+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "El superintendente de la Policía Local de Badajoz, positivo por drogas tras un accidente de tráfico con el coche oficial",
-"url": "https://www.elmundo.es/espana/extremadura/2026/12/14/6b206e75e85ece69038b4572.html",
-"fecha": "2026-12-14T22:49+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El jefe de la Policía Local de Badajoz positivo en drogas tras un accidente de tráfico",
-"url": "https://www.larazon.es/espana/jefe-policia-local-badajoz-positivo-drogas-accidente-trafico_202612156b20fbc1086add055febc0d0.html",
-"fecha": "2026-12-15T08:35+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El jefe de la Policía Local de Badajoz da positivo en drogas tras un accidente con un coche oficial",
-"url": "https://theobjective.com/sociedad/suceso/2026-12-14/jefe-policia-local-badajoz-positivo-drogas-accidente-coche-oficial/",
-"fecha": "2026-12-14T20:48+00:00"
-}
-]
-},
-{
-"medios": 5,
 "desde": "2026-12-16T11:21+00:00",
 "hasta": "2026-12-16T13:50+00:00",
 "temas": [],
 "comunes": [
-"rajoy",
-"responsabilidades",
-"hace",
 "politicas",
+"rajoy",
+"hace",
+"responsabilidades",
 "sustanciaron",
 "cuantos",
 "kitchen",
-"fernandez"
+"respeta"
 ],
 "titulares": [
 {
@@ -1538,12 +1487,12 @@
 "hasta": "2026-12-16T14:36+00:00",
 "temas": [],
 "comunes": [
+"soria",
 "dominican",
 "play",
-"soria",
 "don",
-"policia",
 "detenidos",
+"policia",
 "madrid",
 "logrono"
 ],
@@ -1582,49 +1531,51 @@
 },
 {
 "medios": 5,
-"desde": "2026-12-15T05:00+00:00",
-"hasta": "2026-12-16T15:48+00:00",
-"temas": [],
+"desde": "2026-12-15T13:41+00:00",
+"hasta": "2026-12-16T16:24+00:00",
+"temas": [
+"impuestos"
+],
 "comunes": [
-"bien",
-"mal",
-"rajoy",
+"diaz",
+"fernandez",
+"prision",
+"numero",
+"barcenas",
+"condenados",
 "kitchen",
-"decisiones",
-"parezcan",
-"respeto",
-"sentencia"
+"exministro"
 ],
 "titulares": [
 {
-"medio": "ABC",
-"titulo": "Rajoy, tras la condena a Fernández Díaz por la 'Kitchen': «Respeto las decisiones judiciales, me parezcan bien o mal»",
-"url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
-"fecha": "2026-12-16T15:48+00:00"
+"medio": "20minutos",
+"titulo": "El PSOE solicitará la entrada inmediata en prisión de Fernández Díaz y su ex número dos, condenados por el caso Kitchen",
+"url": "https://www.20minutos.es/nacional/psoe-solicitara-entrada-inmediata-prision-fernandez-diaz-su-ex-numero-dos-condenados-por-caso-kitchen_7074117_0.html",
+"fecha": "2026-12-16T09:46+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Condenados a 12 años de prisión el exministro Fernández Díaz y su 'número 2' por el espionaje contra Luis Bárcenas",
+"url": "https://www.elespanol.com/espana/tribunales/20261215/condenados-anos-prision-exministro-fernandez-diaz-numero-espionaje-barcenas/1003744495558_0.html",
+"fecha": "2026-12-15T13:41+00:00"
 },
 {
 "medio": "El País",
-"titulo": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-"url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
-"fecha": "2026-12-16T12:52+00:00"
+"titulo": "El PSOE pedirá la inmediata entrada en prisión del exministro Fernández Díaz y su ‘número dos’ por la Kitchen",
+"url": "https://elpais.com/espana/2026-12-16/el-psoe-pedira-la-inmediata-entrada-en-prision-del-exministro-fernandez-diaz-y-su-numero-dos-por-la-kitchen.html",
+"fecha": "2026-12-16T14:41+00:00"
 },
 {
-"medio": "elDiario.es",
-"titulo": "Rajoy afirma que \"respeta\" la sentencia contra la operación Kitchen le parezca \"bien o mal\"",
-"url": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html",
-"fecha": "2026-12-16T11:24+00:00"
+"medio": "Europa Press",
+"titulo": "La AN señala que Fernández Díaz participó en el espionaje a Bárcenas para \"alterar\" el 'caso Gürtel' a favor del PP",
+"url": "https://www.europapress.es/nacional/noticia-an-senala-fernandez-diaz-participo-espionaje-barcenas-accedio-informacion-podia-comprometer-pp-20261215181107.html",
+"fecha": "2026-12-15T17:11+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "Maragall, para bien y para mal",
-"url": "https://www.lavanguardia.com/politica/20261215/11708418/maragall-mal.html",
-"fecha": "2026-12-15T05:00+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Rajoy, tras la condena a Fernández Díaz por el ‘caso Kitchen’: «Respeto las decisiones judiciales, me parezcan bien o mal»",
-"url": "https://okdiario.com/espana/rajoy-condena-fernandez-diaz-caso-kitchen-respeto-decisiones-judiciales-parezcan-bien-o-mal-21413731",
-"fecha": "2026-12-16T12:16+00:00"
+"medio": "La Razón",
+"titulo": "Bárcenas no pedirá la prisión para los condenados en Kitchen y el fiscal estudia qué hará",
+"url": "https://www.larazon.es/espana/barcenas-pedira-prision-condenados-kitchen-fiscal-estudia-que-hara_202612166b22a5fc13cce313d612cab5.html",
+"fecha": "2026-12-16T14:53+00:00"
 }
 ]
 },
@@ -1636,8 +1587,8 @@
 "territorio"
 ],
 "comunes": [
-"barcelona",
 "maragall",
+"barcelona",
 "pasqual"
 ],
 "titulares": [
@@ -1681,11 +1632,11 @@
 "igualdad"
 ],
 "comunes": [
-"violencia",
-"compartida",
 "custodia",
-"genero",
+"compartida",
+"violencia",
 "casos",
+"genero",
 "constitucional",
 "abre",
 "puerta"
@@ -1725,6 +1676,58 @@
 },
 {
 "medios": 5,
+"desde": "2026-12-17T14:23+00:00",
+"hasta": "2026-12-17T15:58+00:00",
+"temas": [
+"inmigracion",
+"impuestos",
+"defensa"
+],
+"comunes": [
+"pide",
+"ceuta",
+"investigar",
+"fiscalia",
+"personas",
+"movimientos",
+"seguridad",
+"vinculadas"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "La Fiscalía pide investigar los movimientos de espías y agentes de Marruecos presentes en Ceuta durante la entrada masiva",
+"url": "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html",
+"fecha": "2026-12-17T15:58+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Fiscalía pide investigar a 38 personas vinculadas a la seguridad marroquí por la invasión a Ceuta",
+"url": "https://www.eldebate.com/espana/20261217/fiscalia-pide-investigar-38-personas-vinculadas-seguridad-marroqui-invasion-ceuta_492857.html",
+"fecha": "2026-12-17T14:23+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La Fiscalía pide investigar los movimientos de 38 personas vinculadas con \"organismos de seguridad marroquíes\" ante la entrada masiva en Ceuta",
+"url": "https://www.elmundo.es/espana/2026/12/17/6b23f14321efa04b4f8b4578.html",
+"fecha": "2026-12-17T14:46+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Fiscalía pide investigar los movimientos de 38 personas vinculadas con Marruecos ante la entrada masiva en Ceuta",
+"url": "https://www.europapress.es/nacional/noticia-fiscalia-pide-investigar-movimientos-38-personas-vinculadas-marruecos-entrada-masiva-ceuta-20261217152916.html",
+"fecha": "2026-12-17T14:29+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "La Fiscalía pide investigar los movimientos de 38 personas de la seguridad marroquí en Ceuta",
+"url": "https://www.infolibre.es/justicia/fiscalia-pide-investigar-movimientos-38-personas-seguridad-marroqui-ceuta_1_2242913.html",
+"fecha": "2026-12-17T14:57+00:00"
+}
+]
+},
+{
+"medios": 5,
 "desde": "2026-12-15T07:27+00:00",
 "hasta": "2026-12-17T17:10+00:00",
 "temas": [
@@ -1732,10 +1735,10 @@
 "territorio"
 ],
 "comunes": [
-"ultima",
-"hora",
 "politica",
+"hora",
 "directo",
+"ultima",
 "vox",
 "actualidad",
 "gobierno",
@@ -1776,49 +1779,51 @@
 },
 {
 "medios": 5,
-"desde": "2026-12-15T19:33+00:00",
-"hasta": "2026-12-17T17:56+00:00",
-"temas": [],
+"desde": "2026-12-17T10:46+00:00",
+"hasta": "2026-12-17T18:29+00:00",
+"temas": [
+"pensiones"
+],
 "comunes": [
-"mesa",
-"frente",
-"congreso",
-"psoe",
-"amplio",
-"cuatro",
-"puestos",
-"tener"
+"franco",
+"fundacion",
+"proceso",
+"francisco",
+"jueza",
+"extinguir",
+"civil",
+"suspende"
 ],
 "titulares": [
 {
-"medio": "El Debate",
-"titulo": "Frente Amplio plantea al PSOE un pacto para tener un puesto en la Mesa del Congreso",
-"url": "https://www.eldebate.com/espana/20261217/frente-amplio-plantea-psoe-pacto-tener-puesto-mesa-congreso_492929.html",
-"fecha": "2026-12-17T16:33+00:00"
+"medio": "20minutos",
+"titulo": "Una jueza suspende el proceso civil para extinguir la Fundación Francisco Franco",
+"url": "https://www.20minutos.es/nacional/una-jueza-suspende-proceso-civil-para-extinguir-fundacion-francisco-franco_7074688_0.html",
+"fecha": "2026-12-17T10:46+00:00"
 },
 {
-"medio": "El Mundo",
-"titulo": "Frente Amplio propone a su diputada Carme Gomila como miembro de la Mesa del Congreso",
-"url": "https://www.elmundo.es/espana/2026/12/17/6b2418d1fdddffa3168b45a4.html",
-"fecha": "2026-12-17T17:16+00:00"
+"medio": "Europa Press",
+"titulo": "Una jueza frena el proceso para extinguir la Fundación Franco tras la suspensión cautelar de la resolución del Gobierno",
+"url": "https://www.europapress.es/nacional/noticia-jueza-frena-proceso-extinguir-fundacion-franco-suspension-cautelar-resolucion-gobierno-20261217142839.html",
+"fecha": "2026-12-17T13:28+00:00"
 },
 {
-"medio": "elDiario.es",
-"titulo": "El Frente Amplio pide al PSOE que le ceda uno de los cuatro puestos de la izquierda en la Mesa del Congreso",
-"url": "https://www.eldiario.es/politica/frente-amplio-pide-psoe-le-ceda-cuatro-puestos-izquierda-mesa-congreso_1_13744604.html",
-"fecha": "2026-12-17T15:57+00:00"
+"medio": "infoLibre",
+"titulo": "La jueza que debe decidir la extinción de la Fundación Francisco Franco suspende el proceso civil",
+"url": "https://www.infolibre.es/politica/jueza-debe-decidir-extincion-fundacion-francisco-franco-suspende-proceso-civil_1_2242895.html",
+"fecha": "2026-12-17T11:19+00:00"
 },
 {
-"medio": "Libertad Digital",
-"titulo": "El PSOE aspira a controlar cuatro puestos de la Mesa del Congreso frente a la mayoría de PP y Vox",
-"url": "https://www.libertaddigital.com/espana/politica/2026-12-15/el-psoe-aspira-a-controlar-cuatro-puestos-de-la-mesa-del-congreso-frente-a-la-mayoria-de-pp-y-vox-7506017/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-15T19:33+00:00"
+"medio": "OKdiario",
+"titulo": "Una juez paraliza la extinción de la Fundación Franco y frena al Gobierno tras el varapalo de la Audiencia Nacional",
+"url": "https://okdiario.com/espana/juez-paraliza-extincion-fundacion-franco-frena-gobierno-varapalo-audiencia-21424368",
+"fecha": "2026-12-17T18:29+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "Frente Amplio plantea al PSOE un pacto para tener un puesto en la Mesa del Congreso",
-"url": "https://theobjective.com/espana/politica/2026-12-17/frente-amplio-psoe-pacto-mesa-congreso/",
-"fecha": "2026-12-17T17:56+00:00"
+"titulo": "Una juez suspende el proceso civil para extinguir la Fundación Francisco Franco",
+"url": "https://theobjective.com/espana/tribunales/2026-12-17/juez-suspende-extinguir-fundacion-franco/",
+"fecha": "2026-12-17T10:50+00:00"
 }
 ]
 },
@@ -1828,9 +1833,9 @@
 "hasta": "2026-12-15T09:51+00:00",
 "temas": [],
 "comunes": [
-"president",
+"gracias",
 "pasqual",
-"gracias"
+"president"
 ],
 "titulares": [
 {
@@ -1867,12 +1872,12 @@
 "defensa"
 ],
 "comunes": [
-"paso",
-"direccion",
 "buena",
+"direccion",
+"venezuela",
 "feijoo",
-"indultos",
-"venezuela"
+"paso",
+"indultos"
 ],
 "titulares": [
 {
@@ -1903,55 +1908,16 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-14T19:58+00:00",
-"hasta": "2026-12-15T11:49+00:00",
-"temas": [],
-"comunes": [
-"ortiz",
-"sanchez",
-"indultar",
-"garcia",
-"feijoo"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El Gobierno no descarta indultar a García Ortiz la semana que viene pese a la oposición expresa de Feijóo en su reunión con Sánchez",
-"url": "https://www.20minutos.es/nacional/gobierno-no-descarta-indultar-garcia-ortiz-semana-que-viene-pese-oposicion-expresa-feijoo-su-reunion-con-sanchez_7073692_0.html",
-"fecha": "2026-12-15T11:49+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Compromís presiona a Sánchez para indultar a García Ortiz por Navidad",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261215/compromis-presiona-sanchez-indultar-garcia-ortiz-navidad_491845.html",
-"fecha": "2026-12-15T10:53+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El PP “toma nota” del silencio de Sánchez al pedirle Feijóo no indultar a García Ortiz",
-"url": "https://www.lavanguardia.com/politica/20261215/11708768/pp-toma-nota-silencio-sanchez-pedirle-feijoo-indultar-garcia-ortiz.html",
-"fecha": "2026-12-15T08:08+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Sánchez se niega a garantizar a Feijóo que no vaya a indultar a García Ortiz",
-"url": "https://okdiario.com/espana/sanchez-niega-garantizar-feijoo-que-no-vaya-indultar-garcia-ortiz-21399664",
-"fecha": "2026-12-14T19:58+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-12-15T10:02+00:00",
 "hasta": "2026-12-15T12:34+00:00",
 "temas": [],
 "comunes": [
-"andic",
 "caida",
 "reconstruyen",
+"andic",
 "mossos",
-"jonathan",
 "presencia",
+"jonathan",
 "drones",
 "montserrat"
 ],
@@ -1990,13 +1956,13 @@
 "justicia"
 ],
 "comunes": [
-"partido",
 "condena",
-"somos",
 "lawfare",
+"partido",
+"somos",
 "justicia",
-"fernandez",
 "diaz",
+"fernandez",
 "accion"
 ],
 "titulares": [
@@ -2035,11 +2001,11 @@
 "justicia"
 ],
 "comunes": [
-"indulto",
 "fiscal",
+"indulto",
 "general",
-"deja",
 "estado",
+"deja",
 "gobierno"
 ],
 "titulares": [
@@ -2077,14 +2043,14 @@
 "defensa"
 ],
 "comunes": [
-"feijoo",
 "venezuela",
-"rodriguez",
-"haya",
-"delcy",
-"elecciones",
+"feijoo",
 "vamos",
-"libres"
+"libres",
+"parar",
+"delcy",
+"haya",
+"rodriguez"
 ],
 "titulares": [
 {
@@ -2115,6 +2081,51 @@
 },
 {
 "medios": 4,
+"desde": "2026-12-15T08:56+00:00",
+"hasta": "2026-12-16T09:31+00:00",
+"temas": [
+"inmigracion",
+"territorio"
+],
+"comunes": [
+"canarias",
+"embarcaciones",
+"aguas",
+"tres",
+"inmigrantes",
+"rescatan",
+"proximas",
+"322"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Rescatados 322 migrantes en tres embarcaciones en aguas de Canarias",
+"url": "https://www.abc.es/espana/canarias/rescatados-322-migrantes-tres-embarcaciones-aguas-canarias-20261216100132-nt.html",
+"fecha": "2026-12-16T09:01+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Rescatan tres embarcaciones con 322 inmigrantes en aguas próximas a Canarias en las últimas horas",
+"url": "https://www.elconfidencial.com/espana/islas-canarias/2026-12-16/rescate-migrantes-canarias-salvamento-maritimo-1tna-1tps_4485378/",
+"fecha": "2026-12-16T08:41+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Rescatan tres embarcaciones con más de 300 migrantes en aguas próximas a Canarias",
+"url": "https://www.lavanguardia.com/politica/20261216/11709834/rescatan-tres-embarcaciones-mas-300-migrantes-aguas-proximas-canarias.html",
+"fecha": "2026-12-16T09:31+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Salvamento Marítimo rescata a 129 inmigrantes en dos embarcaciones en aguas de Canarias",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-15/salvamento-maritimo-rescata-129-inmigrantes-canarias/",
+"fecha": "2026-12-15T08:56+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-12-15T10:02+00:00",
 "hasta": "2026-12-16T10:47+00:00",
 "temas": [],
@@ -2122,10 +2133,10 @@
 "goya",
 "nominaciones",
 "2027",
+"arrasa",
 "negra",
 "record",
 "bola",
-"arrasa",
 "iguala"
 ],
 "titulares": [
@@ -2157,12 +2168,57 @@
 },
 {
 "medios": 4,
+"desde": "2026-12-15T08:35+00:00",
+"hasta": "2026-12-16T12:12+00:00",
+"temas": [
+"pensiones",
+"energia"
+],
+"comunes": [
+"positivo",
+"local",
+"badajoz",
+"drogas",
+"policia",
+"jefe",
+"accidente",
+"trafico"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "El jefe de la Policía Local de Badajoz da positivo en drogas tras estrellar un coche oficial contra un árbol",
+"url": "https://www.abc.es/espana/extremadura/jefe-policia-local-badajoz-positivo-drogas-tras-20261215105608-nt.html",
+"fecha": "2026-12-15T09:56+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Aprobada la suspensión del jefe de la Policía Local de Badajoz tras dar positivo en drogas",
+"url": "https://www.eldebate.com/espana/20261216/aprobada-suspension-jefe-policia-local-badajoz-dar-positivo-drogas_492340.html",
+"fecha": "2026-12-16T12:12+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El Ayuntamiento de Badajoz suspenderá de forma temporal al superintendente de la Policía Local que dio positivo en drogas en un accidente de tráfico",
+"url": "https://www.elmundo.es/espana/extremadura/2026/12/15/6b21662221efa03c088b4586.html",
+"fecha": "2026-12-15T16:22+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "El jefe de la Policía Local de Badajoz positivo en drogas tras un accidente de tráfico",
+"url": "https://www.larazon.es/espana/jefe-policia-local-badajoz-positivo-drogas-accidente-trafico_202612156b20fbc1086add055febc0d0.html",
+"fecha": "2026-12-15T08:35+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-12-16T08:10+00:00",
 "hasta": "2026-12-16T15:16+00:00",
 "temas": [],
 "comunes": [
-"desaparicion",
 "hombre",
+"desaparicion",
 "detenido",
 "palma",
 "mallorca",
@@ -2202,9 +2258,9 @@
 "hasta": "2026-12-16T15:47+00:00",
 "temas": [],
 "comunes": [
-"nacho",
-"vidal",
 "sexual",
+"vidal",
+"nacho",
 "agresion",
 "porno"
 ],
@@ -2241,8 +2297,8 @@
 "hasta": "2026-12-16T17:52+00:00",
 "temas": [],
 "comunes": [
-"plural",
 "sanchez",
+"plural",
 "espana",
 "diversa",
 "maragall",
@@ -2275,47 +2331,7 @@
 "fecha": "2026-12-16T14:24+00:00"
 }
 ]
-},
-{
-"medios": 4,
-"desde": "2026-12-14T20:23+00:00",
-"hasta": "2026-12-16T21:11+00:00",
-"temas": [],
-"comunes": [
-"maragall",
-"pasqual",
-"pais",
-"catalunya",
-"funeral",
-"generalitat"
-],
-"titulares": [
-{
-"medio": "Ara",
-"titulo": "Catalunya inicia amb solemnitat el comiat de país de Maragall",
-"url": "https://www.ara.cat/politica/govern/catalunya-inicia-solemnitat-comiat-pais-maragall_1_5944056.html",
-"fecha": "2026-12-15T19:52+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Acto de despedida a Pasqual Maragall, expresidente de la Generalitat de Catalunya, en directo",
-"url": "https://www.eldebate.com/espana/cataluna/20261215/acto-despedida-pasqual-maragall-expresidente-generalitat-catalunya-directo_492086.html",
-"fecha": "2026-12-15T17:21+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Catalunya despide con un funeral de país a Pasqual Maragall",
-"url": "https://www.lavanguardia.com/politica/20261215/11708459/catalunya-despide-funeral-pais-pasqual-maragall.html",
-"fecha": "2026-12-14T23:05+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La Generalitat de Illa prepara un funeral «de país» y «sin precedentes» para despedir a Pasqual Maragall",
-"url": "https://okdiario.com/espana/generalitat-cataluna-prepara-funeral-sin-precedentes-despedir-pasqual-maragall-21400546",
-"fecha": "2026-12-14T20:23+00:00"
-}
-]
 }
 ],
-"recogidas": 2472
+"recogidas": 2469
 }

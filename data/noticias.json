@@ -1,5 +1,461 @@
 [
 {
+"medio": "The Objective",
+"titulo": "ERC defiende que el Gobierno en funciones indulte al exfiscal: «Fue una condena política»",
+"url": "https://theobjective.com/espana/politica/2026-12-19/erc-gobierno-fiscal-condena-politica/",
+"fecha": "2026-12-19T12:38+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Vilà reivindica la pluralidad de lenguas y culturas de Barcelona en su primera misa como arzobispo",
+"url": "https://www.abc.es/espana/cataluna/vila-reivindica-pluralidad-lenguas-culturas-barcelona-primera-20261219133216-nt.html",
+"fecha": "2026-12-19T12:33+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Cuando el saber no ocupa edad gracias a la UCO: los particulares cicerones de la oculta Córdoba romana",
+"url": "https://www.abc.es/espana/andalucia/cordoba/saber-ocupa-edad-gracias-uco-particulares-cicerones-20261217070935-nts.html",
+"fecha": "2026-12-19T12:30+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Rueda resuelve el misterio del ‘Botafumeiro’ en el vídeo navideño del PP con Rajoy y Feijóo",
+"url": "https://theobjective.com/espana/politica/2026-12-19/rueda-misterio-botafumeiro-navidad-pp/",
+"fecha": "2026-12-19T12:27+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Muere un joven apuñalado en una reyerta en Valencia",
+"url": "https://www.abc.es/espana/comunidad-valenciana/muere-joven-apunalado-reyerta-valencia-20261219132435-nt.html",
+"fecha": "2026-12-19T12:24+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Audiencia Nacional archiva la causa contra Alejandro Betancourt",
+"url": "https://www.eldebate.com/espana/20261219/audiencia-nacional-archiva-causa-contra-alejandro-betancourt_493557.html",
+"fecha": "2026-12-19T12:20+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Vox presidirá la formación del nuevo Congreso con el diputado más longevo",
+"url": "https://www.larazon.es/espana/vox-presidira-formacion-nuevo-congreso-diputado-mas-longevo_202612196b26767de379b114e4e09f71.html",
+"fecha": "2026-12-19T12:20+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La Universidad de Santiago se negó a cambiar las fechas de los exámenes a una víctima de violencia de género",
+"url": "https://www.abc.es/espana/galicia/universidad-santiago-nego-cambiar-fechas-examenes-victima-20261219124736-nt.html",
+"fecha": "2026-12-19T12:18+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "Alberto Sanagustín, médico: \"Tu velocidad al caminar es casi una radiografía de tu estado general, si es ágil con más de 60 años, estás envejeciendo muy bien\"",
+"url": "https://www.cope.es/actualidad/salud-bienestar/noticias/alberto-sanagustin-medico-velocidad-caminar-radiografia-general-agil-60-anos-envejeciendo-20261219_3496016.html",
+"fecha": "2026-12-19T12:16+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Carmen Crespo deja Bruselas esta semana para tomar posesión como diputada del Congreso",
+"url": "https://www.abc.es/espana/andalucia/carmen-crespo-deja-bruselas-tomar-posesion-diputada-20261219124456-nts.html",
+"fecha": "2026-12-19T12:15+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Sánchez pide prudencia por el temporal marítimo ante el aviso rojo en el norte de España",
+"url": "https://theobjective.com/espana/politica/2026-12-19/sanchez-prudencia-temporal-maritimo/",
+"fecha": "2026-12-19T12:15+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Rueda busca el Botafumeiro y Rajoy le da una pista: «Si no está donde estaba, estará en otro sitio»",
+"url": "https://www.abc.es/espana/galicia/rueda-busca-botafumeiro-rajoy-pista-sitio-20261219131109-nt.html",
+"fecha": "2026-12-19T12:12+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Una onada de ciberatacs afecta empreses i institucions",
+"url": "https://www.ara.cat/economia/tecnologia/onada-ciberatacs-afecta-empreses-institucions_1_5948594.html",
+"fecha": "2026-12-19T12:12+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Pablo Iglesias propone un 'crowdfunding' para pagar a quien le «rompa la cara» a Vito Quiles",
+"url": "https://www.eldebate.com/espana/20261219/pablo-iglesias-propone-crowdfunding-pagar-quien-le-rompa-cara-vito-quiles_493553.html",
+"fecha": "2026-12-19T12:08+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Más de 2.000 candidatos se examinan para 144 plazas de Renfe de operadores",
+"url": "https://theobjective.com/economia/2026-12-19/candidatos-examinan-plazas-renfe-operadores/",
+"fecha": "2026-12-19T12:07+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "La Policía despliega una gran operación para buscar invasores ocultos en 'pisos patera' de la barriada del Príncipe en Ceuta",
+"url": "https://www.elespanol.com/espana/20261219/policia-despliega-gran-operacion-buscar-invasores-ocultos-pisos-patera-barriada-ceuti-principe/1003744500881_0.html",
+"fecha": "2026-12-19T12:05+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "¿Por qué es tan esponjoso el panettone? La explicación científica",
+"url": "https://www.abc.es/espana/comunidad-valenciana/esponjoso-panettone-20261219125802-nt.html",
+"fecha": "2026-12-19T12:02+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La provincia gallega que más dinero juega en la Lotería de Navidad supera los 100 euros por habitante",
+"url": "https://www.eldebate.com/espana/galicia/20261219/provincia-gallega-dinero-juega-loteria-navidad-supera-100-euros-habitante_493550.html",
+"fecha": "2026-12-19T12:01+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Waterloo després de Puigdemont: “Teníem una bona relació de veïns”",
+"url": "https://www.ara.cat/politica/waterloo-despres-puigdemont-teniem-bona-relacio-veins_1_5947880.html",
+"fecha": "2026-12-19T12:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "L’URSS se’n va anar fa 35 anys",
+"url": "https://www.ara.cat/internacional/russia/l-urss-n-35-anys_129_5946991.html",
+"fecha": "2026-12-19T12:00+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "La fàbrica catalana que no emet CO2",
+"url": "https://empreses.ara.cat/empreses/fabrica-catalana-no-emet-co2_1_5945247.html",
+"fecha": "2026-12-19T12:00+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
+"url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
+"fecha": "2026-12-19T11:59+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Casi 500 piezas de jamón sin garantías sanitarias: tres detenidos en Córdoba por un fraude alimentario",
+"url": "https://www.abc.es/espana/andalucia/cordoba/500-piezas-jamon-garantias-sanitarias-tres-detenidos-20261219125324-nts.html",
+"fecha": "2026-12-19T11:53+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Muere apuñalado un joven en una reyerta en Bolbaite (Valencia)",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-19/muere-apunalado-joven-pelea-valencia/",
+"fecha": "2026-12-19T11:52+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El Ayuntamiento de Castellón recepciona las obras de la nueva iluminación en los accesos a urbanizaciones",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/ayuntamiento-castellonrecepciona-obras-nueva-iluminacion-accesos-urbanizaciones_493549.html",
+"fecha": "2026-12-19T11:51+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Dos profesores de FP españoles se colocan entre los finalistas de los Premios de Educación Global 2027",
+"url": "https://www.elmundo.es/espana/2026/12/19/6b26647afc6c8301228b45b5.html",
+"fecha": "2026-12-19T11:50+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La UE da una «patada» al afán antitrasvases de Page y Sánchez: «Retener agua y compartirla entre regiones»",
+"url": "https://www.abc.es/espana/comunidad-valenciana/alicante/ue-patada-afan-antitrasvases-page-sanchez-retener-20261219115525-nt.html",
+"fecha": "2026-12-19T11:49+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "«Flama: Un any de foc i música» unirá música, danza y pólvora en el recinto de mascletaes de Castellón",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/flama-any-foc-i-musica-unira-musica-danza-polvora-recinto-mascletaes-castellon_493547.html",
+"fecha": "2026-12-19T11:49+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Policía Local de Sevilla salva la vida a un cura que había sufrido un infarto en la iglesia de la Magdalena",
+"url": "https://www.eldebate.com/espana/andalucia/sevilla/20261219/policia-local-sevilla-salva-vida-cura-habia-sufrido-infarto-iglesia-magdalena_493545.html",
+"fecha": "2026-12-19T11:48+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Matan a puñaladas a un joven en una reyerta entre dos bandas en Bobaite (Valencia)",
+"url": "https://okdiario.com/comunidad-valenciana/muere-apunalado-hombre-reyerta-dos-grupos-jovenes-bolbaite-valencia-21432156",
+"fecha": "2026-12-19T11:45+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Diputación de Castellón financia con 1,6 millones de euros los suministros en el Santuario de Sant Joan de Penyagolosa",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/diputacion-castellonfinancia-16-millones-euros-suministros-santuario-sant-joan-penyagolosa_493546.html",
+"fecha": "2026-12-19T11:43+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El PP propone que Mari Luz Rokiski y Miguel Ángel Troitiño sean hijos ilustres de Cuenca",
+"url": "https://www.abc.es/espana/castilla-la-mancha/pp-propone-mari-luz-rokiski-miguel-angel-20261219123844-nt.html",
+"fecha": "2026-12-19T11:38+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Los desafíos del futuro Gobierno en defensa: ciberseguridad y una Directiva de Seguridad Nacional",
+"url": "https://www.larazon.es/espana/desafios-futuro-gobierno-defensa-ciberseguridad-directiva-seguridad-nacional_202612196b266cb2e379b114e4e09aa3.html",
+"fecha": "2026-12-19T11:38+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Junts pide una consulta sobre el espacio de Barcelona con el nombre de Pasqual Maragall",
+"url": "https://theobjective.com/espana/politica/2026-12-19/junts-barcelona-nombre-pasqual-maragall/",
+"fecha": "2026-12-19T11:37+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Alerta roja en la costa cantábrica por el temporal marítimo: la Aemet señala olas gigantes y vientos huracanados",
+"url": "https://www.20minutos.es/nacional/alerta-roja-costa-cantabrica-por-temporal-maritimo-aemet-senala-olas-gigantes-vientos-huracanados_7075645_0.html",
+"fecha": "2026-12-19T11:36+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Por qué no hay sorteo de Lotería Nacional este sábado 19 de diciembre",
+"url": "https://www.20minutos.es/nacional/por-que-no-hay-sorteo-loteria-nacional-este-sabado-19-diciembre_7075657_0.html",
+"fecha": "2026-12-19T11:36+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El mapa de la Andalucía despoblada se ensancha hasta los 424 municipios",
+"url": "https://www.abc.es/espana/andalucia/mapa-andalucia-despoblada-dibuja-424-municipios-20261219120428-nts.html",
+"fecha": "2026-12-19T11:35+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "José Luis Díaz Mariscal, director general de Juguettos: «Pokémon está siendo uno de los grandes fenómenos de esta Navidad»",
+"url": "https://www.abc.es/espana/andalucia/jose-luis-diaz-mariscal-director-general-juguettos-20261219123216-nts.html",
+"fecha": "2026-12-19T11:33+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La falta de relevo generacional entre los cazadores hace descender las licencias de armas",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261219/falta-relevo-generacional-entre-cazadores-hace-descender-licencias-armas_493538.html",
+"fecha": "2026-12-19T11:32+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "José Elías, empresario catalán: «No me siento querido como empresario en España y se me quitan las ganas de trabajar para ser criticado. Si pudiera pirarme de este país, lo haría»",
+"url": "https://www.abc.es/espana/cataluna/jose-elias-empresario-catalan-siento-querido-empresario-20261220123000-nt.html",
+"fecha": "2026-12-19T11:30+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Comprobar Lotería Nacional: resultados de hoy, sábado 19 de diciembre de 2026",
+"url": "https://www.20minutos.es/nacional/comprobar-loteria-nacional-resultados-hoy-sabado-19-diciembre-2026_7075658_0.html",
+"fecha": "2026-12-19T11:30+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+"url": "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html",
+"fecha": "2026-12-19T11:29+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "La Guardia Civil detiene al gerente de un club de Cartagena por tráfico de dogas",
+"url": "https://www.elconfidencial.com/espana/2026-12-19/guardia-civil-detiene-gerente-cocaina-cartagena-1tna-1tps_4488326/",
+"fecha": "2026-12-19T11:28+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "La Policía despliega un operativo para localizar a inmigrantes ilegales en pisos patera de Ceuta",
+"url": "https://okdiario.com/espana/policia-despliega-operativo-localizar-inmigrantes-ilegales-pisos-patera-ceuta-21434698",
+"fecha": "2026-12-19T11:28+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Regalos de Navidad, lotería y el 'chalé de Rita': las claves de la acusación del caso Azud",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/regalos-navidad-loteria-chale-rita-claves-acusacion-caso-azud_493533.html",
+"fecha": "2026-12-19T11:28+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Tres personas resultan heridas en San Javier (Murcia) tras volcar el turismo en el que viajaban",
+"url": "https://www.elconfidencial.com/espana/2026-12-19/accidente-trafico-san-javier-heridas-1tna-1tps_4488325/",
+"fecha": "2026-12-19T11:27+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Tenerife refuerza su modelo turístico de calidad y abre nuevas rutas directas con Norteamérica",
+"url": "https://www.libertaddigital.com/canarias/2026-12-19/tenerife-refuerza-su-modelo-turistico-de-calidad-y-abre-nuevas-rutas-directas-con-norteamerica-7507656/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-19T11:27+00:00"
+},
+{
+"medio": "Ara",
+"titulo": "Per què uns falsos policies van raptar per la força un home enmig de l’AP-7?",
+"url": "https://www.ara.cat/societat/successos/falsos-policies-raptar-forca-home-enmig-l-ap-7_1_5948601.html",
+"fecha": "2026-12-19T11:26+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Una marea de papanoeles en moto inunda las calles de Madrid por una buena causa",
+"url": "https://www.eldebate.com/espana/madrid/20261219/marea-papanoeles-moto-inunda-calles-madrid-buena-causa_493537.html",
+"fecha": "2026-12-19T11:24+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Localizan en buen estado a la menor de 13 años desaparecida en Arona",
+"url": "https://www.libertaddigital.com/canarias/2026-12-19/localizan-en-buen-estado-a-la-menor-de-13-anos-desaparecida-en-arona-7507654/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-19T11:22+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El refugio de Jorge Cadaval (Los Morancos) en Sevilla: una casa con vistas al Guadalquivir, huerto y piscina",
+"url": "https://okdiario.com/andalucia/refugio-jorge-cadaval-morancos-sevilla-casa-vistas-guadalquivir-huerto-piscina-21419984",
+"fecha": "2026-12-19T11:22+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La Asociación Cultural Montes de Toledo celebrará en 2027 su medio siglo de historia",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/asociacion-cultural-montes-toledo-celebrara-2027-medio-20261219121946-nt.html",
+"fecha": "2026-12-19T11:19+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La marcha de Ezcurra y Crespo al Congreso agita las filas del PP en Bruselas",
+"url": "https://theobjective.com/espana/politica/2026-12-19/salida-alma-ezcurra-pp-bruselas-cambios/",
+"fecha": "2026-12-19T11:17+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "La Policía lanza una operación para localizar inmigrantes en 'pisos patera' en Ceuta",
+"url": "https://www.eldebate.com/espana/20261219/policia-lanza-operacion-localizar-inmigrantes-pisos-patera-ceuta_493521.html",
+"fecha": "2026-12-19T11:16+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Extorsionan a un conductor tras un accidente de tráfico en Palma: «Como no pagues te voy a matar»",
+"url": "https://www.eldebate.com/espana/baleares/20261219/extorsionan-conductor-accidente-trafico-palmacomo-no-pagues-te-matar_493535.html",
+"fecha": "2026-12-19T11:15+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Margarita Robles condecora a 14 militares por su \"permanente\" compromiso con Líbano",
+"url": "https://www.larazon.es/espana/margarita-robles-condecora-14-militares-permanente-compromiso-libano_202612196b266742187d0d4959bb6ac0.html",
+"fecha": "2026-12-19T11:15+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Alfonso Muñoz, funcionario de la Seguridad Social, avisa: «Jubilarse no significa necesariamente dejar de trabajar en todos los casos»",
+"url": "https://www.abc.es/espana/andalucia/cordoba/alfonso-munoz-funcionario-seguridad-social-avisa-jubilarse-20261219121304-nts.html",
+"fecha": "2026-12-19T11:14+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
+"url": "https://www.abc.es/espana/andalucia/vuelo-sevillaalmeria-crece-pone-luz-apagon-ferroviario-20261219142141-nts.html",
+"fecha": "2026-12-19T11:13+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Condenado un soldado de EEUU por lucrarse con apuestas sobre la captura de Maduro",
+"url": "https://theobjective.com/espana/tribunales/2026-12-19/condenado-fraude-soldado-eeuu-apuesta-maduro/",
+"fecha": "2026-12-19T11:10+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El PP de Galicia presenta su tradicional vídeo de Navidad: Rueda, Feijóo y Rajoy en busca del botafumeiro desaparecido",
+"url": "https://okdiario.com/espana/pp-galicia-presenta-tradicional-video-navidad-rueda-feijoo-rajoy-busca-del-botafumeiro-desaparecido-21434461",
+"fecha": "2026-12-19T11:08+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El sector del vino de Castilla-La Mancha recibe más de 900 millones en ayudas en una década",
+"url": "https://www.abc.es/espana/castilla-la-mancha/sector-vino-castillala-mancha-recibe-900-millones-20261219120249-nt.html",
+"fecha": "2026-12-19T11:02+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Los presidentes autonómicos ponen deberes a Feijóo y conforman su 'lista de deseos': reforma de la financiación y Presupuestos",
+"url": "https://www.larazon.es/espana/presidentes-autonomicos-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-presupuestos_202612196b2663eb182d56027db4c35b.html",
+"fecha": "2026-12-19T11:01+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "La innovación educativa de Castilla y León, en la final del premio mundial de la enseñanza",
+"url": "https://www.abc.es/espana/castilla-leon/innovacion-educativa-castilla-leon-final-premio-mundial-20261219115408-nt.html",
+"fecha": "2026-12-19T10:55+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Tragedia en Mallorca: dos jóvenes mueren al estrellarse un Porsche contra un árbol",
+"url": "https://www.eldebate.com/espana/baleares/20261219/tragedia-mallorca-dos-jovenes-mueren-estrellarse-porsche-contra-arbol_493529.html",
+"fecha": "2026-12-19T10:55+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "La Policía despliega una operación para localizar a inmigrantes en 'pisos patera' en Ceuta",
+"url": "https://www.elconfidencial.com/espana/2026-12-19/operacion-pisos-patera-ceuta-inmigrantes-1tna-1tps_4488311/",
+"fecha": "2026-12-19T10:53+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Muere apuñalado un joven en una pelea multitudinaria en un pueblo de Valencia",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/muere-apunalado-joven-pelea-multitudinaria-pueblo-valencia_493527.html",
+"fecha": "2026-12-19T10:53+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Desarticulan en Galicia una red que distribuía por España carne de animales enfermos y no apta para el consumo humano",
+"url": "https://www.eldebate.com/espana/galicia/20261219/desarticulan-red-galicia-distribuia-espana-carne-animales-enfermos-no-aptos-consumo_493524.html",
+"fecha": "2026-12-19T10:50+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Los usuarios del AVE de Segovia estallan contra Renfe ante una nueva incidencia en la infraestructura ferroviaria",
+"url": "https://www.eldebate.com/espana/castilla-y-leon/20261219/usuarios-ave-segovia-estallan-contra-renfe-ante-nueva-incidencia-infraestructura-ferroviaria_493525.html",
+"fecha": "2026-12-19T10:49+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La Policía despliega una operación para localizar a inmigrantes en 'pisos patera' en Ceuta",
+"url": "https://www.elmundo.es/espana/2026/12/19/6b266078e9cf4a307b8b4581.html",
+"fecha": "2026-12-19T10:48+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La Policía despliega un operativo para localizar a inmigrantes en pisos patera en Ceuta",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-19/policia-operacion-inmigrantes-pisos-patera/",
+"fecha": "2026-12-19T10:48+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "José María Sánchez, diputado de Vox: \"Las facturas no se me retribuyen hasta que no las valida el Parlamento Europeo\"",
+"url": "https://www.larazon.es/espana/jose-maria-sanchez-diputado-vox-facturas-retribuyen-que-valida-parlamento-europeo_202612196b256d48ca3ee244ee076a55.html",
+"fecha": "2026-12-19T10:48+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La salida de Alma Ezcurra de la Eurocámara agita al PP en Bruselas, que acogerá cambios como el regreso de Iturgaiz",
+"url": "https://www.europapress.es/nacional/noticia-salida-alma-ezcurra-eurocamara-agita-pp-bruselas-acogera-cambios-regreso-iturgaiz-20261219114449.html",
+"fecha": "2026-12-19T10:44+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Un flamenco que chocó contra un barco vuelve a andar en Rusia gracias a una prótesis diseñada en Córdoba",
+"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/sociedad/20261219/flamenco-choco-contra-barco-vuelve-andar-rusia-gracias-protesis-disenada-cordoba_493522.html",
+"fecha": "2026-12-19T10:44+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su lista de deseos",
+"url": "https://theobjective.com/espana/politica/2026-12-19/presidentes-autonomicos-deberes-feijoo-deseos/",
+"fecha": "2026-12-19T10:40+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Todos los lotes y productos retirados por la AESAN tras detectar semillas tóxicas que causan dolor abdominal y vómitos",
+"url": "https://www.20minutos.es/nacional/todos-los-lotes-productos-retirados-por-aesan-tras-detectar-semillas-toxicas-que-causan-dolor-abdominal-vomitos_7075629_0.html",
+"fecha": "2026-12-19T10:39+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "La borrasca Diane llega con lluvias, nieve, fuertes vientos y olas de 10 metros",
+"url": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html",
+"fecha": "2026-12-19T10:38+00:00"
+},
+{
 "medio": "El Debate",
 "titulo": "Récord en las Fallas de Valencia: el censo roza los 130.000 falleros en 2026",
 "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261219/record-fallas-valencia-censo-roza-130000-falleros-2026_493501.html",
@@ -25,6 +481,12 @@
 },
 {
 "medio": "ABC",
+"titulo": "Granada 2031 recuperará la compañía de teatro de Lorca La Barraca",
+"url": "https://www.abc.es/espana/andalucia/granada/granada-2031-recuperara-compania-teatro-lorca-barraca-20261219113426-nts.html",
+"fecha": "2026-12-19T10:34+00:00"
+},
+{
+"medio": "ABC",
 "titulo": "La Policía Local de Illescas advierte: está bajo mínimos estas navidades con solo una patrulla",
 "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/policia-local-illescas-advierte-bajo-minimos-navidades-20261219111626-nt.html",
 "fecha": "2026-12-19T10:30+00:00"
@@ -42,6 +504,12 @@
 "fecha": "2026-12-19T10:29+00:00"
 },
 {
+"medio": "Libertad Digital",
+"titulo": "Tertulia La Trinchera: El Gobierno habla de ejemplaridad mientras oculta sus intenciones con García Ortiz",
+"url": "https://esradio.libertaddigital.com/la-trinchera-de-llamas/2026-12-19/tertulia-la-trinchera-el-gobierno-habla-de-ejemplaridad-mientras-oculta-sus-intenciones-con-garcia-ortiz-7507646/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-19T10:28+00:00"
+},
+{
 "medio": "ABC",
 "titulo": "Un traficante albanés lleva a la Policía hasta el mayor alijo de heroína este año en un taller que ocultaba un laboratorio para adulterarla",
 "url": "https://www.abc.es/espana/cataluna/traficante-albanes-lleva-policia-mayor-alijo-heroina-20261219112545-nt.html",
@@ -52,6 +520,12 @@
 "titulo": "De las aulas del Ziryab al Gran Teatro: dos jóvenes músicas regresan a Córdoba con la Orquesta Barenboim-Said",
 "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/cultura/20261219/aulas-ziryab-gran-teatro-dos-jovenes-musicas-regresan-cordoba-orquesta-barenboimsaid_493517.html",
 "fecha": "2026-12-19T10:24+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Viajes y escapadas. El país mas pequeño de la UE: Malta",
+"url": "https://esradio.libertaddigital.com/la-trinchera-de-llamas/viajes-y-escapadas/2026-12-19/el-pais-mas-pequeno-de-la-ue-malta-7507375/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-19T10:20+00:00"
 },
 {
 "medio": "El Debate",
@@ -106,6 +580,12 @@
 "titulo": "Incredulidad en el Pleno del Ayuntamiento de Burgos tras la 'peineta' del vicealcalde al PSOE tras perder una votación",
 "url": "https://www.eldebate.com/espana/castilla-y-leon/20261219/incredulidad-pleno-ayuntamiento-burgos-peineta-vicealcalde-psoe-perder-votacion_493489.html",
 "fecha": "2026-12-19T10:03+00:00"
+},
+{
+"medio": "20minutos",
+"titulo": "Ciberataque a Renfe: estos son los datos de los clientes que han resultado afectados",
+"url": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html",
+"fecha": "2026-12-19T10:02+00:00"
 },
 {
 "medio": "El Debate",
@@ -188056,1007 +188536,5 @@
 "titulo": "Aldama irá a juicio tras la demanda de Bolaños por decir en televisión que le intentó sobornar",
 "url": "https://www.eldiario.es/politica/aldama-ira-juicio-demanda-bolanos-decir-television-le-sobornar_1_13637598.html",
 "fecha": "2026-11-04T12:48+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Tres detenidos por traficar con marihuana y hachís a cambio del botín de seis robos",
-"url": "https://www.abc.es/espana/comunidad-valenciana/alicante/tres-detenidos-traficar-marihuana-hachis-cambio-botin-20261104134709-nt.html",
-"fecha": "2026-11-04T12:47+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Hemorroides: un problema frecuente que no conviene sufrir en silencio",
-"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/sociedad/20261104/hemorroides-problema-frecuente-no-conviene-sufrir-silencio_477183.html",
-"fecha": "2026-11-04T12:46+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El acusado de apuñalar a sus dos hermanos en La Pola (León) asegura que llevaba tres días consumiendo alcohol y drogas",
-"url": "https://www.eldebate.com/espana/castilla-y-leon/20261104/acusado-apunalar-dos-hermanos-pola-leon-asegura-llevaba-tres-dias-consumiendo-alcohol-drogas_477178.html",
-"fecha": "2026-11-04T12:46+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Aplazado el FC Andorra-Mallorca por la muerte del jugador Jesús de Miguel",
-"url": "https://theobjective.com/deportes/futbol/2026-11-04/aplazado-fc-andorra-mallorca/",
-"fecha": "2026-11-04T12:45+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Canarias exige a la Unión Europea blindar los recursos específicos del archipiélago",
-"url": "https://www.libertaddigital.com/canarias/2026-11-04/canarias-exige-a-la-union-europea-blindar-los-recursos-especificos-del-archipielago-7486531/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T12:45+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Ocaña, abogada: \"Cuando un heredero saca dinero de las cuentas del fallecido podría estar aceptando la herencia sin firmar la escritura; no pasa lo mismo si paga el impuesto de Sucesiones\"",
-"url": "https://www.cope.es/actualidad/economia/noticias/ocana-abogada-heredero-saca-dinero-cuentas-fallecido-aceptando-herencia-firmar-escritura-no-pasa-paga-impuesto-sucesiones-20261104_3467367.html",
-"fecha": "2026-11-04T12:43+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El submarino S-81 Isaac Peral hunde con un certero torpedo al antiguo patrullero Infanta Elena",
-"url": "https://www.eldebate.com/espana/defensa/20261104/submarino-s81-isaac-peral-hunde-certero-torpedo-antiguo-patrullero-infanta-elena_477163.html",
-"fecha": "2026-11-04T12:43+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Madrid instala tres cascos en Cibeles para promocionar el partido de la NFL en el Bernabéu",
-"url": "https://www.abc.es/espana/madrid/madrid-instala-tres-cascos-cibeles-promocionar-partido-20261104134154-nt.html",
-"fecha": "2026-11-04T12:41+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Detenida una joven de 18 años por su \"participación activa\" en la \"coordinación\" de los saqueos de Blocus en Barcelona",
-"url": "https://www.elmundo.es/cataluna/2026/11/04/6aeb2515e9cf4a00548b45b5.html",
-"fecha": "2026-11-04T12:41+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La instalación del árbol de Navidad de la Puerta del Sol comenzará el lunes",
-"url": "https://theobjective.com/espana/madrid/2026-11-04/arbol-navidad-sol/",
-"fecha": "2026-11-04T12:40+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Activado en Córdoba el Plan Ola de Frío con capacidad para 80 plazas",
-"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261104/activado-cordoba-plan-ola-frio-capacidad-80-plazas_477173.html",
-"fecha": "2026-11-04T12:38+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "La Junta cree que la dimisión de Puente es «posiblemente la única decisión que podía tomar»",
-"url": "https://www.abc.es/espana/castilla-la-mancha/junta-cree-dimision-puente-posiblemente-unica-decision-20261104133652-nt.html",
-"fecha": "2026-11-04T12:37+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Frente Amplio ve «necesaria» la dimisión de Óscar Puente y avala a Carlos Cuerpo como sustituto",
-"url": "https://www.abc.es/espana/galicia/frente-amplio-necesaria-dimision-oscar-puente-avala-20261104133700-nt.html",
-"fecha": "2026-11-04T12:37+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Salomé Pradas pide año y medio después que su defensa en la causa de la dana la asuma la Generalitat Valenciana",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261104/salome-pradas-pide-ano-medio-despues-defensa-causa-dana-asuma-generalitat-valenciana_477152.html",
-"fecha": "2026-11-04T12:37+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Prioridad nacional y rebaja de impuestos marcan los nuevos presupuestos PP-Vox",
-"url": "https://www.lavanguardia.com/politica/20261104/11675959/prioridad-nacional-rebaja-impuestos-marcan-nuevos-presupuestos-pp-vox.html",
-"fecha": "2026-11-04T12:36+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "«Ni por empatía, ni por responsabilidad»: Ana Martín explica la verdad tras la dimisión de Óscar Puente",
-"url": "https://www.eldebate.com/espana/20261104/empatia-responsabilidad-ana-martin-explica-verdad-dimision-oscar-puente_477182.html",
-"fecha": "2026-11-04T12:36+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "El PSOE de Castilla y León mantiene que Puente «será un activo importante» en el partido",
-"url": "https://www.abc.es/espana/castilla-leon/psoe-castilla-leon-mantiene-puente-activo-importante-20261104133530-nt.html",
-"fecha": "2026-11-04T12:35+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Más de 3.600 comités y secciones sindicales de CCOO y UGT apoyan la huelga del 11-N",
-"url": "https://theobjective.com/espana/politica/2026-11-04/3-600-comites-ccoo-ugt-huelga-11-n/",
-"fecha": "2026-11-04T12:35+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Satisfacción en la izquierda por la derrota de Trump, Feijóo avisa del “vuelco” y Abascal le quita hierro",
-"url": "https://www.lavanguardia.com/politica/20261104/11675961/satisfaccion-izquierda-derrota-trump-feijoo-avisa-vuelco-abascal-le-quita-hierro.html",
-"fecha": "2026-11-04T12:34+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Un corte eléctrico afecta a casi 14.000 abonados en La Palma",
-"url": "https://www.libertaddigital.com/canarias/2026-11-04/un-corte-electrico-afecta-a-casi-14-000-abonados-en-la-palma-7486525/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T12:34+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El Gobierno de Page aplaude la dimisión de Óscar Puente como un «ejercicio de responsabilidad institucional»",
-"url": "https://www.eldebate.com/espana/castilla-la-mancha/20261104/gobierno-page-aplaude-dimision-oscar-puente-como-ejercicio-responsabilidad-institucional_477143.html",
-"fecha": "2026-11-04T12:34+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "La presión migratoria no da tregua en El Hierro con tres nuevos cayucos en 8 horas",
-"url": "https://www.abc.es/espana/canarias/presion-migratoria-tregua-hierro-tres-nuevos-cayucos-20261104133327-nt.html",
-"fecha": "2026-11-04T12:33+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Un espectacle connecta les protestes de Xile amb la realitat europea",
-"url": "https://www.ara.cat/cultura/teatre/espectacle-connecta-protestes-xile-realitat-europea_1_5899717.html",
-"fecha": "2026-11-04T12:32+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Podemos celebra la victoria demócrata en Estados Unidos y alienta a «forzar los cambios»",
-"url": "https://theobjective.com/espana/politica/2026-11-04/podemos-democrata-estados-unidos/",
-"fecha": "2026-11-04T12:32+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Cae un atracador reincidente tras asaltar cinco veces el mismo salón de juegos en La Laguna",
-"url": "https://www.libertaddigital.com/canarias/2026-11-04/cae-un-atracador-reincidente-tras-asaltar-cinco-veces-el-mismo-salon-de-juegos-en-la-laguna-7486508/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T12:32+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Nueva oleada de inmigración ilegal en El Hierro con cuatro cayucos en pocas horas",
-"url": "https://www.libertaddigital.com/canarias/2026-11-04/nueva-oleada-de-inmigracion-ilegal-en-el-hierro-con-cuatro-cayucos-en-pocas-horas-7486506/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T12:31+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Abascal aboga por una auditoría de la inversión ferroviaria y el estado de las vías y cambiar a políticos por técnicos",
-"url": "https://www.eldebate.com/espana/20261104/abascal-aboga-auditoria-inversion-ferroviaria-estado-vias-cambiar-politicos-tecnicos_477159.html",
-"fecha": "2026-11-04T12:31+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Lo que le faltaba al AVE por Zaragoza: un robo de cable provoca retrasos en la línea",
-"url": "https://www.abc.es/espana/aragon/faltaba-ave-zaragoza-robo-cable-provoca-retrasos-20261104132936-nt.html",
-"fecha": "2026-11-04T12:29+00:00"
-},
-{
-"medio": "20minutos",
-"titulo": "Bruselas califica de \"muy preocupantes\" los accidentes ferroviarios en España y pide al Gobierno acelerar la implantación del ERTMS",
-"url": "https://www.20minutos.es/internacional/bruselas-califica-muy-preocupantes-los-accidentes-ferroviarios-espana-pide-gobierno-acelerar-implantacion-emrts_7057128_0.html",
-"fecha": "2026-11-04T12:27+00:00"
-},
-{
-"medio": "20minutos",
-"titulo": "Colau cree que la dimisión de Puente \"deja sin argumentos a la derecha\" y ve \"lógica\" la decisión de que Cuerpo asuma su cartera",
-"url": "https://www.20minutos.es/nacional/colau-cree-que-dimision-puente-deja-sin-argumentos-derecha-ve-logica-decision-que-cuerpo-asuma-su-cartera_7057098_0.html",
-"fecha": "2026-11-04T12:26+00:00"
-},
-{
-"medio": "20minutos",
-"titulo": "Las grandes ciudades españolas tienen menos casas vacías que la media de la OCDE y precios un 25% más caros que el resto del país",
-"url": "https://www.20minutos.es/nacional/las-grandes-ciudades-espanolas-tienen-menos-casas-vacias-que-media-ocde-precios-un-25-mas-caros-que-resto-pais_7056778_0.html",
-"fecha": "2026-11-04T12:26+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Pérez Llorca defiende los atractivos de la Comunidad Valenciana para afrontar los nuevos retos del turismo actual",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261104/perez-llorca-defiende-atractivos-comunidad-valenciana-afrontar-nuevos-retos-turismo-actual_477165.html",
-"fecha": "2026-11-04T12:26+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Rodri Hernández no jugará contra el Atlético de Madrid por una lesión muscular",
-"url": "https://theobjective.com/deportes/futbol/2026-11-04/rodri-no-jugara-atletico-madrid-lesion-muscular/",
-"fecha": "2026-11-04T12:25+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Devuelven el blanco original a los ángeles de la iglesia del Mirón tras su polémico repinte",
-"url": "https://www.abc.es/espana/castilla-leon/devuelven-blanco-original-angeles-iglesia-miron-tras-20261104132433-nt.html",
-"fecha": "2026-11-04T12:25+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Los socialistas de Armengol, «orgullosos» de Puente, desvinculan su renuncia a las elecciones: «Se va por dignidad»",
-"url": "https://www.eldebate.com/espana/baleares/20261104/socialistas-armengol-orgullosos-puente-desvinculan-renuncia-elecciones-dignidad_477149.html",
-"fecha": "2026-11-04T12:25+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "El Congrés votarà els dos nous decrets d'habitatge hores abans que comenci la campanya electoral",
-"url": "https://www.ara.cat/politica/congres-votara-nous-decrets-d-habitatge-hores-comenci-campanya-electoral_25_5899877.html",
-"fecha": "2026-11-04T12:24+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La Asamblea Nacional Catalana llama a acudir con esteladas a la huelga del 11-N",
-"url": "https://theobjective.com/sociedad/2026-11-04/asamblea-nacional-catalana-esteladas-huelga-11-n/",
-"fecha": "2026-11-04T12:24+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "La Catedral inyecta casi tres millones a la Iglesia de Toledo en el año de su VIII Centenario",
-"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/catedral-inyecta-tres-millones-iglesia-toledo-ano-20261104132424-nt.html",
-"fecha": "2026-11-04T12:24+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Encuestas elecciones generales del 29N en Andalucía: resultados de PSOE, PP, Vox y Adelante Andalucía y ganador según los sondeos",
-"url": "https://www.abc.es/espana/andalucia/encuestas-elecciones-generales-29n-andalucia-resultados-psoe-20261104051500-nts.html",
-"fecha": "2026-11-04T12:23+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Cierran dos laboratorios caseros para cocinar cocaína en un pueblo de Málaga",
-"url": "https://www.abc.es/espana/andalucia/malaga/cierran-dos-laboratorios-caseros-cocinar-cocaina-pueblo-20261104132059-nts.html",
-"fecha": "2026-11-04T12:21+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El Supremo confirma la condena a 36 años de prisión para el autor del triple asesinato de Morata de Tajuña",
-"url": "https://www.eldebate.com/espana/madrid/20261104/supremo-confirma-condena-36-anos-prision-autor-triple-asesinato-morata-tajuna_477122.html",
-"fecha": "2026-11-04T12:21+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El PP de Córdoba presenta sus listas al 29N con el agua, la energía y las infraestructuras como prioridades",
-"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261104/pp-cordoba-presenta-listas-29n-agua-energia-infraestructuras-como-prioridades_477158.html",
-"fecha": "2026-11-04T12:20+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Sadeco apela al civismo de los vecinos para mejorar la recogida de enseres",
-"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261104/sadeco-apela-civismo-vecinos-mejorar-recogida-enseres_477150.html",
-"fecha": "2026-11-04T12:19+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Galicia liderará el crecimiento del PIB per cápita en España hasta 2027, según BBVA",
-"url": "https://www.abc.es/espana/galicia/galicia-liderara-crecimiento-pib-per-capita-espana-20261104131808-nt.html",
-"fecha": "2026-11-04T12:18+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "La presión migratoria se recrudece en Canarias con 874 inmigrantes en ocho embarcaciones en apenas 24 horas",
-"url": "https://www.abc.es/espana/canarias/presion-migratoria-recrudece-canarias-763-inmigrantes-siete-20261104110757-nt.html",
-"fecha": "2026-11-04T12:17+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Un viatge immersiu per caminar entre dinosaures de mida real",
-"url": "https://www.ara.cat/estils/viatge-immersiu-caminar-dinosaures-mida-real_1_5898727.html",
-"fecha": "2026-11-04T12:16+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Las reacciones de Castilla y León a la dimisión de Óscar Puente: de «puro cálculo electoral» a «fija el listón»",
-"url": "https://www.abc.es/espana/castilla-leon/reacciones-castilla-leon-dimision-oscar-puente-puro-20261104092010-nt.html",
-"fecha": "2026-11-04T12:16+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Las veces que Puente y Moncloa descartaron su dimisión tras el accidente de Urda",
-"url": "https://www.eldebate.com/espana/20261104/veces-puente-moncloa-descartaron-dimision-accidente-urda_477132.html",
-"fecha": "2026-11-04T12:16+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Crisis ferroviaria en España, en directo: Carlos Cuerpo sustituye a Óscar Puente y última hora de los trenes en vivo",
-"url": "https://okdiario.com/espana/crisis-ferroviaria-espana-directo-dimision-oscar-puente-ultimas-noticias-sobre-circulacion-trenes-20696190",
-"fecha": "2026-11-04T12:15+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El Gobierno de Page ve en la dimisión de Puente «la única decisión que podía tomar»",
-"url": "https://theobjective.com/espana/politica/2026-11-04/page-dimision-puente/",
-"fecha": "2026-11-04T12:15+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Cómo saber si le ha tocado estar en una mesa electoral en las elecciones del 29-N y qué pasa si no puede acudir",
-"url": "https://elpais.com/espana/elecciones-generales/2026-11-04/como-saber-si-le-ha-tocado-estar-en-una-mesa-electoral-en-las-elecciones-del-29-n-y-que-pasa-si-no-puede-acudir.html",
-"fecha": "2026-11-04T12:13+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "El PSOE saluda la decisión de Puente de dimitir: «No quedaba otra»",
-"url": "https://www.abc.es/espana/moncloa-aferra-doctrina-mazon-sostener-puente-29n-20261104225432-nt.html",
-"fecha": "2026-11-04T12:13+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Cómo saber si te ha tocado ser miembro de una mesa electoral el 29-N: dónde consultar si has sido elegido para ser presidente o vocal",
-"url": "https://okdiario.com/espana/como-saber-si-tocado-ser-miembro-mesa-electoral-29-n-donde-consultar-si-has-sido-elegido-ser-presidente-o-vocal-20692259",
-"fecha": "2026-11-04T12:12+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La justicia andaluza absuelve a un hombre condenado a seis años por una pelea en Cádiz",
-"url": "https://theobjective.com/espana/tribunales/2026-11-04/justicia-andaluza-absuelve-hombre-pelea-cadiz/",
-"fecha": "2026-11-04T12:12+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Almeida analiza la dimisión de Óscar Puente: \"Deben ser nefastas las encuestas que tienen en Moncloa\"",
-"url": "https://www.libertaddigital.com/madrid/2026-11-04/almeida-analiza-la-dimision-de-oscar-puente-deben-ser-nefastas-las-encuestas-que-tienen-en-moncloa-7486486/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T12:12+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Cristina Fernández Cubas després del Cervantes: \"Els contes són com un amant infidel, si no n’estàs pendent se’n va amb una altra\"",
-"url": "https://llegim.ara.cat/actualitat/cristina-fernandez-cubas-despres-cervantes-contes-son-amant-infidel-no-pendent-altra_1_5899729.html",
-"fecha": "2026-11-04T12:11+00:00"
-},
-{
-"medio": "El País",
-"titulo": "El Colegio de Ingenieros de Caminos alerta del alto número de incidencias en la línea Madrid-Sevilla",
-"url": "https://elpais.com/espana/2026-11-04/el-colegio-de-ingenieros-de-caminos-alerta-del-alto-numero-de-incidencias-en-la-linea-madrid-sevilla.html",
-"fecha": "2026-11-04T12:11+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "La frontera de Ceuta sigue igual, tres meses después de la invasión: \"No se ha puesto ni un ladrillo\"",
-"url": "https://www.libertaddigital.com/espana/2026-11-04/la-frontera-de-ceuta-sigue-igual-tres-meses-despues-de-la-invasion-no-se-ha-puesto-ni-un-ladrillo-7486447/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T12:11+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El Real Madrid propone a Rafa Nadal como nuevo miembro de su junta directiva",
-"url": "https://theobjective.com/deportes/futbol/2026-11-04/real-madrid-rafa-nadal-junta-directiva/",
-"fecha": "2026-11-04T12:10+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Detenida una joven de 18 años por «coordinar» los disturbios de Blocus en Barcelona",
-"url": "https://www.abc.es/espana/cataluna/detenida-joven-anos-coordinar-disturbios-blocus-barcelona-20261104124832-nt.html",
-"fecha": "2026-11-04T12:09+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Podemos dice que la dimisión de Puente es lo \"mínimo\" pero no basta: Hay que \"renacionalizar el ferrocarril\"",
-"url": "https://www.europapress.es/nacional/noticia-podemos-dice-dimision-puente-minimo-no-basta-hay-renacionalizar-ferrocarril-20261104130950.html",
-"fecha": "2026-11-04T12:09+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Óscar López se deshace en elogios a Puente tras su dimisión: «Dio un ejemplo de dignidad»",
-"url": "https://www.eldebate.com/espana/madrid/20261104/oscar-lopez-deshace-elogios-puente-dimision-dio-ejemplo-dignidad_477137.html",
-"fecha": "2026-11-04T12:09+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Alfonso Rueda presume de que en Galicia «no hay Vox gracias al PP»",
-"url": "https://www.abc.es/espana/galicia/alfonso-rueda-presume-galicia-vox-gracias-pp-20261104113103-nt.html",
-"fecha": "2026-11-04T12:08+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La madre de la bebé muerta por quemaduras cambia su versión por «miedo» al padre",
-"url": "https://theobjective.com/espana/tribunales/2026-11-04/bebe-muerta-quemaduras-miedo-padre/",
-"fecha": "2026-11-04T12:08+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Más prioridad nacional y menos impuestos en un presupuesto récord de Aragón",
-"url": "https://www.abc.es/espana/aragon/prioridad-nacional-impuestos-presupuesto-record-aragon-20261104130552-nt.html",
-"fecha": "2026-11-04T12:07+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Feijóo apunta a Sánchez y acusa a Puente de dimitir “de forma indigna”",
-"url": "https://elpais.com/espana/2026-11-04/feijoo-apunta-a-sanchez-y-acusa-a-puente-de-dimitir-de-forma-indigna.html",
-"fecha": "2026-11-04T12:06+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Gamarra lamenta que el PSOE demuestre «más empatía» con Puente que «con las propias víctimas» del accidente de Urda",
-"url": "https://www.eldebate.com/espana/castilla-y-leon/20261104/gamarra-lamenta-psoe-demuestre-empatia-puente-propias-victimas-accidente-urda_477140.html",
-"fecha": "2026-11-04T12:06+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Ignacio González asegura que desconocía que su hermano y su cuñado estaban detrás de la empresa a la que adjudicó el campo de golf",
-"url": "https://www.eldiario.es/politica/ignacio-gonzalez-asegura-desconocia-hermano-cunado-estaban-detras-empresa-adjudico-campo-golf_1_13636514.html",
-"fecha": "2026-11-04T12:05+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Eurocámara estudia una segunda investigación sobre «las circunstancias» que rodearon la crisis de Ceuta",
-"url": "https://www.eldebate.com/espana/20261104/eurocamara-estudia-segunda-investigacion-sobre-circunstancias-rodearon-crisis-ceuta_477139.html",
-"fecha": "2026-11-04T12:05+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "«Miserable. Ruin. Mezquino»: el PP honra la memoria de Fátima Báñez frente a las invectivas de Compromís",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261104/miserable-ruin-mezquino-pp-honra-memoria-fatima-banez-frente-invectivas-compromis_477144.html",
-"fecha": "2026-11-04T12:05+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Junta prevé 1,25 millones para iniciar el plan turístico de grandes ciudades de Córdoba",
-"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/economia/20261104/junta-preve-125-millones-iniciar-plan-turistico-grandes-ciudades-cordoba_477136.html",
-"fecha": "2026-11-04T12:05+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "La sección de UGT en Renfe se querella contra Adif por la filtración de las grabaciones del puesto de control para «construir un relato» y culpar a un trabajador",
-"url": "https://www.abc.es/espana/ugt-querella-adif-filtracion-grabaciones-puesto-control-20261104101809-nt.html",
-"fecha": "2026-11-04T12:04+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El precio de la vivienda en las grandes ciudades es un 25% superior al de la media de España",
-"url": "https://theobjective.com/economia/2026-11-04/precio-vivienda-grandes-ciudades/",
-"fecha": "2026-11-04T12:04+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "El alcalde socialista de Gójar (Granada) anunció hace año y medio la reactivación de las obras de unas VPO que siguen paralizadas",
-"url": "https://okdiario.com/andalucia/alcalde-socialista-gojar-granada-anuncio-hace-ano-medio-reactivacion-obras-unas-vpo-que-siguen-paralizadas-20698818",
-"fecha": "2026-11-04T12:03+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Ayuso se reúne con la nueva delegada, a la que exige 750.000 € por los gastos que le ha ocasionado la acampada de Sol",
-"url": "https://www.eldebate.com/espana/madrid/20261104/ayuso-reune-nueva-delegada-exige-750000-gastos-le-ocasionado-acampada-sol_477130.html",
-"fecha": "2026-11-04T12:02+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "«Daba saltos de alegría»: la reacción de la lotera que ha repartido un millón de euros en Córdoba",
-"url": "https://www.abc.es/espana/andalucia/cordoba/daba-saltos-alegria-reaccion-lotera-repartido-millon-20261104130104-nts.html",
-"fecha": "2026-11-04T12:01+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Sisè arrest per Blocus a Catalunya: detenen una \"dinamitzadora\" dels saquejos de 18 anys",
-"url": "https://www.ara.cat/societat/successos/sise-arrest-blocus-catalunya-detenen-dinamitzadora-dels-saquejos-18-anys_1_5899813.html",
-"fecha": "2026-11-04T12:00+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Quién es quién en la familia materna de María Pombo: de su madre, Teresa Ribó, a sus hermanas y la abuela que acaba de perder",
-"url": "https://theobjective.com/gente/2026-11-04/familia-materna-maria-pombo-madre-hermanas-abuela-perder/",
-"fecha": "2026-11-04T12:00+00:00"
-},
-{
-"medio": "20minutos",
-"titulo": "El expresidente de la CIAF dice que la Alta Velocidad necesita \"cirugía profunda\" con una inversión de 10.000 millones en 10 años",
-"url": "https://www.20minutos.es/nacional/expresidente-ciaf-dice-que-alta-velocidad-necesita-cirugia-profunda-con-una-inversion-10-000-millones-10-anos_7057065_0.html",
-"fecha": "2026-11-04T12:00+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El PP acusa al PSOE de forzar la dimisión de Puente por «interés electoral»",
-"url": "https://theobjective.com/espana/politica/2026-11-04/pp-psoe-dimision-puente-interes-electoral/",
-"fecha": "2026-11-04T11:59+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Cataluña lidera el crecimiento del paro en España y suma 8.174 personas más sin empleo en octubre",
-"url": "https://www.eldebate.com/espana/cataluna/20261104/cataluna-lidera-crecimiento-paro-espana-suma-8174-personas-empleo-octubre_477133.html",
-"fecha": "2026-11-04T11:59+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Costco abrirá una nueva tienda en Málaga en 2027: su gasolinera ya está abierta y vende combustible más barato",
-"url": "https://www.abc.es/espana/andalucia/malaga/costco-abrira-nueva-tienda-malaga-2027-gasolinera-20261104125827-nts.html",
-"fecha": "2026-11-04T11:58+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Aumentan un 75% los casos de violencia de padres contra hijos: \"Les dicen a los niños que no valen para nada y que se arrepienten de haberlos tenido\"",
-"url": "https://www.elmundo.es/espana/2026/11/04/6aeb0e39e4d4d8945f8b4587.html",
-"fecha": "2026-11-04T11:58+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Santiago Abascal participa en un acto de precampaña en Ciudad Real, en directo",
-"url": "https://www.eldebate.com/espana/20261104/santiago-abascal-participa-acto-precampana-ciudad-real-directo_476960.html",
-"fecha": "2026-11-04T11:58+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "María Jesús Montero alaba la dimisión de Óscar Puente tras 115 muertes en el AVE Madrid-Sevilla: «Efectivamente, no todos somos iguales»",
-"url": "https://www.abc.es/espana/andalucia/maria-jesus-montero-alaba-dimision-oscar-puente-20261104125351-nts.html",
-"fecha": "2026-11-04T11:57+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La UE interviene en la investigación del accidente de Urda que dejó 69 muertos",
-"url": "https://theobjective.com/economia/transporte/2026-11-04/ue-investigacion-accidente-urda/",
-"fecha": "2026-11-04T11:57+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Las ayudas renovables en Canarias arrastran retrasos pese al éxito proclamado por el Gobierno",
-"url": "https://www.libertaddigital.com/canarias/2026-11-04/las-ayudas-renovables-en-canarias-arrastran-retrasos-pese-al-exito-proclamado-por-el-gobierno-7486451/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T11:57+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Cae una de las mayores redes de tráfico de cocaína en Lugo",
-"url": "https://www.abc.es/espana/galicia/cae-mayores-redes-trafico-cocaina-lugo-20261104125626-nt.html",
-"fecha": "2026-11-04T11:56+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Última fase de las obras de la A-5: el enlace con la M-30 estará cortado desde el 10 de noviembre",
-"url": "https://www.abc.es/espana/madrid/ultima-fase-obras-enlace-m30-cortado-noviembre-20261104125536-nt.html",
-"fecha": "2026-11-04T11:55+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El Jefe de Estado Mayor del Ejército advierte: «El campo de batalla será cada vez más inteligente, pero más peligroso»",
-"url": "https://www.eldebate.com/espana/defensa/20261104/jefe-estado-mayor-ejercito-advierte-campo-batalla-sera-cada-vez-inteligente-peligroso_477059.html",
-"fecha": "2026-11-04T11:54+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La reflexión de Arturo Pérez-Reverte tras escuchar a Ione Belarra hablar de la Guerra Civil: «Aunque parezca increíble, hay quien vota a gente como ésta»",
-"url": "https://okdiario.com/espana/reflexion-arturo-perez-reverte-escuchar-ione-belarra-hablar-guerra-civil-aunque-parezca-increible-hay-quien-vota-gente-como-esta-20588456",
-"fecha": "2026-11-04T11:53+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Iberdrola pulveriza sus máximos en Bolsa y supera los 150.000 millones de capitalización",
-"url": "https://theobjective.com/economia/2026-11-04/iberdrola-maximos-bolsa-capitalizacion/",
-"fecha": "2026-11-04T11:53+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Colau avisa que la dimisión de Puente cambia la partida electoral: «En política no es habitual»",
-"url": "https://www.abc.es/espana/ada-colau-puente-dejado-derecha-argumentos-tras-20261104124702-nt.html",
-"fecha": "2026-11-04T11:51+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "La Casa Sacerdotal de Toledo, refugio de las familias de las víctimas de Urda: «Ha sido un regalo del Señor»",
-"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/casa-sacerdotal-toledo-refugio-familias-victimas-urda-20261104124103-nt.html",
-"fecha": "2026-11-04T11:51+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La Comunidad de Madrid reclama al Gobierno 750.00 euros por la acampada en Sol",
-"url": "https://theobjective.com/espana/politica/2026-11-04/comunidad-madrid-gobierno-750-00-euros-acampada-sol/",
-"fecha": "2026-11-04T11:51+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Salvamento Marítimo intercepta cuatro cayucos con más de 236 inmigrantes cerca de El Hierro",
-"url": "https://www.eldebate.com/espana/20261104/salvamento-maritimo-intercepta-cuatro-cayucos-236-migrantes-cerca-hierro_477067.html",
-"fecha": "2026-11-04T11:51+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Detenido el acosador de serie de Tetuán que se hacía pasar por abogado: «Zorrita, eres mercancía defectuosa»",
-"url": "https://www.abc.es/espana/madrid/detenido-acosador-serie-tetuan-pasar-abogado-zorrita-20261104125050-nt.html",
-"fecha": "2026-11-04T11:50+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Detenido por la muerte de un joven de 22 años acuchillado en Miralbueno (Zaragoza)",
-"url": "https://www.abc.es/espana/aragon/detenido-muerte-joven-anos-acuchillado-miralbueno-zaragoza-20261104124707-nt.html",
-"fecha": "2026-11-04T11:50+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "El número dos del PP andaluz: «Los dos accidentes en el AVE no son casualidad. Hay un abandono a Andalucía»",
-"url": "https://www.abc.es/espana/andalucia/cordoba/numero-dos-pp-andaluz-dos-accidentes-ave-20261104124051-nts.html",
-"fecha": "2026-11-04T11:50+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Google invierte más de 13.000 millones en expandir sus centros de datos en Malasia",
-"url": "https://theobjective.com/economia/2026-11-04/google-centros-datos-malasia/",
-"fecha": "2026-11-04T11:50+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Casa de Acogida de Cáritas Córdoba cumple 25 años como «cobijo de la dignidad de cada persona»",
-"url": "https://www.eldebate.com/espana/la-voz-de-cordoba/religion-y-cofradias/20261104/casa-acogida-caritas-cordoba-cumple-25-anos-como-cobijo-dignidad-cada-persona_477100.html",
-"fecha": "2026-11-04T11:50+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Policía salva la vida a un hombre hallado inconsciente en el maletero de un coche en la estación del AVE de Valencia",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261104/policia-salva-vida-hombre-hallado-inconsciente-maletero-coche-estacion-ave-valencia_477128.html",
-"fecha": "2026-11-04T11:48+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Detenida otra joven vinculada a Blocus por coordinar los saqueos de Barcelona a través de WhatsApp",
-"url": "https://www.eldebate.com/espana/cataluna/20261104/detenida-otra-joven-vinculada-blocus-coordinar-saqueos-barcelona-traves-whatsapp_477134.html",
-"fecha": "2026-11-04T11:47+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Los Reyes asistirán al funeral que se celebrará en la Catedral de Toledo por las víctimas del accidente de Urda",
-"url": "https://www.abc.es/espana/casa-real/reyes-asistiran-funeral-celebrara-catedral-toledo-victimas-20261104124550-nt.html",
-"fecha": "2026-11-04T11:46+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "CCOO mantiene el optimismo sobre la huelga pese al «’shock’» por el accidente de Urda",
-"url": "https://theobjective.com/sociedad/2026-11-04/sordo-huelga-accidente-urda/",
-"fecha": "2026-11-04T11:45+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Aplazado el Granada-Tenerife tras la muerte del futbolista Jesús de Miguel",
-"url": "https://theobjective.com/deportes/futbol/2026-11-04/aplazado-tenerife-granada-muerte-jesus-de-miguel/",
-"fecha": "2026-11-04T11:45+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Víctimas de Angrois demandan reunirse con el nuevo ministro de Transportes: «Si nos hubieran escuchado, Urda se habría evitado»",
-"url": "https://www.abc.es/espana/galicia/victimas-angrois-demandan-reunirse-nuevo-ministro-transportes-20261104124417-nt.html",
-"fecha": "2026-11-04T11:44+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "VÍDEO | Óscar López sobre la dimisión de Óscar Puente: «Ha demostrado lo que es la buena política»",
-"url": "https://theobjective.com/videos/espana/2026-11-04/lopez-dimision-puente-buena-politica/",
-"fecha": "2026-11-04T11:44+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Intervenidos unos 130 kilos de boletus en un control en Navasequilla (Ávila)",
-"url": "https://www.abc.es/espana/castilla-leon/intervenidos-130-kilos-boletus-control-navasequilla-avila-20261104124309-nt.html",
-"fecha": "2026-11-04T11:43+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Estados Unidos ironizó con la imposibilidad de costear el «sueño» de la alta velocidad española",
-"url": "https://www.abc.es/espana/ministro-transportes-americano-2009-nunca-dispuesto-dinero-20261103031655-nt.html",
-"fecha": "2026-11-04T11:41+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Zelenski condecora a Melania Trump por su papel en el alto el fuego en Oleshki, Ucrania",
-"url": "https://theobjective.com/internacional/2026-11-04/zelenski-melania-alto-fuego-oleshki-ucrania/",
-"fecha": "2026-11-04T11:40+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El juicio contra Aldama por acusar a Bolaños de intentar sobornarle será el 17 de febrero",
-"url": "https://www.eldebate.com/espana/20261104/juicio-contra-aldama-acusar-bolanos-intentar-sobornarle-sera-17-febrero_477124.html",
-"fecha": "2026-11-04T11:40+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Ábalos critica desde la cárcel la «incapacidad del Gobierno» para desmontar la «estrategia de mentiras del PP»",
-"url": "https://www.abc.es/espana/abalos-critica-carcel-incapacidad-gobierno-desmontar-estrategia-20261104120913-nt.html",
-"fecha": "2026-11-04T11:39+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Ayuso reclama a la Delegación del Gobierno los gastos derivados de la acampada en Sol",
-"url": "https://www.abc.es/espana/madrid/ayuso-reclama-delegacion-gobierno-gastos-derivados-acampada-20261104123704-nt.html",
-"fecha": "2026-11-04T11:37+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Vox propone bajar el IVA al 18% y recortar las transferencias a las comunidades autónomas",
-"url": "https://theobjective.com/espana/politica/2026-11-04/vox-iva-18-transferencias-comunidades-autonomas/",
-"fecha": "2026-11-04T11:36+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Pillan a un hombre con más de 1.800 peces capturados ilegalmente en el río Arlanza (Burgos) en el maletero de su coche",
-"url": "https://www.eldebate.com/espana/castilla-y-leon/20261104/pillan-hombre-1800-peces-capturados-ilegalmente-rio-arlanza-burgos-maletero-coche_477109.html",
-"fecha": "2026-11-04T11:36+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Investigan una agresión al director de un instituto de Oleiros por parte del familiar de un alumno",
-"url": "https://www.abc.es/espana/galicia/investigan-agresion-director-instituto-oleiros-parte-familiar-20261104105451-nt.html",
-"fecha": "2026-11-04T11:35+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Vox lanza una plataforma para movilizar el voto de los españoles en el extranjero",
-"url": "https://theobjective.com/espana/politica/2026-11-04/vox-plataforma-voto-espanoles/",
-"fecha": "2026-11-04T11:35+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Antonio Repullo, sobre las listas del PP por Córdoba: «Tienen el objetivo de echar a Sánchez y reconstruir el país»",
-"url": "https://www.abc.es/espana/andalucia/cordoba/pp-presenta-listas-cordoba-marcadas-experiencia-preparacion-20261104113347-nts.html",
-"fecha": "2026-11-04T11:34+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Feijóo critica el \"teatrillo\" con la dimisión de Puente y cree que Sánchez lo sabía: \"Es una forma indigna de irse\"",
-"url": "https://www.europapress.es/nacional/noticia-feijoo-critica-teatrillo-dimision-puente-cree-sanchez-sabia-forma-indigna-irse-20261104123349.html",
-"fecha": "2026-11-04T11:33+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El presidente de Renfe elogia a Puente pese a la crisis ferroviaria: «Uno de los mejores ministros»",
-"url": "https://theobjective.com/espana/politica/2026-11-04/renfe-elogia-puente-ferroviaria-mejores-ministros/",
-"fecha": "2026-11-04T11:33+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Ordenan la búsqueda del acusado de abusar de dos niños en Inca (Mallorca) tras no ir a su juicio",
-"url": "https://www.eldebate.com/espana/baleares/20261104/ordenan-busqueda-acusado-abusar-dos-ninos-inca-mallorca-no-juicio_477120.html",
-"fecha": "2026-11-04T11:33+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Los independentistas aprovechan el accidente de Urda para exigir el control total de Rodalies pese a los problemas de gestión de la Generalitat",
-"url": "https://www.eldebate.com/espana/cataluna/20261104/independentistas-aprovechan-accidente-urda-exigir-control-total-rodalies-pese-problemas-gestion-generalitat_477116.html",
-"fecha": "2026-11-04T11:31+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Cuánto dinero puede cobrar Óscar Puente tras dimitir y qué ocurre con su sueldo en el Congreso",
-"url": "https://www.eldebate.com/espana/20261104/cuanto-dinero-puede-cobrar-oscar-puente-dimitir-ocurre-sueldo-congreso-cns_477108.html",
-"fecha": "2026-11-04T11:31+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "El TC da por amnistiados a Turull, Romeva y Junqueras sin necesidad de ver ya sus amparos",
-"url": "https://www.abc.es/espana/tc-amnistiados-turull-romeva-junqueras-necesidad-ver-20261104120002-nt.html",
-"fecha": "2026-11-04T11:30+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Puente dimite tras la condena del Congreso por el accidente de Urda",
-"url": "https://www.abc.es/espana/puente-niega-autocritica-ante-clamor-general-dimita-20261103205402-nt.html",
-"fecha": "2026-11-04T11:29+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El PP critica el doble rasero del Gobierno con las nucleares: «Almaraz sí, pero Cofrentes no; el desprecio al que pondremos fin»",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261104/pp-critica-doble-rasero-gobierno-nucleares-almaraz-cofrentes-no-desprecio-pondremos-fin_477112.html",
-"fecha": "2026-11-04T11:29+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La madre de la bebé achicharrada con agua caliente cambia su versión y alega «miedo» a perder la custodia",
-"url": "https://www.eldebate.com/espana/andalucia/20261104/madre-bebe-achicharrada-agua-caliente-cambia-version-alega-miedo-perder-custodia_477105.html",
-"fecha": "2026-11-04T11:29+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Un de cada deu homes a Espanya reconeix haver tingut alguna conducta de violència sexual contra menors",
-"url": "https://www.ara.cat/societat/violencia-masclista/deu-homes-espanya-reconeix-tingut-conducta-sexual-menors_1_5899730.html",
-"fecha": "2026-11-04T11:28+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Por qué hay que botar a Pedro Sánchez, quedan 25 días: entregó la Alcaldía de Pamplona a Bildu",
-"url": "https://okdiario.com/espana/que-hay-que-botar-pedro-sanchez-quedan-25-dias-entrego-alcaldia-pamplona-bildu-20696966",
-"fecha": "2026-11-04T11:28+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "¿Quién es la mujer que abrazó compungida a Óscar Puente tras su dimisión?",
-"url": "https://www.libertaddigital.com/chic/corazon/2026-11-04/quien-es-la-mujer-que-abrazo-compungida-a-oscar-puente-tras-su-dimision-7486443/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T11:28+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Compromís ve \"insuficiente\" la dimisión de Puente y respalda la elección de Cuerpo para Transportes",
-"url": "https://www.europapress.es/nacional/noticia-compromis-ve-insuficiente-dimision-puente-respalda-eleccion-cuerpo-transportes-20261104122527.html",
-"fecha": "2026-11-04T11:25+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Detenido en Burgos con casi 2.000 ejemplares de peces cuya captura está prohibida",
-"url": "https://www.abc.es/espana/castilla-leon/detenido-hombre-anos-capturar-2000-ejemplares-peces-20261104120546-nt.html",
-"fecha": "2026-11-04T11:24+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Óscar Puente dimite y deja solo a Sánchez: sigue la última hora con las reacciones a esta decisión",
-"url": "https://www.cope.es/actualidad/espana/al-minuto/oscar-puente-dimite-deja-sanchez-sigue-ultima-hora-reacciones-decision-20261104_3468062.html",
-"fecha": "2026-11-04T11:24+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Castigo a Trump en las urnas",
-"url": "https://www.cope.es/actualidad/linea-editorial/noticias/castigo-trump-urnas-20261104_3468265.html",
-"fecha": "2026-11-04T11:23+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Detenido un hombre por empadronar ilegalmente a 32 inmigrantes en cuatro viviendas en Albacete",
-"url": "https://okdiario.com/espana/detenido-hombre-empadronar-ilegalmente-32-inmigrantes-cuatro-viviendas-albacete-20697558",
-"fecha": "2026-11-04T11:23+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Rufián: lo que va de sus susurros a Puente a su ira contra Mazón",
-"url": "https://www.libertaddigital.com/espana/2026-11-04/rufian-lo-que-va-de-sus-susurros-a-puente-a-su-ira-contra-mazon-7486441/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T11:22+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Detenido uno de los dos ladrones que robaron a la madre de Albiol, de 89 años, en Badalona",
-"url": "https://www.libertaddigital.com/cataluna/2026-11-04/detenido-uno-de-los-dos-ladrones-que-robaron-a-la-madre-de-albiol-de-89-anos-en-badalona-7486439/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T11:20+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Diputación de Valencia llena de actividades los Jardines de Viveros en una nueva edición de la Fira de les Comarques",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261104/diputacion-valencia-llena-actividades-jardines-viveros-nueva-edicion-fira-les-comarques_477114.html",
-"fecha": "2026-11-04T11:20+00:00"
-},
-{
-"medio": "El País",
-"titulo": "El Supremo confirma 36 años de cárcel para el autor del triple crimen de Morata de Tajuña",
-"url": "https://elpais.com/espana/2026-11-04/el-supremo-confirma-36-anos-de-carcel-para-el-autor-del-triple-crimen-de-morata-de-tajuna.html",
-"fecha": "2026-11-04T11:17+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Rodríguez, jefe de Política de COPE: \"El giro de guion ha sido oportuno, cuando Sánchez va a retomar los mítines; la dimisión de Puente como elemento movilizador del electorado\"",
-"url": "https://www.cope.es/actualidad/noticias/rodriguez-jefe-politica-cope-giro-guion-sido-oportuno-sanchez-retomar-mitines-dimision-elemento-movilizador-electorado-20261104_3468200.html",
-"fecha": "2026-11-04T11:16+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Ni Lula, ni Sheinbaum, ni Delcy: los aliados dan por amortizado a Sánchez y le dejan solo en la Cumbre Iberoamericana",
-"url": "https://okdiario.com/espana/ni-lula-ni-sheinbaum-ni-delcy-aliados-dan-amortizado-sanchez-dejan-solo-cumbre-iberoamericana-20698081",
-"fecha": "2026-11-04T11:15+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "La valentía no nace de nuestra fuerza sino de su presencia",
-"url": "https://www.cope.es/programas/mediodia-cope/la-firma-de-jose-luis-restan-en-mediodia/noticias/valentia-no-nace-nuestra-fuerza-presencia-20261104_3468249.html",
-"fecha": "2026-11-04T11:13+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "«Si nos hubiesen escuchado, Urda se habría evitado»: las víctimas de Angrois piden a Cuerpo que les reciba",
-"url": "https://www.eldebate.com/espana/galicia/20261104/hubiesen-escuchado-urda-habria-evitado-victimas-angrois-piden-cuerpo-les-reciba_477110.html",
-"fecha": "2026-11-04T11:13+00:00"
-},
-{
-"medio": "20minutos",
-"titulo": "El Constitucional rechaza los recursos de Junqueras, Turull y Romeva porque el Supremo ya les ha aplicado la amnistía",
-"url": "https://www.20minutos.es/nacional/constitucional-rechaza-los-recursos-junqueras-turull-romeva-porque-supremo-ya-les-ha-aplicado-amnistia_7057050_0.html",
-"fecha": "2026-11-04T11:12+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "«Sense la meva terapeuta no sé com hauria transitat per l'èxit d''El 47'»",
-"url": "https://diumenge.ara.cat/diumenge/meva-terapeuta-no-hauria-transitat-l-exit-d-47_128_5898655.html",
-"fecha": "2026-11-04T11:11+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "PP y Vox presentan el primer presupuesto de su nueva coalición con la \"prioridad nacional\" y la reducción de impuestos como base: \"Es el mejor de la historia\"",
-"url": "https://www.elmundo.es/aragon/2026/11/04/6aeb08a821efa03e7a8b4593.html",
-"fecha": "2026-11-04T11:07+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Feijóo presentará dos presupuestos en 2027 si llega a Moncloa",
-"url": "https://www.eldebate.com/espana/20261104/feijoo-presentara-dos-presupuestos-2027-llega-moncloa_477087.html",
-"fecha": "2026-11-04T11:05+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Roberto Brasero, sobre la llegada del frío y las primeras nevadas a España: \"Heladas en más zonas y más intensas\"",
-"url": "https://www.elconfidencial.com/espana/2026-11-04/prediccion-roberto-brasero-nieve-y-heladas-1qrt_4458568/",
-"fecha": "2026-11-04T11:04+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Detenido un hombre por difundir pornografía infantil de un menor con el que contactó a través de un videojuego",
-"url": "https://okdiario.com/andalucia/detenido-hombre-difundir-pornografia-infantil-menor-que-contacto-traves-videojuego-20697539",
-"fecha": "2026-11-04T11:04+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Rufián dice que la dimisión de Puente es una \"distracción\" y que la clave es la inseguridad del sistema ferroviario",
-"url": "https://www.europapress.es/nacional/noticia-rufian-dice-dimision-puente-distraccion-clave-inseguridad-sistema-ferroviario-20261104120305.html",
-"fecha": "2026-11-04T11:03+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "¿Cómo puedes saber si te ha tocado formar parte de una mesa electoral el 29N?",
-"url": "https://www.eldebate.com/espana/20261104/como-puedes-saber-te-tocado-formar-parte-mesa-electoral-29n-cns_477043.html",
-"fecha": "2026-11-04T11:03+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Los Reyes asistirán a la misa funeral por las víctimas del accidente de Urda en la Catedral de Toledo",
-"url": "https://www.europapress.es/nacional/noticia-reyes-asistiran-misa-funeral-victimas-accidente-urda-catedral-toldeo-20261104120223.html",
-"fecha": "2026-11-04T11:02+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Todo sobre Carlos Cuerpo: su edad, qué estudió, dónde ha trabajado y todo sobre el vicepresidente del Gobierno",
-"url": "https://okdiario.com/espana/todo-sobre-carlos-cuerpo-edad-que-estudio-donde-trabajado-todo-sobre-vicepresidente-del-gobierno-16525204",
-"fecha": "2026-11-04T11:00+00:00"
-},
-{
-"medio": "20minutos",
-"titulo": "Suben un 75% las asistencias del teléfono del menor, la mayoría por malos tratos físicos en el entorno familiar",
-"url": "https://www.20minutos.es/nacional/suben-un-75-las-asistencias-telefono-menor-mayoria-por-malos-tratos-fisicos-entorno-familiar_7056968_0.html",
-"fecha": "2026-11-04T11:00+00:00"
-},
-{
-"medio": "El País",
-"titulo": "El Constitucional archiva los recursos de los líderes del ‘procés’ después de que el Supremo les haya aplicado la amnistía",
-"url": "https://elpais.com/espana/2026-11-04/el-constitucional-archiva-los-recursos-de-los-lideres-del-proces-despues-de-que-el-supremo-les-haya-aplicado-la-amnistia.html",
-"fecha": "2026-11-04T10:59+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Dimisión de Óscar Puente, última hora en directo: reacciones a Carlos Cuerpo como ministro de Transportes en funciones",
-"url": "https://www.lavanguardia.com/politica/20261104/11675606/dimision-oscar-puente-accidente-tren-toledo-reacciones-ultima-hora-hoy-en-directo.html",
-"fecha": "2026-11-04T10:57+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Felipe, jubilado tras 40 años en banca: \"Antes jubilarse consistía en dejar de trabajar ahora en cambiar de actividad; convertir a los abuelos en bancos, avalistas o plan de vivienda nacional tiene menos gracia\"",
-"url": "https://www.cope.es/actualidad/economia/noticias/felipe-jubilado-40-anos-banca-jubilarse-consistia-dejar-trabajar-cambiar-actividad-convertir-abuelos-bancos-avalistas-plan-vivienda-nacional-gracia-20261102_3458664.html",
-"fecha": "2026-11-04T10:54+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Alfonso Muñoz, funcionario: \"En 2027 todos los trabajadores verán en su nómina un incremento de la cotización al MEI; el objetivo es llegar al 1,2 en 2029 para mantenerse hasta 2050\"",
-"url": "https://www.cope.es/actualidad/economia/noticias/alfonso-munoz-funcionario-2027-todos-trabajadores-veran-nomina-incremento-cotizacion-mei-objetivo-llegar-1-2-2029-mantenerse-2050-20261103_3467578.html",
-"fecha": "2026-11-04T10:54+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El TC extingue los recursos de Junqueras, Turull y Romeva tras acatar Llarena la amnistía a los golpistas del 1-O",
-"url": "https://www.libertaddigital.com/espana/2026-11-04/el-tc-extingue-los-recursos-de-junqueras-turrull-y-romeva-tras-acatar-llarena-la-amnistia-a-los-golpistas-del-1-o-7486421/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-11-04T10:54+00:00"
-},
-{
-"medio": "Ara",
-"titulo": "Aval judicial a limitar els pisos turístics en el macrobloc de les 120 llicències de Barcelona",
-"url": "https://www.ara.cat/societat/barcelona/aval-judicial-limitar-pisos-turistics-macrobloc-120-llicencies-barcelona_1_5899654.html",
-"fecha": "2026-11-04T10:51+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Una crisis ferroviaria y aplacar a un sector constructor en contra, los desafíos de Cuerpo tras la ‘era Puente’",
-"url": "https://elpais.com/espana/2026-11-04/una-crisis-ferroviaria-y-aplacar-a-un-sector-constructor-de-unas-los-desafios-de-cuerpo-tras-la-era-puente.html",
-"fecha": "2026-11-04T10:51+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "La Seguridad Social permite reducir la jornada laboral un 75% y cobrar una parte de pensión si se elige la jubilación parcial; hasta 3 años antes si se tienen 6 años de antigüedad en la empresa",
-"url": "https://www.cope.es/actualidad/economia/noticias/seguridad-social-permite-reducir-jornada-laboral-75-cobrar-parte-pension-elige-jubilacion-parcial-3-anos-6-anos-antigueedad-empresa-20261104_3458771.html",
-"fecha": "2026-11-04T10:48+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Manoli, florista: \"Me asusté porque al lado nos abrieron un Lidl pero nos ha beneficiado porque han venido a comprar clientes nuevos; pensaba que no podía competir con ellos\"",
-"url": "https://www.cope.es/actualidad/economia/noticias/manoli-florista-me-asuste-lado-abrieron-lidl-beneficiado-han-venido-comprar-clientes-nuevos-pensaba-no-podia-competir-20261104_3465111.html",
-"fecha": "2026-11-04T10:48+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Detenido un maestro en artes marciales por enviar a otro hombre a la UCI al pensar que le había fotografiado en un bar",
-"url": "https://okdiario.com/comunidad-valenciana/detenido-maestro-artes-marciales-enviar-otro-hombre-uci-pensar-que-habia-fotografiado-bar-20697770",
-"fecha": "2026-11-04T10:46+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Sánchez presume de comunidad iberoamericana, pero la mitad de sus líderes no pisa Madrid y tendrá que verse la cara con Milei y Kast",
-"url": "https://okdiario.com/espana/sanchez-presume-comunidad-iberoamericana-pero-mitad-sus-lideres-no-pisa-madrid-tendra-que-verse-cara-milei-kast-20698073",
-"fecha": "2026-11-04T10:45+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "El PP confirma que Feijóo acudirá al funeral por las víctimas de Urda y espera que también asista Sánchez",
-"url": "https://www.europapress.es/nacional/noticia-pp-confirma-feijoo-acudira-funeral-victimas-urda-espera-tambien-asista-sanchez-20261104114424.html",
-"fecha": "2026-11-04T10:44+00:00"
 }
 ]

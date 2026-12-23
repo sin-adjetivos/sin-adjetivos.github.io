@@ -1,10 +1,10 @@
 {
-"actualizado": "2026-12-23T12:10+00:00",
+"actualizado": "2026-12-23T14:23+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
-"COPE": 115,
-"El Confidencial": 15,
+"COPE": 116,
+"El Confidencial": 14,
 "elDiario.es": 20,
 "El Español": 30,
 "El Mundo": 52,
@@ -16,8 +16,8 @@
 "OKdiario": 50,
 "RTVE": 180,
 "The Objective": 20,
-"20minutos": 31,
-"El Debate": 110,
+"20minutos": 35,
+"El Debate": 116,
 "La Razón": 15
 },
 "sin_feed": [
@@ -27,12 +27,12 @@
 "grupos": [
 {
 "medios": 15,
-"desde": "2026-12-22T11:53+00:00",
-"hasta": "2026-12-23T12:07+00:00",
+"desde": "2026-12-22T11:52+00:00",
+"hasta": "2026-12-23T13:01+00:00",
 "temas": [],
 "comunes": [
-"toledo",
 "alvarez",
+"toledo",
 "congreso",
 "cayetana",
 "senado",
@@ -85,9 +85,9 @@
 },
 {
 "medio": "elDiario.es",
-"titulo": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
-"url": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
-"fecha": "2026-12-22T13:54+00:00"
+"titulo": "Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso",
+"url": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html",
+"fecha": "2026-12-22T11:52+00:00"
 },
 {
 "medio": "Europa Press",
@@ -121,9 +121,9 @@
 },
 {
 "medio": "OKdiario",
-"titulo": "Cayetana Álvarez de Toledo es elegida presidenta del Congreso con los votos de PP y Vox",
-"url": "https://okdiario.com/espana/cayetana-alvarez-toledo-elegida-presidenta-del-congreso-votos-pp-vox-21459323",
-"fecha": "2026-12-23T11:17+00:00"
+"titulo": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán repetirá en el Senado",
+"url": "https://okdiario.com/espana/cayetana-alvarez-toledo-sea-presidenta-del-congreso-pedro-rollan-del-senado-21445591",
+"fecha": "2026-12-22T11:52+00:00"
 },
 {
 "medio": "The Objective",
@@ -143,12 +143,12 @@
 ],
 "comunes": [
 "indultara",
-"lunes",
 "gobierno",
+"lunes",
 "general",
 "fiscal",
-"garcia",
-"ortiz"
+"ortiz",
+"garcia"
 ],
 "titulares": [
 {
@@ -237,8 +237,8 @@
 "hasta": "2026-12-23T00:33+00:00",
 "temas": [],
 "comunes": [
-"investidura",
 "abascal",
+"investidura",
 "feijoo",
 "garantiza",
 "acuerdo",
@@ -328,11 +328,11 @@
 {
 "medios": 12,
 "desde": "2026-12-21T12:38+00:00",
-"hasta": "2026-12-22T11:52+00:00",
+"hasta": "2026-12-22T11:50+00:00",
 "temas": [],
 "comunes": [
-"vox",
 "senado",
+"vox",
 "congreso",
 "acuerdo",
 "presidira"
@@ -420,11 +420,11 @@
 "inmigracion"
 ],
 "comunes": [
-"cita",
 "ceuta",
+"cita",
+"civil",
 "gabinete",
 "sanchez",
-"civil",
 "guardia",
 "directora",
 "jefe"
@@ -505,95 +505,86 @@
 ]
 },
 {
-"medios": 12,
-"desde": "2026-12-21T12:13+00:00",
-"hasta": "2026-12-23T11:30+00:00",
-"temas": [
-"vivienda",
-"defensa",
-"justicia"
-],
+"medios": 11,
+"desde": "2026-12-23T10:24+00:00",
+"hasta": "2026-12-23T11:33+00:00",
+"temas": [],
 "comunes": [
-"prioridad",
+"ignacio",
+"gonzalez",
+"canal",
+"campo",
+"absuelve",
+"golf",
 "nacional",
-"ley",
-"valenciana",
-"vox",
-"suspende",
-"constitucional"
+"audiencia"
 ],
 "titulares": [
 {
 "medio": "ABC",
-"titulo": "Llorca reivindica los artículos de la 'prioridad nacional' valenciana paralizados por el Constitucional",
-"url": "https://www.abc.es/espana/comunidad-valenciana/llorca-reivindica-articulos-prioridad-nacional-valenciana-paralizados-20261223122917-nt.html",
-"fecha": "2026-12-23T11:30+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "El Constitucional suspende la 'prioridad nacional' de la ley valenciana de PP y Vox",
-"url": "https://www.cope.es/actualidad/noticias/constitucional-suspende-prioridad-nacional-ley-valenciana-pp-vox-20261222_3498668.html",
-"fecha": "2026-12-22T13:44+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "El Constitucional suspende la ley valenciana con la \"prioridad nacional\" tras el recurso del Gobierno",
-"url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-22/constitucional-ley-valenciana-prioridad-nacional_4492052/",
-"fecha": "2026-12-22T13:07+00:00"
+"titulo": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
+"url": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
+"fecha": "2026-12-23T11:33+00:00"
 },
 {
 "medio": "El Debate",
-"titulo": "El Tribunal Constitucional suspende la prioridad nacional, el veto al burka y la defensa de los nonatos en la Comunidad Valenciana",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/tribunal-constitucional-suspende-prioridad-nacional-veto-burka-defensa-nonatos-comunidad-valenciana_494465.html",
-"fecha": "2026-12-22T12:59+00:00"
+"titulo": "Absueltos Ignacio González y otros cuatro acusados de la pieza del Canal de Isabel II del caso Lezo",
+"url": "https://www.eldebate.com/espana/madrid/20261223/absueltos-ignacio-gonzalez-otros-cuatro-acusados-pieza-canal-isabel-ii-caso-lezo_494759.html",
+"fecha": "2026-12-23T10:36+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Absuelto Ignacio González en la pieza de 'Lezo' sobre las adjudicaciones del campo de golf del Canal de Isabel II",
+"url": "https://www.elespanol.com/espana/tribunales/20261223/absuelto-ignacio-gonzalez-pieza-lezo-adjudicaciones-campo-golf-canal-isabel-ii/1003744505242_0.html",
+"fecha": "2026-12-23T10:44+00:00"
 },
 {
 "medio": "El Mundo",
-"titulo": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
-"url": "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html",
-"fecha": "2026-12-21T17:25+00:00"
+"titulo": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
+"url": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
+"fecha": "2026-12-23T10:29+00:00"
 },
 {
-"medio": "El País",
-"titulo": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
-"url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
-"fecha": "2026-12-22T12:50+00:00"
+"medio": "elDiario.es",
+"titulo": "La Audiencia Nacional absuelve a Ignacio González por las mordidas en el caso del campo de golf del Canal de Isabel II",
+"url": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
+"fecha": "2026-12-23T10:24+00:00"
 },
 {
 "medio": "infoLibre",
-"titulo": "PP y Vox convierten en ley la ‘prioridad nacional’ en Castilla y León pese al aviso de Bruselas",
-"url": "https://www.infolibre.es/politica/pp-vox-convierten-ley-prioridad-nacional-castilla-leon-pese-aviso-bruselas_1_2243059.html",
-"fecha": "2026-12-21T12:29+00:00"
+"titulo": "La Audiencia Nacional absuelve a Ignacio González por la construcción del campo de golf del Canal",
+"url": "https://www.infolibre.es/justicia/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-obras-campo-golf-canal_1_2243201.html",
+"fecha": "2026-12-23T10:45+00:00"
 },
 {
 "medio": "La Razón",
-"titulo": "PP y Vox registran en Castilla y León una proposición de ley para aplicar la «prioridad nacional» en vivienda",
-"url": "https://www.larazon.es/espana/vox-registran-castilla-leon-proposicion-ley-aplicar-prioridad-nacional-vivienda_202612216b2916f9e379b114e4e1b0c7.html",
-"fecha": "2026-12-21T12:13+00:00"
+"titulo": "La Audiencia Nacional absuelve a Ignacio González por las adjudicaciones del Canal de Isabel II",
+"url": "https://www.larazon.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-canal-isabel_202612236b2ba2ff187d0d4959be18c4.html",
+"fecha": "2026-12-23T10:31+00:00"
 },
 {
 "medio": "La Vanguardia",
-"titulo": "El TC admite a trámite el recurso contra una ley valenciana y suspende la 'prioridad nacional'",
-"url": "https://www.lavanguardia.com/local/valencia/20261222/11714965/tc-admite-tramite-recurso-ley-valenciana-suspende-prioridad-nacional.html",
-"fecha": "2026-12-22T12:58+00:00"
+"titulo": "La Audiencia Nacional absuelve a Ignacio González por una pieza del caso Lezo",
+"url": "https://www.lavanguardia.com/politica/20261223/11715578/audiencia-nacional-absuelve-ignacio-gonzalez-pieza-caso-lezo.html",
+"fecha": "2026-12-23T10:37+00:00"
 },
 {
 "medio": "Libertad Digital",
-"titulo": "El Consitucional admite el recurso del Gobierno y paraliza la ley de acompañamiento de la Generalitat Valenciana",
-"url": "https://www.libertaddigital.com/valencia/2026-12-22/el-consitucional-admite-el-recurso-del-gobierno-y-paraliza-la-ley-de-acompanamiento-de-la-generalitat-valenciana-7508760/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-22T16:33+00:00"
+"titulo": "Ignacio González, su hermano y su cuñado, absueltos por las adjudicaciones del campo de golf en el Canal de Isabel II",
+"url": "https://www.libertaddigital.com/madrid/2026-12-23/ignacio-gonzalez-su-hermano-y-su-cunado-absueltos-por-las-adjudicaciones-del-campo-de-golf-en-el-canal-de-isabel-ii-7509096/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-23T10:59+00:00"
 },
 {
 "medio": "OKdiario",
-"titulo": "Las claves de la reforma de la Ley de Vivienda en Castilla y León que aplica la prioridad nacional de Vox",
-"url": "https://okdiario.com/espana/claves-reforma-ley-vivienda-castilla-leon-que-aplica-prioridad-nacional-vox-21446269",
-"fecha": "2026-12-21T16:30+00:00"
+"titulo": "La Audiencia Nacional absuelve a Ignacio González por el amaño del campo de golf del Canal, una de las piezas del ‘caso Lezo’",
+"url": "https://okdiario.com/espana/audiencia-nacional-absuelve-ignacio-gonzalez-amano-del-campo-golf-del-canal-piezas-del-caso-lezo-21459244",
+"fecha": "2026-12-23T10:53+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "El Constitucional suspende los artículos sobre la ‘prioridad nacional’ de la ley valenciana",
-"url": "https://theobjective.com/espana/tribunales/2026-12-22/constitucional-suspende-prioridad-nacional-valenciana/",
-"fecha": "2026-12-22T12:27+00:00"
+"titulo": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del ‘caso Lezo’",
+"url": "https://theobjective.com/espana/tribunales/2026-12-23/audiencia-nacional-ignacio-gonzalez-campo-golf-caso-lezo/",
+"fecha": "2026-12-23T10:31+00:00"
 }
 ]
 },
@@ -608,12 +599,12 @@
 "comunes": [
 "fiscalia",
 "europea",
-"supremo",
 "vox",
+"supremo",
 "fraude",
 "investigacion",
 "diputado",
-"supervise"
+"pide"
 ],
 "titulares": [
 {
@@ -680,79 +671,78 @@
 },
 {
 "medios": 10,
-"desde": "2026-12-23T10:24+00:00",
-"hasta": "2026-12-23T11:33+00:00",
-"temas": [],
+"desde": "2026-12-21T12:13+00:00",
+"hasta": "2026-12-23T11:30+00:00",
+"temas": [
+"vivienda"
+],
 "comunes": [
-"gonzalez",
-"ignacio",
-"absuelve",
-"audiencia",
+"prioridad",
+"ley",
 "nacional",
-"canal",
-"golf",
-"campo"
+"valenciana",
+"vox"
 ],
 "titulares": [
 {
 "medio": "ABC",
-"titulo": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
-"url": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
-"fecha": "2026-12-23T11:33+00:00"
+"titulo": "Llorca reivindica los artículos de la 'prioridad nacional' valenciana paralizados por el Constitucional",
+"url": "https://www.abc.es/espana/comunidad-valenciana/llorca-reivindica-articulos-prioridad-nacional-valenciana-paralizados-20261223122917-nt.html",
+"fecha": "2026-12-23T11:30+00:00"
 },
 {
-"medio": "El Debate",
-"titulo": "Absueltos Ignacio González y otros cuatro acusados de la pieza del Canal de Isabel II del caso Lezo",
-"url": "https://www.eldebate.com/espana/madrid/20261223/absueltos-ignacio-gonzalez-otros-cuatro-acusados-pieza-canal-isabel-ii-caso-lezo_494759.html",
-"fecha": "2026-12-23T10:36+00:00"
+"medio": "COPE",
+"titulo": "El Constitucional suspende la 'prioridad nacional' de la ley valenciana de PP y Vox",
+"url": "https://www.cope.es/actualidad/noticias/constitucional-suspende-prioridad-nacional-ley-valenciana-pp-vox-20261222_3498668.html",
+"fecha": "2026-12-22T13:44+00:00"
 },
 {
-"medio": "El Español",
-"titulo": "Absuelto Ignacio González en la pieza de 'Lezo' sobre las adjudicaciones del campo de golf del Canal de Isabel II",
-"url": "https://www.elespanol.com/espana/tribunales/20261223/absuelto-ignacio-gonzalez-pieza-lezo-adjudicaciones-campo-golf-canal-isabel-ii/1003744505242_0.html",
-"fecha": "2026-12-23T10:44+00:00"
+"medio": "El Confidencial",
+"titulo": "El Constitucional suspende la ley valenciana con la \"prioridad nacional\" tras el recurso del Gobierno",
+"url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-22/constitucional-ley-valenciana-prioridad-nacional_4492052/",
+"fecha": "2026-12-22T13:07+00:00"
 },
 {
 "medio": "El Mundo",
-"titulo": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
-"url": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
-"fecha": "2026-12-23T10:29+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "La Audiencia Nacional absuelve a Ignacio González por las mordidas en el caso del campo de golf del Canal de Isabel II",
-"url": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
-"fecha": "2026-12-23T10:24+00:00"
+"titulo": "El PP y Vox pactan conceder rango de ley a la \"prioridad nacional\" en vivienda en Castilla y León",
+"url": "https://www.elmundo.es/espana/2026/12/21/6b29527bfc6c831d548b4592.html",
+"fecha": "2026-12-21T17:25+00:00"
 },
 {
 "medio": "infoLibre",
-"titulo": "La Audiencia Nacional absuelve a Ignacio González por la construcción del campo de golf del Canal",
-"url": "https://www.infolibre.es/justicia/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-obras-campo-golf-canal_1_2243201.html",
-"fecha": "2026-12-23T10:45+00:00"
+"titulo": "PP y Vox convierten en ley la ‘prioridad nacional’ en Castilla y León pese al aviso de Bruselas",
+"url": "https://www.infolibre.es/politica/pp-vox-convierten-ley-prioridad-nacional-castilla-leon-pese-aviso-bruselas_1_2243059.html",
+"fecha": "2026-12-21T12:29+00:00"
 },
 {
 "medio": "La Razón",
-"titulo": "La Audiencia Nacional absuelve a Ignacio González por las adjudicaciones del Canal de Isabel II",
-"url": "https://www.larazon.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-canal-isabel_202612236b2ba2ff187d0d4959be18c4.html",
-"fecha": "2026-12-23T10:31+00:00"
+"titulo": "PP y Vox registran en Castilla y León una proposición de ley para aplicar la «prioridad nacional» en vivienda",
+"url": "https://www.larazon.es/espana/vox-registran-castilla-leon-proposicion-ley-aplicar-prioridad-nacional-vivienda_202612216b2916f9e379b114e4e1b0c7.html",
+"fecha": "2026-12-21T12:13+00:00"
 },
 {
 "medio": "La Vanguardia",
-"titulo": "La Audiencia Nacional absuelve a Ignacio González por una pieza del caso Lezo",
-"url": "https://www.lavanguardia.com/politica/20261223/11715578/audiencia-nacional-absuelve-ignacio-gonzalez-pieza-caso-lezo.html",
-"fecha": "2026-12-23T10:37+00:00"
+"titulo": "El TC admite a trámite el recurso contra una ley valenciana y suspende la 'prioridad nacional'",
+"url": "https://www.lavanguardia.com/local/valencia/20261222/11714965/tc-admite-tramite-recurso-ley-valenciana-suspende-prioridad-nacional.html",
+"fecha": "2026-12-22T12:58+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El Consitucional admite el recurso del Gobierno y paraliza la ley de acompañamiento de la Generalitat Valenciana",
+"url": "https://www.libertaddigital.com/valencia/2026-12-22/el-consitucional-admite-el-recurso-del-gobierno-y-paraliza-la-ley-de-acompanamiento-de-la-generalitat-valenciana-7508760/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-22T16:33+00:00"
 },
 {
 "medio": "OKdiario",
-"titulo": "La Audiencia Nacional absuelve a Ignacio González por el amaño del campo de golf del Canal, una de las piezas del ‘caso Lezo’",
-"url": "https://okdiario.com/espana/audiencia-nacional-absuelve-ignacio-gonzalez-amano-del-campo-golf-del-canal-piezas-del-caso-lezo-21459244",
-"fecha": "2026-12-23T10:53+00:00"
+"titulo": "Las claves de la reforma de la Ley de Vivienda en Castilla y León que aplica la prioridad nacional de Vox",
+"url": "https://okdiario.com/espana/claves-reforma-ley-vivienda-castilla-leon-que-aplica-prioridad-nacional-vox-21446269",
+"fecha": "2026-12-21T16:30+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del ‘caso Lezo’",
-"url": "https://theobjective.com/espana/tribunales/2026-12-23/audiencia-nacional-ignacio-gonzalez-campo-golf-caso-lezo/",
-"fecha": "2026-12-23T10:31+00:00"
+"titulo": "El Constitucional suspende los artículos sobre la ‘prioridad nacional’ de la ley valenciana",
+"url": "https://theobjective.com/espana/tribunales/2026-12-22/constitucional-suspende-prioridad-nacional-valenciana/",
+"fecha": "2026-12-22T12:27+00:00"
 }
 ]
 },
@@ -766,12 +756,12 @@
 ],
 "comunes": [
 "indulto",
+"ortiz",
+"simbolica",
 "reparacion",
 "garcia",
-"simbolica",
-"ortiz",
-"condena",
 "injusta",
+"condena",
 "agradece"
 ],
 "titulares": [
@@ -837,8 +827,8 @@
 "hasta": "2026-12-21T17:14+00:00",
 "temas": [],
 "comunes": [
-"begona",
 "deficiencias",
+"begona",
 "audiencia",
 "gomez",
 "sumario",
@@ -978,6 +968,81 @@
 ]
 },
 {
+"medios": 9,
+"desde": "2026-12-23T12:06+00:00",
+"hasta": "2026-12-23T13:33+00:00",
+"temas": [
+"impuestos",
+"justicia"
+],
+"comunes": [
+"caso",
+"juez",
+"anticorrupcion",
+"fiscalia",
+"zapatero",
+"calama",
+"pide",
+"deje"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Anticorrupción pide al juez del caso Zapatero que ceda la causa a otro instructor de la Audiencia Nacional",
+"url": "https://www.20minutos.es/nacional/juez-caso-zapatero-exonera-abogado-que-propuso-tocar-abalos-para-lograr-rescate-plus-ultra_7077203_0.html",
+"fecha": "2026-12-23T12:15+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "El juez Calama defenderá seguir al frente del caso Plus Ultra tras pedir Anticorrupción que se abstenga",
+"url": "https://www.abc.es/espana/juez-calama-defendera-seguir-frente-plus-ultra-20261223143051-nt.html",
+"fecha": "2026-12-23T13:33+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "La Fiscalía pide que la causa de Zapatero por el 'caso Plus Ultra' en la Audiencia cambie de juez y recaiga en Ismael Moreno",
+"url": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-pide-causa-zapatero-caso-plus-ultra-audiencia-cambie-juez-recaiga-ismael-moreno/1003744505557_0.html",
+"fecha": "2026-12-23T12:58+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
+"url": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
+"fecha": "2026-12-23T12:06+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Choque entre la Fiscalía y el juez: Anticorrupción solicita que Calama deje de llevar el ‘caso Plus Ultra’",
+"url": "https://elpais.com/espana/2026-12-23/choque-entre-la-fiscalia-y-el-juez-anticorrupcion-solicita-que-calama-deje-de-llevar-el-caso-plus-ultra.html",
+"fecha": "2026-12-23T12:07+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Anticorrupción pide al juez Calama que deje el caso Zapatero y se lo devuelva a Ismael Moreno por una cuestión de competencia",
+"url": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html",
+"fecha": "2026-12-23T12:10+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "La Fiscalía Anticorrupción pide a Calama que deje el caso Plus Ultra y se lo devuelva a Ismael Moreno",
+"url": "https://www.libertaddigital.com/espana/2026-12-23/la-fiscalia-anticorrupcion-pide-a-calama-que-deje-el-caso-plus-ultra-y-se-lo-devuelva-a-ismael-moreno-7509176/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-23T13:27+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Choque entre Anticorrupción y el juez Calama: la Fiscalía pide que deje de instruir el ‘caso Zapatero’",
+"url": "https://okdiario.com/espana/choque-anticorrupcion-juez-calama-fiscalia-pide-que-deje-instruir-caso-zapatero-21460470",
+"fecha": "2026-12-23T12:34+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La Fiscalía pide que el ‘caso Zapatero’ vuelva al juez que se abstuvo por comer con un imputado",
+"url": "https://theobjective.com/espana/tribunales/2026-12-23/fiscalia-caso-zapatero-juez-imputado/",
+"fecha": "2026-12-23T12:54+00:00"
+}
+]
+},
+{
 "medios": 8,
 "desde": "2026-12-21T09:04+00:00",
 "hasta": "2026-12-22T03:30+00:00",
@@ -1043,6 +1108,75 @@
 ]
 },
 {
+"medios": 8,
+"desde": "2026-12-23T12:54+00:00",
+"hasta": "2026-12-23T14:04+00:00",
+"temas": [
+"defensa",
+"territorio"
+],
+"comunes": [
+"alvarez",
+"toledo",
+"congreso",
+"espanol",
+"reforma",
+"reglamento",
+"promete",
+"ambiciosa"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento del Congreso",
+"url": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+"fecha": "2026-12-23T13:54+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Álvarez de Toledo promete regenerar el Congreso y hace una defensa del español que anticipa una guerra por los 'pinganillos'",
+"url": "https://www.elconfidencial.com/espana/2026-12-23/alvarez-de-toledo-promete-regenerar-el-congreso-y-hace-una-defensa-del-espanol-que-anticipa-una-guerra-por-los-pinganillos_4493287/",
+"fecha": "2026-12-23T13:54+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Álvarez de Toledo promete \"regeneración\", poner \"reglas\" al Gobierno y usar el español como vía de \"convivencia\"",
+"url": "https://www.elespanol.com/espana/politica/20261223/cayetana-lvarez-toledo-promete-regeneracin-reglas-gobierno-espaol-convivencia/1003744505048_0.html",
+"fecha": "2026-12-23T14:04+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
+"url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+"fecha": "2026-12-23T13:11+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Álvarez de Toledo reivindica el \"español\" como \"lengua común\" y anuncia una \"ambiciosa\" reforma del Congreso",
+"url": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
+"fecha": "2026-12-23T13:00+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Álvarez de Toledo promete \"regenerar\" el Congreso y presidir con \"independencia\" y con el español como \"lengua común\"",
+"url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+"fecha": "2026-12-23T13:13+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Cayetana Álvarez de Toledo promete una reforma del Reglamento del Congreso y reivindica el uso del español",
+"url": "https://www.lavanguardia.com/politica/20261223/11715763/cayetana-alvarez-toledo-promete-regeneracion-reforma-reglamento-congreso.html",
+"fecha": "2026-12-23T12:54+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Álvarez de Toledo reformará el Reglamento del Congreso para una \"regeneración ambiciosa con reglas, control y límites\"",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-23/alvarez-de-toledo-reformara-el-reglamento-del-congreso-para-una-regeneracion-ambiciosa-con-reglas-control-y-limites-7509207/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-23T13:14+00:00"
+}
+]
+},
+{
 "medios": 7,
 "desde": "2026-12-20T22:21+00:00",
 "hasta": "2026-12-21T08:57+00:00",
@@ -1051,13 +1185,13 @@
 "justicia"
 ],
 "comunes": [
-"garcia",
-"indultar",
 "decision",
+"indultar",
 "ortiz",
+"garcia",
 "vergonzosa",
+"enfermiza",
 "condescendencia",
-"delito",
 "sanchez"
 ],
 "titulares": [
@@ -1107,18 +1241,78 @@
 },
 {
 "medios": 7,
+"desde": "2026-12-21T13:52+00:00",
+"hasta": "2026-12-21T20:43+00:00",
+"temas": [],
+"comunes": [
+"mazon",
+"alicante",
+"carlos",
+"agrede",
+"joven",
+"centro",
+"calle",
+"caminaba"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Un desconocido agrede a Carlos Mazón con cuatro puñetazos en la cabeza cuando caminaba por el centro de Alicante",
+"url": "https://www.20minutos.es/comunidad-valenciana/un-desconocido-agrede-carlos-mazon-cuando-caminaba-por-centro-alicante_7076255_0.html",
+"fecha": "2026-12-21T14:15+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Un joven agrede a golpes a Carlos Mazón en plena calle en Alicante",
+"url": "https://www.abc.es/espana/comunidad-valenciana/joven-agrede-golpes-carlos-mazon-plena-calle-20261221151536-nt.html",
+"fecha": "2026-12-21T15:44+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "El joven agresor del expresidente de la Generalitat Valenciana Carlos Mazón en una calle de Alicante se entrega a la Policía",
+"url": "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/alicante/noticias/joven-agresor-expresidente-generalitat-valenciana-carlos-mazon-calle-alicante-entrega-policia-20261221_3498195.html",
+"fecha": "2026-12-21T20:43+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Un joven agrede a Carlos Mazón en plena calle en Alicante",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261221/joven-agrede-carlos-mazon-plena-calle-alicante_494046.html",
+"fecha": "2026-12-21T13:52+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "Un desconocido agrede a Carlos Mazón cuando caminaba por el centro de Alicante",
+"url": "https://www.infolibre.es/politica/desconocido-agrede-carlos-mazon-caminaba-centro-alicante_1_2243071.html",
+"fecha": "2026-12-21T14:46+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Un hombre agrede al ex presidente de la Generalitat Carlos Mazón en pleno centro de Alicante",
+"url": "https://okdiario.com/comunidad-valenciana/desconocido-agrede-ex-presidente-generalitat-carlos-mazon-pleno-centro-alicante-21444533",
+"fecha": "2026-12-21T14:15+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Un joven agrede a puñetazos a Carlos Mazón cuando caminaba por el centro de Alicante",
+"url": "https://theobjective.com/espana/comunidad-valenciana/2026-12-21/joven-agresion-carlos-mazon-alicante/",
+"fecha": "2026-12-21T14:19+00:00"
+}
+]
+},
+{
+"medios": 7,
 "desde": "2026-12-21T19:02+00:00",
 "hasta": "2026-12-21T21:48+00:00",
 "temas": [],
 "comunes": [
 "lopez",
-"patxi",
 "psoe",
+"patxi",
 "congreso",
-"juan",
 "espadas",
+"juan",
 "senado",
-"portavoces"
+"armengol"
 ],
 "titulares": [
 {
@@ -1175,8 +1369,8 @@
 "amplio",
 "frente",
 "puesto",
-"congreso",
 "erc",
+"congreso",
 "mesa",
 "psoe"
 ],
@@ -1233,12 +1427,12 @@
 "defensa"
 ],
 "comunes": [
-"andalucia",
-"adelante",
 "bng",
+"adelante",
+"andalucia",
 "grupo",
-"congreso",
 "parlamentario",
+"congreso",
 "conjunto"
 ],
 "titulares": [
@@ -1296,9 +1490,9 @@
 "terremoto",
 "magnitud",
 "epicentro",
-"rey",
 "arenas",
 "sacude",
+"rey",
 "alhama"
 ],
 "titulares": [
@@ -1356,13 +1550,13 @@
 "justicia"
 ],
 "comunes": [
-"ultima",
 "directo",
 "hora",
+"ultima",
 "senado",
 "congreso",
-"indulto",
 "politica",
+"indulto",
 "vox"
 ],
 "titulares": [
@@ -1412,69 +1606,15 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-20T14:02+00:00",
-"hasta": "2026-12-20T17:29+00:00",
-"temas": [],
-"comunes": [
-"planeadora",
-"volcar",
-"desaparecido",
-"muerto",
-"guardia",
-"lugo",
-"huia",
-"civil"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Un muerto y un desaparecido al volcar una planeadora frente a Burela tras huir del puerto de San Cibrao",
-"url": "https://www.abc.es/espana/galicia/buscan-dos-desaparecidos-tras-volcar-planeadora-huyo-20261220141820-nt.html",
-"fecha": "2026-12-20T17:29+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Un muerto y un desaparecido tras volcar un planeadora que huía de la Guardia Civil en Lugo",
-"url": "https://www.eldebate.com/espana/galicia/lugo/20261220/muerto-desaparecido-volcar-planeadora-huia-guardia-civil-lugo_493746.html",
-"fecha": "2026-12-20T14:21+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Al menos un muerto y un desaparecido tras volcar una planeadora en la costa de Lugo cuando huía de la Guardia Civil",
-"url": "https://www.elespanol.com/espana/20261220/muerto-desaparecido-volcar-planeadora-costa-lugo-huia-guardia-civil/1003744501480_0.html",
-"fecha": "2026-12-20T14:02+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Un muerto y un desaparecido tras volcar una planeadora en Burela (Lugo) que huía de la Guardia Civil",
-"url": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html",
-"fecha": "2026-12-20T14:09+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Un muerto y un desaparecido tras volcar un planeadora que huía de la Guardia Civil en Lugo",
-"url": "https://www.libertaddigital.com/espana/2026-12-20/un-muerto-y-un-desaparecido-tras-volcar-un-planeadora-que-huia-de-la-guardia-civil-en-lugo-7507884/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-20T14:30+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Un muerto y un desaparecido al volcar una planeadora cuando huía de la Guardia Civil en Lugo",
-"url": "https://okdiario.com/galicia/muerto-desaparecido-volcar-planeadora-cuando-huia-guardia-civil-lugo-21438434",
-"fecha": "2026-12-20T14:15+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-20T13:55+00:00",
+"desde": "2026-12-20T14:33+00:00",
 "hasta": "2026-12-21T11:13+00:00",
 "temas": [],
 "comunes": [
+"pintadas",
 "colegio",
 "eta",
-"pintadas",
-"vox",
 "vizcaya",
+"vox",
 "gora",
 "amenazas",
 "ertzaintza"
@@ -1512,112 +1652,9 @@
 },
 {
 "medio": "The Objective",
-"titulo": "Investigan pintadas de apoyo a ETA y amenazas contra PP y Vox en un colegio de Vizcaya",
-"url": "https://theobjective.com/espana/2026-12-20/ertzaintza-pintadas-eta-pp-vox/",
-"fecha": "2026-12-20T13:55+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-21T13:52+00:00",
-"hasta": "2026-12-21T17:31+00:00",
-"temas": [],
-"comunes": [
-"mazon",
-"agrede",
-"carlos",
-"alicante",
-"centro",
-"joven",
-"caminaba"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Un desconocido agrede a Carlos Mazón con cuatro puñetazos en la cabeza cuando caminaba por el centro de Alicante",
-"url": "https://www.20minutos.es/comunidad-valenciana/un-desconocido-agrede-carlos-mazon-cuando-caminaba-por-centro-alicante_7076255_0.html",
-"fecha": "2026-12-21T14:15+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Un joven agrede a golpes a Carlos Mazón en plena calle en Alicante",
-"url": "https://www.abc.es/espana/comunidad-valenciana/joven-agrede-golpes-carlos-mazon-plena-calle-20261221151536-nt.html",
-"fecha": "2026-12-21T15:44+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Un joven agrede a Carlos Mazón en plena calle en Alicante",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261221/joven-agrede-carlos-mazon-plena-calle-alicante_494046.html",
-"fecha": "2026-12-21T13:52+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "Un desconocido agrede a Carlos Mazón cuando caminaba por el centro de Alicante",
-"url": "https://www.infolibre.es/politica/desconocido-agrede-carlos-mazon-caminaba-centro-alicante_1_2243071.html",
-"fecha": "2026-12-21T14:46+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Un hombre agrede al ex presidente de la Generalitat Carlos Mazón en pleno centro de Alicante",
-"url": "https://okdiario.com/comunidad-valenciana/desconocido-agrede-ex-presidente-generalitat-carlos-mazon-pleno-centro-alicante-21444533",
-"fecha": "2026-12-21T14:15+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Un joven agrede a puñetazos a Carlos Mazón cuando caminaba por el centro de Alicante",
-"url": "https://theobjective.com/espana/comunidad-valenciana/2026-12-21/joven-agresion-carlos-mazon-alicante/",
-"fecha": "2026-12-21T14:19+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-21T13:59+00:00",
-"hasta": "2026-12-22T10:33+00:00",
-"temas": [],
-"comunes": [
-"mazon",
-"carlos",
-"alicante",
-"centro"
-],
-"titulares": [
-{
-"medio": "COPE",
-"titulo": "El joven agresor del expresidente de la Generalitat Valenciana Carlos Mazón en una calle de Alicante se entrega a la Policía",
-"url": "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/alicante/noticias/joven-agresor-expresidente-generalitat-valenciana-carlos-mazon-calle-alicante-entrega-policia-20261221_3498195.html",
-"fecha": "2026-12-21T20:43+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Carlos Mazón, agredido en el centro de Alicante",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/alicante/20261221/carlos-mazon-agredido-centro-alicante_494060.html",
-"fecha": "2026-12-21T14:28+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Carlos Mazón, agredido en el centro de Alicante",
-"url": "https://www.europapress.es/comunitat-valenciana/noticia-carlos-mazon-agredido-centro-alicante-20261221151242.html",
-"fecha": "2026-12-21T14:12+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante",
-"url": "https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html",
-"fecha": "2026-12-21T13:59+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Golpean a Carlos Mazón hasta derribarlo en pleno centro de Alicante",
-"url": "https://www.libertaddigital.com/valencia/2026-12-21/golpean-a-carlos-mazon-en-plena-calle-7508210/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-21T14:35+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El joven de 22 años que agredió a Carlos Mazón en Alicante se entrega a la Policía",
-"url": "https://theobjective.com/espana/comunidad-valenciana/2026-12-21/joven-agredio-carlos-mazon-alicante-entrega-policia/",
-"fecha": "2026-12-21T20:38+00:00"
+"titulo": "El colegio de Vizcaya condena el ataque con pintadas sobre ETA y amenazas a PP y Vox",
+"url": "https://theobjective.com/sociedad/educacion/2026-12-20/colegio-vizcaya-ataque-pintadas-eta/",
+"fecha": "2026-12-20T18:41+00:00"
 }
 ]
 },
@@ -1679,74 +1716,20 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-22T10:36+00:00",
-"hasta": "2026-12-22T14:42+00:00",
-"temas": [],
-"comunes": [
-"libertad",
-"mazon",
-"100",
-"metros",
-"acercarse",
-"podra",
-"cargos",
-"agredio"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Mazón ratifica en el juzgado la denuncia y su agresor queda en libertad con cargos: no podrá acercarse ni comunicarse con él",
-"url": "https://www.20minutos.es/comunidad-valenciana/mazon-ratifica-juzgado-denuncia-por-su-agresion-agradece-apoyo-recibido-que-no-le-vuelva-pasar-nadie_7076613_0.html",
-"fecha": "2026-12-22T10:36+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Libertad y orden de alejamiento de 100 metros para el joven que agredió a Mazón",
-"url": "https://www.abc.es/espana/comunidad-valenciana/juez-joven-agredio-carlos-mazon-20261222123759-nt.html",
-"fecha": "2026-12-22T12:24+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "El joven detenido por agredir a Mazón, en libertad con medidas cautelares: no podrá acercarse a él a menos de 100 metros",
-"url": "https://www.elespanol.com/espana/politica/20261222/joven-detenido-agredir-mazon-libertad-medidas-cautelares-no-podra-acercarse-metros/1003744504237_0.html",
-"fecha": "2026-12-22T14:42+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "En libertad el individuo que agredió a Mazón con cuatro puñetazos en Alicante",
-"url": "https://www.libertaddigital.com/valencia/2026-12-22/en-libertad-el-individuo-que-agredio-a-mazon-con-cuatro-punetazos-en-alicante-7508599/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-22T12:43+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "La juez pone en libertad con cargos al agresor de Mazón y le impone una orden de alejamiento de 100 metros",
-"url": "https://okdiario.com/comunidad-valenciana/juez-pone-libertad-cargos-agresor-mazon-impone-orden-alejamiento-100-metros-21447993",
-"fecha": "2026-12-22T12:27+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Libertad con cargos para el joven que agredió a Mazón, que no podrá acercarse a 100 metros",
-"url": "https://theobjective.com/espana/tribunales/2026-12-22/libertad-cargos-mazon/",
-"fecha": "2026-12-22T11:45+00:00"
-}
-]
-},
-{
-"medios": 6,
 "desde": "2026-12-22T11:24+00:00",
 "hasta": "2026-12-22T18:50+00:00",
 "temas": [
 "justicia"
 ],
 "comunes": [
-"supremo",
+"rubiales",
 "confirma",
 "hermoso",
-"rubiales",
-"jenni",
+"supremo",
 "beso",
 "condena",
-"sexual"
+"jenni",
+"agresion"
 ],
 "titulares": [
 {
@@ -1788,6 +1771,165 @@
 ]
 },
 {
+"medios": 6,
+"desde": "2026-12-23T08:10+00:00",
+"hasta": "2026-12-23T12:01+00:00",
+"temas": [],
+"comunes": [
+"diaz",
+"kitchen",
+"psoe",
+"fernandez",
+"prision",
+"pide",
+"ingreso"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El PSOE registra la petición del ingreso en prisión de Fernández Díaz, Villarejo y otros tres condenados por el caso Kitchen",
+"url": "https://www.20minutos.es/nacional/psoe-pide-ingreso-prision-fernandez-diaz-villarejo-otros-tres-condenados-por-caso-kitchen_7077018_0.html",
+"fecha": "2026-12-23T08:46+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Piden el ingreso en prisión del exministro Fernández Díaz por Kitchen",
+"url": "https://www.eldebate.com/espana/20261223/piden-ingreso-prision-exministro-fernandez-diaz-kitchen_494715.html",
+"fecha": "2026-12-23T10:34+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "La acusación del PSOE en Kitchen pide que Fernández Díaz, su número dos y dos mandos policiales ingresen ya en prisión",
+"url": "https://www.eldiario.es/politica/acusacion-psoe-kitchen-pide-fernandez-diaz-numero-mandos-policiales-ingresen-prision_1_13753577.html",
+"fecha": "2026-12-23T08:10+00:00"
+},
+{
+"medio": "infoLibre",
+"titulo": "El PSOE pide el ingreso en prisión inmediato de los seis condenados de la operación 'Kitchen'",
+"url": "https://www.infolibre.es/justicia/psoe-pide-ingreso-prision-inmediato-condenados-operacion-kitchen_1_2243184.html",
+"fecha": "2026-12-23T08:48+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El PSOE pide el ingreso en prisión del exministro Fernández Díaz, condenado por Kitchen",
+"url": "https://www.lavanguardia.com/politica/20261223/11715432/psoe-pide-ingreso-prision-exministrp-fernandez-diaz-condenado-kitchen.html",
+"fecha": "2026-12-23T08:25+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El PSOE pide al juez que Fernández Díaz entre en la cárcel porque tiene dinero y \"amplios\" contactos para fugarse",
+"url": "https://www.libertaddigital.com/espana/2026-12-23/el-psoe-pide-al-juez-que-fernandez-diaz-entre-en-la-carcel-porque-tiene-dinero-y-amplios-contactos-para-fugarse-7509146/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-23T12:01+00:00"
+}
+]
+},
+{
+"medios": 6,
+"desde": "2026-12-23T09:31+00:00",
+"hasta": "2026-12-23T12:51+00:00",
+"temas": [],
+"comunes": [
+"espana",
+"viva",
+"general",
+"legislatura",
+"asarta",
+"vox"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Alberto Asarta termina su discurso como diputado de mayor edad al grito de '¡Viva España!' y el hemiciclo le responde: \"¡Viva!\"",
+"url": "https://www.20minutos.es/nacional/alberto-asarta-vox-concluye-su-discurso-como-diputado-mayor-edad-grito-viva-espana-congreso-responda-viva_7077073_0.html",
+"fecha": "2026-12-23T10:24+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Asarta (Vox) termina el discurso de apertura de la Legislatura con un: «Feliz Navidad y que viva España»",
+"url": "https://www.eldebate.com/espana/20261223/asarta-vox-termina-primer-discurso-sesion-feliz-navidad-viva-espana_494695.html",
+"fecha": "2026-12-23T09:47+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Un \"¡viva España!\" abre la legislatura con un general de Vox al frente de la Mesa de Edad",
+"url": "https://www.elmundo.es/espana/2026/12/23/6b2bc32e21efa07b6e8b4586.html",
+"fecha": "2026-12-23T12:51+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Asarta, el general de Vox que abrió la sesión con un “¡viva España!\"",
+"url": "https://elpais.com/espana/2026-12-23/asarta-el-general-en-cuya-espana-no-caben-los-independentistas.html",
+"fecha": "2026-12-23T11:52+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "El general Alberto Asarta da comienzo a la XVI Legislatura al grito de «¡Viva España!»",
+"url": "https://www.larazon.es/espana/general-alberto-asarta-comienzo-xvi-legislatura-grito-viva-espana_202612236b2b94ed182d56027db746d3.html",
+"fecha": "2026-12-23T09:31+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El arranque de la legislatura: del \"¡viva España!\" del general de Vox al chándal del diputado de ERC",
+"url": "https://www.libertaddigital.com/espana/2026-12-23/el-arranque-de-la-legislatura-del-viva-espana-del-general-de-vox-al-chandal-del-diputado-de-erc-7509057/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-23T10:04+00:00"
+}
+]
+},
+{
+"medios": 6,
+"desde": "2026-12-23T13:33+00:00",
+"hasta": "2026-12-23T14:16+00:00",
+"temas": [],
+"comunes": [
+"congreso",
+"quero",
+"vox",
+"portavoz",
+"carlos",
+"nombra",
+"pepa",
+"millan"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Vox nombra a Carlos Hernández Quero como portavoz en el Congreso en sustitución de Pepa Millán",
+"url": "https://www.20minutos.es/nacional/vox-nombra-carlos-hernandez-quero-como-portavoz-congreso-sustitucion-pepa-millan_7077243_0.html",
+"fecha": "2026-12-23T14:16+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Vox nombra a Carlos H. Quero portavoz en el Congreso de los Diputados en sustitución de Pepa Millán",
+"url": "https://www.elconfidencial.com/espana/2026-12-23/vox-nombra-a-carlos-h-quero-portavoz-en-el-congreso-de-los-diputados-en-sustitucion-de-pepa-millan_4493282/",
+"fecha": "2026-12-23T13:43+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'",
+"url": "https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html",
+"fecha": "2026-12-23T13:40+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Vox sustituye a Pepa Millán por Carlos H. Quero como portavoz en el Congreso y mantiene a Figaredo de secretario general",
+"url": "https://www.larazon.es/espana/vox-sustituye-pepa-millan-carlos-quero-como-portavoz-mantiene-figaredo-secretario-general_202612236b2bcda7a7447d0a78c8cf3b.html",
+"fecha": "2026-12-23T13:33+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Vox nombra a Carlos Hernández Quero nuevo portavoz en el Congreso y mantiene a Figaredo como secretario general",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-23/1-vox-nombra-a-carlos-hernandez-quero-nuevo-portavoz-en-el-congreso-y-mantiene-a-figaredo-como-secretario-general-7509244/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-23T13:53+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Vox nombra a Carlos Quero nuevo portavoz en el Congreso en sustitución de Pepa Millán",
+"url": "https://theobjective.com/espana/politica/2026-12-23/vox-carlos-quero-portavoz-congreso-pepa-millan/",
+"fecha": "2026-12-23T14:07+00:00"
+}
+]
+},
+{
 "medios": 5,
 "desde": "2026-12-20T17:32+00:00",
 "hasta": "2026-12-21T11:08+00:00",
@@ -1796,14 +1938,14 @@
 "justicia"
 ],
 "comunes": [
-"indulto",
 "vox",
+"indulto",
+"ortiz",
 "traicion",
 "espana",
 "garcia",
-"ortiz",
-"tomadura",
-"pelo"
+"pelo",
+"tomadura"
 ],
 "titulares": [
 {
@@ -1849,12 +1991,12 @@
 "comunes": [
 "ayuso",
 "indulto",
-"democracia",
-"negro",
 "sanchez",
+"negro",
+"democracia",
+"ortiz",
 "autoindulto",
-"garcia",
-"ortiz"
+"garcia"
 ],
 "titulares": [
 {
@@ -1897,8 +2039,8 @@
 "territorio"
 ],
 "comunes": [
-"puigdemont",
 "oposicion",
+"puigdemont",
 "jefe",
 "cataluna",
 "junts",
@@ -1950,13 +2092,13 @@
 ],
 "comunes": [
 "vox",
-"internet",
 "traspaso",
+"internet",
 "poderes",
 "documentos",
 "gobierno",
 "funciones",
-"tomadura"
+"pelo"
 ],
 "titulares": [
 {
@@ -1997,10 +2139,10 @@
 "hasta": "2026-12-21T23:01+00:00",
 "temas": [],
 "comunes": [
-"indulto",
+"ortiz",
 "garcia",
 "anular",
-"ortiz",
+"indulto",
 "puede",
 "gobierno",
 "feijoo"
@@ -2040,52 +2182,46 @@
 },
 {
 "medios": 5,
-"desde": "2026-12-20T22:12+00:00",
-"hasta": "2026-12-22T04:00+00:00",
-"temas": [
-"impuestos",
-"justicia"
-],
+"desde": "2026-12-21T13:59+00:00",
+"hasta": "2026-12-22T10:33+00:00",
+"temas": [],
 "comunes": [
-"consejo",
-"ministros",
-"ortiz",
-"ultimo",
-"indulto",
-"garcia",
-"sanchez",
-"gobierno"
+"mazon",
+"centro",
+"alicante",
+"carlos",
+"agredido"
 ],
 "titulares": [
 {
-"medio": "COPE",
-"titulo": "Sánchez concederá mañana un indulto parcial al exfiscal general del Estado, Álvaro García Ortiz, en su último Consejo de Ministros",
-"url": "https://www.cope.es/actualidad/espana/noticias/sanchez-concedera-manana-indulto-parcial-exfiscal-general-alvaro-garcia-ortiz-ultimo-consejo-ministros-20261220_3497474.html",
-"fecha": "2026-12-20T22:12+00:00"
-},
-{
 "medio": "El Debate",
-"titulo": "El Gobierno de Sánchez se resiste a despedirse y convoca un último Consejo de Ministros en enero",
-"url": "https://www.eldebate.com/espana/20261221/gobierno-sanchez-resiste-despedirse-convoca-ultimo-consejo-ministros-enero_493950.html",
-"fecha": "2026-12-21T12:34+00:00"
+"titulo": "Carlos Mazón, agredido en el centro de Alicante",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/alicante/20261221/carlos-mazon-agredido-centro-alicante_494060.html",
+"fecha": "2026-12-21T14:28+00:00"
 },
 {
-"medio": "El Español",
-"titulo": "Robles calló en el Consejo de Ministros en el indulto a Ortiz aunque rechazó como juez que lo dé un Gobierno en funciones",
-"url": "https://www.elespanol.com/espana/20261222/robles-callo-consejo-ministros-indulto-ortiz-rechazo-juez-gobierno-funciones/1003744503007_0.html",
-"fecha": "2026-12-22T04:00+00:00"
+"medio": "Europa Press",
+"titulo": "Carlos Mazón, agredido en el centro de Alicante",
+"url": "https://www.europapress.es/comunitat-valenciana/noticia-carlos-mazon-agredido-centro-alicante-20261221151242.html",
+"fecha": "2026-12-21T14:12+00:00"
 },
 {
-"medio": "La Razón",
-"titulo": "Consejo de Ministros, en directo: el Gobierno prevé aprobar hoy el indulto a Álvaro García Ortiz y el PP anuncia su rechazo",
-"url": "https://www.larazon.es/espana/consejo-ministros-directo-gobierno-preve-aprobar-hoy-indulto-alvaro-garcia-ortiz-anuncia-rechazo_202612216b286998ca3ee244ee089c54.html",
-"fecha": "2026-12-21T12:49+00:00"
+"medio": "La Vanguardia",
+"titulo": "Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante",
+"url": "https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html",
+"fecha": "2026-12-21T13:59+00:00"
 },
 {
-"medio": "The Objective",
-"titulo": "El último Consejo de Ministros de Sánchez indulta a García Ortiz",
-"url": "https://theobjective.com/videos/espana/politica/2026-12-21/consejo-ministros-sanchez-indulta-garcia-ortiz/",
-"fecha": "2026-12-21T10:52+00:00"
+"medio": "Libertad Digital",
+"titulo": "Golpean a Carlos Mazón hasta derribarlo en pleno centro de Alicante",
+"url": "https://www.libertaddigital.com/valencia/2026-12-21/golpean-a-carlos-mazon-en-plena-calle-7508210/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-21T14:35+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "El agresor de Mazón aprovechó que el ex presidente paseaba sin escolta por el centro de Alicante",
+"url": "https://okdiario.com/comunidad-valenciana/agresor-mazon-aprovecho-que-ex-presidente-paseaba-sin-escolta-centro-alicante-21448171",
+"fecha": "2026-12-21T23:13+00:00"
 }
 ]
 },
@@ -2097,11 +2233,11 @@
 "justicia"
 ],
 "comunes": [
-"juridica",
-"marlaska",
-"distincion",
 "gobierno",
+"distincion",
+"juridica",
 "maxima",
+"marlaska",
 "cgpj",
 "provocacion",
 "premia"
@@ -2148,11 +2284,11 @@
 "impuestos"
 ],
 "comunes": [
-"permanente",
 "diputacion",
+"permanente",
 "decretos",
-"pensiones",
 "subida",
+"pensiones",
 "convalida"
 ],
 "titulares": [
@@ -2189,104 +2325,6 @@
 ]
 },
 {
-"medios": 5,
-"desde": "2026-12-23T08:10+00:00",
-"hasta": "2026-12-23T10:34+00:00",
-"temas": [],
-"comunes": [
-"kitchen",
-"prision",
-"fernandez",
-"psoe",
-"diaz",
-"ingreso",
-"pide",
-"exministro"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El PSOE registra la petición del ingreso en prisión de Fernández Díaz, Villarejo y otros tres condenados por el caso Kitchen",
-"url": "https://www.20minutos.es/nacional/psoe-pide-ingreso-prision-fernandez-diaz-villarejo-otros-tres-condenados-por-caso-kitchen_7077018_0.html",
-"fecha": "2026-12-23T08:46+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Piden el ingreso en prisión del exministro Fernández Díaz por Kitchen",
-"url": "https://www.eldebate.com/espana/20261223/piden-ingreso-prision-exministro-fernandez-diaz-kitchen_494715.html",
-"fecha": "2026-12-23T10:34+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "La acusación del PSOE en Kitchen pide que Fernández Díaz, su número dos y dos mandos policiales ingresen ya en prisión",
-"url": "https://www.eldiario.es/politica/acusacion-psoe-kitchen-pide-fernandez-diaz-numero-mandos-policiales-ingresen-prision_1_13753577.html",
-"fecha": "2026-12-23T08:10+00:00"
-},
-{
-"medio": "infoLibre",
-"titulo": "El PSOE pide el ingreso en prisión inmediato de los seis condenados de la operación 'Kitchen'",
-"url": "https://www.infolibre.es/justicia/psoe-pide-ingreso-prision-inmediato-condenados-operacion-kitchen_1_2243184.html",
-"fecha": "2026-12-23T08:48+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El PSOE pide el ingreso en prisión del exministro Fernández Díaz, condenado por Kitchen",
-"url": "https://www.lavanguardia.com/politica/20261223/11715432/psoe-pide-ingreso-prision-exministrp-fernandez-diaz-condenado-kitchen.html",
-"fecha": "2026-12-23T08:25+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-23T10:04+00:00",
-"hasta": "2026-12-23T12:09+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"diputado",
-"erc",
-"chandal",
-"congreso",
-"camiseta",
-"ramon",
-"alex",
-"antifascista"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
-"url": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
-"fecha": "2026-12-23T11:20+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Quién es Àlex Ramon, el 'socio' de Compromís que va vestido de chándal y con una camiseta de los 'países catalanes' en el Congreso",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261223/quien-alex-ramon-socio-compromis-vestido-chandal-camiseta-paises-catalanes-congreso_494828.html",
-"fecha": "2026-12-23T12:09+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Una chaqueta de 130 euros y una camiseta antifascista: así ha debutado Àlex Ramon como diputado de ERC en el Congreso y miembro de la Mesa de Edad",
-"url": "https://www.larazon.es/espana/chaqueta-130-euros-camiseta-antifascista-asi-debutado-alex-ramon-como-diputado-erc-congreso-miembro-mesa-edad_202612236b2bb590e379b114e4e321f2.html",
-"fecha": "2026-12-23T11:53+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El arranque de la legislatura: del \"¡viva España!\" del general de Vox al chándal del diputado de ERC",
-"url": "https://www.libertaddigital.com/espana/2026-12-23/el-arranque-de-la-legislatura-del-viva-espana-del-general-de-vox-al-chandal-del-diputado-de-erc-7509057/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-23T10:04+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "El diputado más joven de ERC se presenta en el Congreso en chándal y con una camiseta antifascista e independentista",
-"url": "https://okdiario.com/espana/diputado-mas-joven-erc-presenta-congreso-chandal-camiseta-antifascista-independentista-21458290",
-"fecha": "2026-12-23T10:51+00:00"
-}
-]
-},
-{
 "medios": 4,
 "desde": "2026-12-20T18:29+00:00",
 "hasta": "2026-12-20T19:40+00:00",
@@ -2296,8 +2334,8 @@
 "campoo",
 "aguilar",
 "psoe",
-"ataque",
 "denuncia",
+"ataque",
 "palencia"
 ],
 "titulares": [
@@ -2339,12 +2377,12 @@
 "comunes": [
 "consecuencias",
 "indulte",
-"garcia",
 "gobierno",
 "ortiz",
+"garcia",
 "asumir",
 "advierte",
-"tendra"
+"general"
 ],
 "titulares": [
 {
@@ -2382,14 +2420,14 @@
 "justicia"
 ],
 "comunes": [
-"justicia",
-"garcia",
+"ortiz",
 "asociacion",
 "fiscales",
-"ortiz",
-"indulto",
+"garcia",
+"justicia",
+"juez",
 "politica",
-"juez"
+"indulto"
 ],
 "titulares": [
 {
@@ -2428,12 +2466,12 @@
 "energia"
 ],
 "comunes": [
-"fuentes",
 "madrid",
-"verde",
+"fuentes",
 "tinen",
-"huelga",
+"verde",
 "vandalizan",
+"huelga",
 "educacion",
 "publica"
 ],
@@ -2470,8 +2508,8 @@
 "hasta": "2026-12-21T20:53+00:00",
 "temas": [],
 "comunes": [
-"entrega",
 "mazon",
+"entrega",
 "comisaria",
 "agresor",
 "alicante",
@@ -2505,5 +2543,5 @@
 ]
 }
 ],
-"recogidas": 2122
+"recogidas": 2209
 }

@@ -1,13 +1,13 @@
 {
-"actualizado": "2026-12-25T14:19+00:00",
+"actualizado": "2026-12-25T19:22+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
-"COPE": 114,
+"COPE": 115,
 "El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 29,
-"El Mundo": 51,
+"El Mundo": 52,
 "El País": 19,
 "Europa Press": 10,
 "infoLibre": 44,
@@ -34,11 +34,11 @@
 "gonzalez",
 "ignacio",
 "canal",
-"absuelve",
-"golf",
 "nacional",
+"campo",
 "audiencia",
-"campo"
+"golf",
+"absuelve"
 ],
 "titulares": [
 {
@@ -118,10 +118,10 @@
 "justicia"
 ],
 "comunes": [
+"supremo",
+"fiscalia",
 "europea",
 "vox",
-"fiscalia",
-"supremo",
 "fraude",
 "investigacion",
 "diputado",
@@ -191,7 +191,7 @@
 ]
 },
 {
-"medios": 10,
+"medios": 9,
 "desde": "2026-12-23T12:06+00:00",
 "hasta": "2026-12-24T04:30+00:00",
 "temas": [
@@ -202,9 +202,9 @@
 "caso",
 "juez",
 "anticorrupcion",
-"zapatero",
-"calama",
 "fiscalia",
+"calama",
+"zapatero",
 "pide",
 "deje"
 ],
@@ -252,12 +252,6 @@
 "fecha": "2026-12-23T12:10+00:00"
 },
 {
-"medio": "infoLibre",
-"titulo": "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
-"url": "https://www.infolibre.es/justicia/juez-caso-plus-ultra-desvela-maniobras-anticorrupcion-quitarle-sumario_1_2243256.html",
-"fecha": "2026-12-23T19:10+00:00"
-},
-{
 "medio": "Libertad Digital",
 "titulo": "La Fiscalía Anticorrupción pide a Calama que deje el caso Plus Ultra y se lo devuelva a Ismael Moreno",
 "url": "https://www.libertaddigital.com/espana/2026-12-23/la-fiscalia-anticorrupcion-pide-a-calama-que-deje-el-caso-plus-ultra-y-se-lo-devuelva-a-ismael-moreno-7509176/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
@@ -281,8 +275,8 @@
 "comunes": [
 "ucrania",
 "viajara",
-"alvarez",
 "toledo",
+"alvarez",
 "presidente",
 "parlamento",
 "apoyo",
@@ -424,13 +418,13 @@
 "hasta": "2026-12-23T14:16+00:00",
 "temas": [],
 "comunes": [
-"carlos",
 "quero",
-"vox",
+"carlos",
 "portavoz",
 "congreso",
-"pepa",
+"vox",
 "millan",
+"pepa",
 "nombra"
 ],
 "titulares": [
@@ -493,9 +487,9 @@
 "territorio"
 ],
 "comunes": [
-"congreso",
-"alvarez",
 "toledo",
+"alvarez",
+"congreso",
 "espanol",
 "reforma",
 "reglamento",
@@ -560,12 +554,12 @@
 "defensa"
 ],
 "comunes": [
-"viva",
 "espana",
+"viva",
 "asarta",
 "vox",
-"general",
-"legislatura"
+"legislatura",
+"general"
 ],
 "titulares": [
 {
@@ -630,8 +624,8 @@
 "despide",
 "exterior",
 "sido",
-"inmenso",
 "honor",
+"inmenso",
 "tropas"
 ],
 "titulares": [
@@ -694,13 +688,13 @@
 "justicia"
 ],
 "comunes": [
-"lenguas",
 "psoe",
 "congreso",
-"estudiara",
+"lenguas",
 "cooficiales",
-"constitucional",
+"estudiara",
 "acudir",
+"constitucional",
 "tribunal"
 ],
 "titulares": [
@@ -755,6 +749,72 @@
 ]
 },
 {
+"medios": 8,
+"desde": "2026-12-25T04:30+00:00",
+"hasta": "2026-12-25T18:02+00:00",
+"temas": [],
+"comunes": [
+"causa",
+"juez",
+"barrabes",
+"archiva",
+"begona",
+"empresario",
+"caso",
+"gomez"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+"url": "https://www.20minutos.es/nacional/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez_7077735_0.html",
+"fecha": "2026-12-25T13:41+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+"url": "https://www.eldebate.com/espana/20261225/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez_495324.html",
+"fecha": "2026-12-25T16:06+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "El juez archiva la causa contra el empresario Barrabés tras 2 años investigado en el 'caso Begoña' por tráfico de influencias",
+"url": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html",
+"fecha": "2026-12-25T18:02+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del 'caso Begoña Gómez'",
+"url": "https://www.elmundo.es/espana/2026/12/25/6b2e7cf4fdddff9c328b4592.html",
+"fecha": "2026-12-25T16:27+00:00"
+},
+{
+"medio": "El País",
+"titulo": "El juez que sustituye a Peinado archiva la causa a Barrabés tras más de dos años imputado",
+"url": "https://elpais.com/espana/2026-12-25/el-juez-que-sustituye-a-peinado-archiva-la-causa-a-barrabes-tras-mas-de-dos-anos-imputado.html",
+"fecha": "2026-12-25T04:30+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+"url": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
+"fecha": "2026-12-25T17:32+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+"url": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html",
+"fecha": "2026-12-25T16:26+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del ‘caso Begoña Gómez’",
+"url": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/",
+"fecha": "2026-12-25T14:17+00:00"
+}
+]
+},
+{
 "medios": 7,
 "desde": "2026-12-23T15:47+00:00",
 "hasta": "2026-12-24T04:00+00:00",
@@ -763,11 +823,11 @@
 ],
 "comunes": [
 "mayor",
-"congreso",
 "letrado",
+"congreso",
 "amnistia",
-"alvarez",
 "toledo",
+"alvarez",
 "avalo",
 "destituye"
 ],
@@ -822,8 +882,8 @@
 "hasta": "2026-12-24T05:00+00:00",
 "temas": [],
 "comunes": [
-"investidura",
 "enero",
+"investidura",
 "feijoo",
 "semana"
 ],
@@ -874,68 +934,15 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-22T16:47+00:00",
-"hasta": "2026-12-22T21:14+00:00",
-"temas": [],
-"comunes": [
-"magnitud",
-"terremoto",
-"granada",
-"epicentro",
-"arenas",
-"sacude",
-"rey"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Terremoto en Granada de magnitud 4,8: se ha sentido en gran parte de la provincia y el epicentro se sitúa en Arenas del Rey",
-"url": "https://www.20minutos.es/andalucia/granada/registrado-un-terremoto-magnitud-4-5-con-epicentro-alhama-granada_7076863_0.html",
-"fecha": "2026-12-22T16:53+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Un terremoto de magnitud 4,7 con epicentro en Arenas del Rey sacude Granada y provincias próximas",
-"url": "https://www.abc.es/espana/andalucia/granada/terremoto-escala-epicentro-alhama-granada-sacude-provincia-20261222174037-nts.html",
-"fecha": "2026-12-22T18:54+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "Un terremoto de magnitud 4,8 con epicentro en Alhama de Granada sacude la provincia y se siente en Málaga, Jaén, Córdoba y Almería",
-"url": "https://www.cope.es/emisoras/andalucia/granada-provincia/granada/noticias/terremoto-magnitud-4-8-epicentro-alhama-malaga-jaen-cordoba-almeria-20261222_3498795.html",
-"fecha": "2026-12-22T18:19+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Un terremoto de magnitud 4,5 sacude Granada con epicentro en Arenas del Rey",
-"url": "https://www.elconfidencial.com/espana/2026-12-22/terremoto-4-5-granada-1tna_4492404/",
-"fecha": "2026-12-22T16:47+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Alarma en Granada por un terremoto de magnitud 4,5 con epicentro en Alhama, después de semanas de enjambre sísmico",
-"url": "https://www.libertaddigital.com/andalucia/2026-12-22/alarma-en-granada-por-un-terremoto-de-magnitud-4-5-con-epicento-en-alhama-despues-de-semanas-de-enjambre-sismico-7508794/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-22T17:13+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Juanma Moreno pide «máxima prudencia» ante el terremoto de magnitud 4,8 que ha sacudido Granada",
-"url": "https://okdiario.com/espana/juanma-moreno-pide-maxima-prudencia-terremoto-magnitud-48-que-sacudido-granada-21455204",
-"fecha": "2026-12-22T17:33+00:00"
-}
-]
-},
-{
-"medios": 6,
 "desde": "2026-12-23T10:19+00:00",
 "hasta": "2026-12-23T13:01+00:00",
 "temas": [],
 "comunes": [
-"presidenta",
-"congreso",
-"alvarez",
-"cayetana",
 "toledo",
+"alvarez",
+"congreso",
+"presidenta",
+"cayetana",
 "elegida",
 "nueva"
 ],
@@ -1034,74 +1041,20 @@
 },
 {
 "medios": 6,
-"desde": "2026-12-23T19:07+00:00",
-"hasta": "2026-12-23T20:18+00:00",
-"temas": [],
-"comunes": [
-"consultas",
-"investidura",
-"diciembre",
-"ronda",
-"convoca",
-"felipe",
-"partidos",
-"rey"
-],
-"titulares": [
-{
-"medio": "COPE",
-"titulo": "El rey Felipe VI convoca a los partidos políticos a la ronda de consultas el lunes 28 y el martes 29 de diciembre para la investidura",
-"url": "https://www.cope.es/actualidad/espana/noticias/rey-felipe-vi-convoca-partidos-politicos-ronda-consultas-lunes-28-martes-29-diciembre-investidura-20261223_3499565.html",
-"fecha": "2026-12-23T19:23+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
-"url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
-"fecha": "2026-12-23T19:07+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
-"url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
-"fecha": "2026-12-23T19:20+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
-"url": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html",
-"fecha": "2026-12-23T19:21+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Felipe VI cita a los partidos el 28 y 29 de diciembre para iniciar la ronda de consultas para la investidura de Feijóo",
-"url": "https://okdiario.com/espana/felipe-vi-cita-partidos-28-29-diciembre-iniciar-ronda-consultas-investidura-feijoo-21463273",
-"fecha": "2026-12-23T20:18+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El Rey recibirá a los partidos el 28 y 29 de diciembre para las consultas de investidura",
-"url": "https://theobjective.com/espana/politica/2026-12-23/rey-recibira-partidos-28-29-diciembre-consultas-investidura/",
-"fecha": "2026-12-23T19:30+00:00"
-}
-]
-},
-{
-"medios": 6,
 "desde": "2026-12-23T19:16+00:00",
 "hasta": "2026-12-25T04:30+00:00",
 "temas": [
 "defensa"
 ],
 "comunes": [
-"consultas",
 "rey",
+"consultas",
 "investidura",
-"erc",
 "junts",
+"bildu",
 "bng",
-"adelante",
-"andalucia"
+"andalucia",
+"erc"
 ],
 "titulares": [
 {
@@ -1149,11 +1102,11 @@
 "temas": [],
 "comunes": [
 "helicoptero",
-"mueren",
 "tres",
-"bonaigua",
+"mueren",
 "lerida",
 "estrellado",
+"bonaigua",
 "aludes",
 "ocupantes"
 ],
@@ -1197,8 +1150,8 @@
 "temas": [],
 "comunes": [
 "gobierno",
-"vox",
 "abascal",
+"vox",
 "adelanta",
 "estare",
 "entrara",
@@ -1240,47 +1193,49 @@
 },
 {
 "medios": 5,
-"desde": "2026-12-23T11:20+00:00",
-"hasta": "2026-12-24T11:52+00:00",
+"desde": "2026-12-23T19:07+00:00",
+"hasta": "2026-12-23T20:18+00:00",
 "temas": [],
 "comunes": [
-"congreso",
-"diputado",
-"chandal",
-"alex",
-"erc",
-"ramon"
+"ronda",
+"consultas",
+"felipe",
+"diciembre",
+"convoca",
+"investidura",
+"partidos",
+"feijoo"
 ],
 "titulares": [
 {
-"medio": "20minutos",
-"titulo": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
-"url": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
-"fecha": "2026-12-23T11:20+00:00"
+"medio": "COPE",
+"titulo": "El rey Felipe VI convoca a los partidos políticos a la ronda de consultas el lunes 28 y el martes 29 de diciembre para la investidura",
+"url": "https://www.cope.es/actualidad/espana/noticias/rey-felipe-vi-convoca-partidos-politicos-ronda-consultas-lunes-28-martes-29-diciembre-investidura-20261223_3499565.html",
+"fecha": "2026-12-23T19:23+00:00"
 },
 {
-"medio": "El Debate",
-"titulo": "Junqueras defiende a Àlex Ramon, el diputado separatista que ha ido al Congreso en chándal: «Honor y orgullo»",
-"url": "https://www.eldebate.com/espana/cataluna/20261223/junqueras-defiende-alex-ramon-diputado-separatista-ido-congreso-chandal-honor-orgullo_494911.html",
-"fecha": "2026-12-23T13:52+00:00"
+"medio": "El Mundo",
+"titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+"url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+"fecha": "2026-12-23T19:07+00:00"
 },
 {
-"medio": "La Razón",
-"titulo": "Quién es Álex Ramon, el diputado de ERC que se ha estrenado en el Congreso en chándal",
-"url": "https://www.larazon.es/espana/quien-alex-ramon-diputado-erc-que-estrenado-congreso-chandal_202612236b2bc937182d56027db76f12.html",
-"fecha": "2026-12-23T13:14+00:00"
+"medio": "elDiario.es",
+"titulo": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
+"url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+"fecha": "2026-12-23T19:20+00:00"
 },
 {
-"medio": "Libertad Digital",
-"titulo": "El chándal de 260 euros que ha elegido el diputado antiespañol de ERC para ir al Congreso",
-"url": "https://www.libertaddigital.com/espana/politica/2026-12-24/el-diputado-de-erc-que-gritaba-puta-espana-llega-en-chandal-de-260-euros-al-congreso-7509504/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-24T09:50+00:00"
+"medio": "La Vanguardia",
+"titulo": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
+"url": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html",
+"fecha": "2026-12-23T19:21+00:00"
 },
 {
-"medio": "The Objective",
-"titulo": "Rufián, sobre Àlex Ramon, el diputado de ERC que fue en chándal al Congreso: «Mejor una persona decente con camiseta que un corrupto con corbata»",
-"url": "https://theobjective.com/gente/2026-12-24/rufian-opina-alex-ramon-diputado-chandal-decente-camiseta-corrupto-corbata/",
-"fecha": "2026-12-24T11:52+00:00"
+"medio": "OKdiario",
+"titulo": "Felipe VI cita a los partidos el 28 y 29 de diciembre para iniciar la ronda de consultas para la investidura de Feijóo",
+"url": "https://okdiario.com/espana/felipe-vi-cita-partidos-28-29-diciembre-iniciar-ronda-consultas-investidura-feijoo-21463273",
+"fecha": "2026-12-23T20:18+00:00"
 }
 ]
 },
@@ -1290,14 +1245,14 @@
 "hasta": "2026-12-24T20:25+00:00",
 "temas": [],
 "comunes": [
-"navidad",
 "felipe",
 "rey",
+"navidad",
 "discurso",
 "ver",
 "directo",
 "2026",
-"horario"
+"mensaje"
 ],
 "titulares": [
 {
@@ -1338,8 +1293,8 @@
 "hasta": "2026-12-25T04:25+00:00",
 "temas": [],
 "comunes": [
-"eastwood",
 "clint",
+"eastwood",
 "cine",
 "muere",
 "leyenda"
@@ -1379,47 +1334,6 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-22T15:38+00:00",
-"hasta": "2026-12-23T10:26+00:00",
-"temas": [],
-"comunes": [
-"enero",
-"quincena",
-"primera",
-"vox",
-"gobierno",
-"investidura",
-"feijoo"
-],
-"titulares": [
-{
-"medio": "El País",
-"titulo": "Vox revienta el calendario a Feijóo y aleja el acuerdo a la primera quincena de enero",
-"url": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html",
-"fecha": "2026-12-23T04:30+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "Vox apunta a la primera quincena de enero para dar a conocer su decisión sobre entrar en el gobierno",
-"url": "https://www.europapress.es/nacional/noticia-vox-apunta-primera-quincena-enero-dar-conocer-decision-entrar-gobierno-20261222163806.html",
-"fecha": "2026-12-22T15:38+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Feijóo pone “la primera piedra del cambio” y sitúa su investidura en la primera quincena de enero",
-"url": "https://www.larazon.es/espana/feijoo-pone-primera-piedra-cambio-situa-investidura-primera-quincena-enero_202612236b2ba1e6ca3ee244ee0a554c.html",
-"fecha": "2026-12-23T10:26+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Vox dice que \"la investidura está hecha\" pero no dirá si entra en el Gobierno hasta la primera quincena de enero",
-"url": "https://www.libertaddigital.com/espana/2026-12-22/vox-no-dira-si-entra-o-no-en-el-gobierno-hasta-la-primera-quincena-de-enero-7508801/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-22T17:24+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-12-23T07:54+00:00",
 "hasta": "2026-12-23T12:28+00:00",
 "temas": [
@@ -1427,10 +1341,10 @@
 ],
 "comunes": [
 "diputada",
+"caminero",
+"gomez",
 "joven",
 "congreso",
-"gomez",
-"caminero",
 "elisa",
 "vox",
 "quienes"
@@ -1468,14 +1382,14 @@
 "hasta": "2026-12-23T16:12+00:00",
 "temas": [],
 "comunes": [
-"senado",
 "rollan",
+"senado",
 "pedro",
 "presidente",
 "mayoria",
 "vox",
-"absoluta",
-"apoyo"
+"apoyo",
+"absoluta"
 ],
 "titulares": [
 {
@@ -1515,12 +1429,12 @@
 "comunes": [
 "costas",
 "fiscales",
-"ortiz",
-"garcia",
-"pagar",
 "supremo",
-"donaciones",
-"union"
+"garcia",
+"ortiz",
+"pagar",
+"union",
+"progresista"
 ],
 "titulares": [
 {
@@ -1551,60 +1465,18 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-22T18:42+00:00",
-"hasta": "2026-12-23T22:59+00:00",
-"temas": [],
-"comunes": [
-"radical",
-"armengol",
-"alvarez",
-"toledo",
-"parte",
-"optado",
-"presidencia",
-"congreso"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "Armengol critica que el PP ha elegido su parte «más radical» al designar a Álvarez de Toledo",
-"url": "https://www.eldebate.com/espana/20261223/armengol-critica-pp-elegido-parte-radical-designar-alvarez-toledo_494694.html",
-"fecha": "2026-12-23T09:46+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol en la Presidencia del Congreso",
-"url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
-"fecha": "2026-12-23T22:59+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Francina Armengol interpreta la elección de Cayetana Álvarez de Toledo como un guiño del PP a Vox: «Han optado por la parte más radical»",
-"url": "https://www.larazon.es/espana/francina-armengol-interpreta-eleccion-cayetana-alvarez-toledo-como-guino-vox-han-optado-parte-mas-radical_202612236b2b8008a7447d0a78c8932f.html",
-"fecha": "2026-12-23T08:21+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Armengol carga contra Álvarez de Toledo, su sucesora en la Presidencia del Congreso: «Han optado por la parte más radical»",
-"url": "https://okdiario.com/espana/armengol-carga-contra-alvarez-toledo-sucesora-presidencia-del-congreso-han-optado-parte-mas-radical-21454995",
-"fecha": "2026-12-22T18:42+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2026-12-23T14:12+00:00",
 "hasta": "2026-12-24T03:30+00:00",
 "temas": [
 "territorio"
 ],
 "comunes": [
+"rufian",
 "consejos",
 "page",
-"rufian",
 "progresista",
-"responde",
 "admitire",
+"responde",
 "independentista",
 "puede"
 ],
@@ -1641,14 +1513,14 @@
 "hasta": "2026-12-24T10:37+00:00",
 "temas": [],
 "comunes": [
-"naufragado",
 "finaliza",
-"000",
+"naufragado",
 "toneladas",
-"ibiza",
+"000",
 "gasoleo",
+"ibiza",
 "barco",
-"tanques"
+"vaciado"
 ],
 "titulares": [
 {
@@ -1683,13 +1555,13 @@
 "hasta": "2026-12-24T11:47+00:00",
 "temas": [],
 "comunes": [
+"votable",
 "rufian",
 "izquierda",
-"votable",
-"nada",
 "psoe",
+"nada",
 "haya",
-"nadie",
+"frente",
 "amplio"
 ],
 "titulares": [
@@ -1716,6 +1588,46 @@
 "titulo": "Rufián irrita a Frente Amplio tras asegurar que “no haya nadie votable” a la izquierda del PSOE",
 "url": "https://www.lavanguardia.com/politica/20261224/11716303/rufian-irrita-frente-amplio-asegurar-haya-nadie-votable-izquierda-psoe.html",
 "fecha": "2026-12-24T08:48+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-12-23T11:20+00:00",
+"hasta": "2026-12-24T11:52+00:00",
+"temas": [],
+"comunes": [
+"chandal",
+"diputado",
+"congreso",
+"alex",
+"ramon",
+"erc"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El comentado chándal y cadena de Àlex Ramon, el diputado de ERC que ha llamado la atención en su estreno en el Congreso",
+"url": "https://www.20minutos.es/nacional/comentado-chandal-cadena-alex-ramon-diputado-erc-que-ha-llamado-atencion-su-estreno-congreso_7077100_0.html",
+"fecha": "2026-12-23T11:20+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Junqueras defiende a Àlex Ramon, el diputado separatista que ha ido al Congreso en chándal: «Honor y orgullo»",
+"url": "https://www.eldebate.com/espana/cataluna/20261223/junqueras-defiende-alex-ramon-diputado-separatista-ido-congreso-chandal-honor-orgullo_494911.html",
+"fecha": "2026-12-23T13:52+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Quién es Álex Ramon, el diputado de ERC que se ha estrenado en el Congreso en chándal",
+"url": "https://www.larazon.es/espana/quien-alex-ramon-diputado-erc-que-estrenado-congreso-chandal_202612236b2bc937182d56027db76f12.html",
+"fecha": "2026-12-23T13:14+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Rufián, sobre Àlex Ramon, el diputado de ERC que fue en chándal al Congreso: «Mejor una persona decente con camiseta que un corrupto con corbata»",
+"url": "https://theobjective.com/gente/2026-12-24/rufian-opina-alex-ramon-diputado-chandal-decente-camiseta-corrupto-corbata/",
+"fecha": "2026-12-24T11:52+00:00"
 }
 ]
 },
@@ -1768,13 +1680,13 @@
 "territorio"
 ],
 "comunes": [
-"cara",
-"alba",
 "puigdemont",
 "duques",
+"alba",
 "plantar",
-"alvarez",
+"cara",
 "toledo",
+"alvarez",
 "nuevos"
 ],
 "titulares": [
@@ -1806,225 +1718,16 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-22T16:28+00:00",
-"hasta": "2026-12-22T16:59+00:00",
-"temas": [],
-"comunes": [
-"menor",
-"bolbaite",
-"joven",
-"valencia",
-"detenido"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "Detenido el menor de 15 años acusado de apuñalar al joven muerto en una reyerta en Bolbaite",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/detenido-menor-15-anos-acusado-apunalar-joven-muerto-reyerta-bolbaite_494602.html",
-"fecha": "2026-12-22T16:59+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Detenido el menor de 15 años que apuñaló mortalmente a otro joven en Bolbaite (Valencia)",
-"url": "https://www.libertaddigital.com/valencia/2026-12-22/detenido-en-xativa-el-menor-de-15-anos-buscado-por-la-muerte-de-un-joven-de-paiporta-en-bolbaite-7508757/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-22T16:28+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Se entrega en Játiva el menor buscado por la Guardia Civil por matar a otro joven en Bolbaite (Valencia)",
-"url": "https://okdiario.com/comunidad-valenciana/entrega-jativa-menor-buscado-guardia-civil-matar-otro-joven-bolbaite-valencia-21453919",
-"fecha": "2026-12-22T16:41+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-22T16:42+00:00",
-"hasta": "2026-12-22T17:57+00:00",
-"temas": [],
-"comunes": [
-"urda",
-"sumario",
-"secreto",
-"accidente",
-"prorroga",
-"ferroviario",
-"investigacion"
-],
-"titulares": [
-{
-"medio": "La Razón",
-"titulo": "La jueza del accidente ferroviario de Urda blinda la investigación y prorroga de nuevo el secreto de sumario",
-"url": "https://www.larazon.es/espana/jueza-accidente-ferroviario-urda-blinda-investigacion-prorroga-nuevo-secreto-sumario_202612226b2aa889a7447d0a78c83c16.html",
-"fecha": "2026-12-22T16:42+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "La juez del accidente de Urda prorroga por segunda vez el secreto de sumario",
-"url": "https://www.libertaddigital.com/espana/2026-12-22/la-juez-del-accidente-de-urda-prorroga-por-segunda-vez-el-secreto-de-sumario-7508779/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-22T16:56+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La investigación del siniestro ferroviario de Urda seguirá bajo secreto de sumario hasta enero",
-"url": "https://theobjective.com/espana/tribunales/2026-12-22/investigacion-urda-secreto-sumario-enero/",
-"fecha": "2026-12-22T17:57+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-22T17:35+00:00",
-"hasta": "2026-12-22T18:37+00:00",
-"temas": [],
-"comunes": [
-"conferencias",
-"psoe",
-"politicas",
-"mayo",
-"municipal",
-"acuerda",
-"gestora",
-"autonomica"
-],
-"titulares": [
-{
-"medio": "Europa Press",
-"titulo": "La Gestora del PSOE acuerda celebrar las conferencias políticas municipal y autonómica ante las elecciones de mayo",
-"url": "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html",
-"fecha": "2026-12-22T17:35+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El PSOE organizará dos conferencias políticas para preparar las elecciones de mayo",
-"url": "https://www.larazon.es/espana/psoe-organizara-dos-conferencias-politicas-preparar-elecciones-mayo_202612226b2ac36fca3ee244ee09f889.html",
-"fecha": "2026-12-22T18:37+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "La gestora del PSOE acuerda dos conferencias para fijar su estrategia municipal y autonómica",
-"url": "https://theobjective.com/espana/politica/2026-12-22/gestora-psoe-estrategia-municipal-autonomica/",
-"fecha": "2026-12-22T18:12+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-22T15:07+00:00",
-"hasta": "2026-12-22T22:51+00:00",
-"temas": [],
-"comunes": [
-"dormido",
-"quedarse",
-"accidente",
-"amenazar",
-"palma",
-"muerte",
-"volante",
-"detenido"
-],
-"titulares": [
-{
-"medio": "El Confidencial",
-"titulo": "Detenido por causar un accidente tras quedarse dormido al volante y amenazar de muerte a los policías en Palma",
-"url": "https://www.elconfidencial.com/espana/2026-12-22/conductor-ebrio-sin-carnet-detenido-palma-1tna-1tps_4492265/",
-"fecha": "2026-12-22T15:07+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Conduce borracho y sin carné en Palma, se queda dormido al volante y encima amenaza de muerte a los policías",
-"url": "https://www.eldebate.com/espana/baleares/20261222/conduce-borracho-carne-palma-queda-dormido-volante-encima-amenaza-muerte-policias_494609.html",
-"fecha": "2026-12-22T17:15+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Detenido tras provocar un accidente por quedarse dormido y amenazar a dos agentes",
-"url": "https://theobjective.com/sociedad/suceso/2026-12-22/detenido-accidente-dormido-amenazar-agentes/",
-"fecha": "2026-12-22T22:51+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-22T14:24+00:00",
-"hasta": "2026-12-23T02:58+00:00",
-"temas": [],
-"comunes": [
-"presidira",
-"congreso",
-"cayetana",
-"alvarez",
-"toledo"
-],
-"titulares": [
-{
-"medio": "El Español",
-"titulo": "Álvarez de Toledo presidirá el Congreso con la izquierda en pie de guerra por los pinganillos y las fórmulas de acatamiento",
-"url": "https://www.elespanol.com/espana/politica/20261223/alvarez-toledo-presidira-congreso-izquierda-pie-guerra-pinganillos-formulas-acatamiento/1003744504171_0.html",
-"fecha": "2026-12-23T02:58+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
-"url": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
-"fecha": "2026-12-22T15:46+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Editorial de Juan Pablo: Cayetana presidirá el Congreso",
-"url": "https://esradio.libertaddigital.com/es-noticia/editorial-de-es-noticia/2026-12-22/editorial-de-juan-pablo-cayetana-presidira-el-congreso-7508667/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-22T14:24+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-22T17:39+00:00",
-"hasta": "2026-12-23T11:43+00:00",
-"temas": [],
-"comunes": [
-"cayetana",
-"presidenta",
-"toledo",
-"congreso",
-"alvarez",
-"cuanto",
-"cobrara",
-"diputados"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "¿Cuánto cobrará Cayetana Álvarez de Toledo como presidenta del Congreso de los Diputados?",
-"url": "https://www.eldebate.com/espana/20261223/cuanto-cobrara-cayetana-alvarez-toledo-como-presidenta-congreso-diputados-cns_494700.html",
-"fecha": "2026-12-23T09:50+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Cuánto cobrará y qué funciones tendrá Cayetana Álvarez de Toledo como presidenta del Congreso",
-"url": "https://www.larazon.es/espana/cuanto-cobrara-que-funciones-tendra-cayetana-alvarez-toledo-como-presidenta-congreso_202612226b2ab5e1187d0d4959bdaed5.html",
-"fecha": "2026-12-22T17:39+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "¿Cuánto cobra la presidenta del Congreso de los Diputados? Este será el sueldo de Cayetana Álvarez de Toledo y sus complementos",
-"url": "https://okdiario.com/espana/cuanto-cobra-presidenta-del-congreso-diputados-este-sera-sueldo-cayetana-alvarez-toledo-sus-complementos-21459806",
-"fecha": "2026-12-23T11:43+00:00"
-}
-]
-},
-{
-"medios": 3,
 "desde": "2026-12-23T11:15+00:00",
 "hasta": "2026-12-23T11:51+00:00",
 "temas": [],
 "comunes": [
-"pepa",
 "millan",
+"pepa",
 "congreso",
-"jaime",
 "olano",
 "armengol",
+"jaime",
 "simancas"
 ],
 "titulares": [
@@ -2050,13 +1753,49 @@
 },
 {
 "medios": 3,
+"desde": "2026-12-23T19:09+00:00",
+"hasta": "2026-12-23T19:30+00:00",
+"temas": [],
+"comunes": [
+"partidos",
+"martes",
+"lunes",
+"diciembre",
+"consultas",
+"investidura",
+"rey",
+"recibira"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "El Rey recibirá a seis partidos el lunes y a Vox, PSOE y PP el martes",
+"url": "https://www.eldebate.com/espana/casa-real/20261223/rey-recibira-seis-partidos-lunes-vox-psoe-pp-martes_495013.html",
+"fecha": "2026-12-23T19:12+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Felipe VI celebrará el lunes y martes, 28 y 29 de diciembre, la ronda de consultas con los partidos de cara a la investidura",
+"url": "https://www.elespanol.com/espana/politica/20261223/felipe-vi-celebrara-lunes-martes-diciembre-ronda-consultas-partidos-cara-investidura/1003744506034_0.html",
+"fecha": "2026-12-23T19:09+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El Rey recibirá a los partidos el 28 y 29 de diciembre para las consultas de investidura",
+"url": "https://theobjective.com/espana/politica/2026-12-23/rey-recibira-partidos-28-29-diciembre-consultas-investidura/",
+"fecha": "2026-12-23T19:30+00:00"
+}
+]
+},
+{
+"medios": 3,
 "desde": "2026-12-23T10:14+00:00",
 "hasta": "2026-12-24T03:25+00:00",
 "temas": [],
 "comunes": [
+"millan",
 "vicepresidenta",
 "pepa",
-"millan",
 "congreso",
 "vox",
 "primera"
@@ -2081,7 +1820,253 @@
 "fecha": "2026-12-23T13:37+00:00"
 }
 ]
+},
+{
+"medios": 3,
+"desde": "2026-12-23T19:39+00:00",
+"hasta": "2026-12-24T09:13+00:00",
+"temas": [],
+"comunes": [
+"quart",
+"psoe",
+"primarias",
+"autoriza",
+"poblet",
+"ferraz"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "Crisis en el PSPV-PSOE: Ferraz autoriza el inicio del proceso de primarias en Quart de Poblet",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261223/crisis-pspvpsoeferraz-autoriza-inicio-proceso-primarias-quart-poblet_495020.html",
+"fecha": "2026-12-23T19:39+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El PSOE activa las primarias en Quart de Poblet que pedía la ejecutiva local y rechazaban los alcaldes",
+"url": "https://www.lavanguardia.com/local/valencia/20261224/11716316/psoe-activa-primarias-quart-poblet-pedia-ejecutiva-local-rechazaban-alcaldes.html",
+"fecha": "2026-12-24T09:13+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Ferraz autoriza las primarias en Quart (Valencia) y aviva la guerra en el PSOE de Diana Morant",
+"url": "https://okdiario.com/comunidad-valenciana/ferraz-autoriza-primarias-quart-valencia-aviva-guerra-psoe-diana-morant-21462295",
+"fecha": "2026-12-23T20:04+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-24T08:50+00:00",
+"hasta": "2026-12-24T10:23+00:00",
+"temas": [],
+"comunes": [
+"psoe",
+"constitucional",
+"pinganillos",
+"amenaza",
+"alvarez",
+"toledo",
+"congreso",
+"elimina"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "El PSOE ya estudia recurrir al Constitucional si Álvarez de Toledo elimina los 'pinganillos' del Congreso",
+"url": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
+"fecha": "2026-12-24T09:44+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El PSOE amenaza con acudir al Constitucional si Álvarez de Toledo elimina los pinganillos del Congreso",
+"url": "https://www.eldebate.com/espana/20261224/psoe-amenaza-acudir-constitucional-alvarez-toledo-elimina-pinganillos-congreso_495050.html",
+"fecha": "2026-12-24T08:50+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "El PSOE amenaza con ir al Constitucional si PP y Vox prohíben los pinganillos",
+"url": "https://www.libertaddigital.com/espana/2026-12-24/el-psoe-amenaza-con-ir-al-constitucional-si-pp-y-vox-prohiben-los-pinganillos-7509570/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-24T10:23+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-24T09:05+00:00",
+"hasta": "2026-12-24T10:25+00:00",
+"temas": [],
+"comunes": [
+"transporte",
+"madrid",
+"horarios",
+"nochebuena",
+"publico",
+"metro",
+"navidad"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Transporte público en Madrid en Nochebuena: horarios de Metro y autobuses de la EMT y servicios especiales hoy",
+"url": "https://www.abc.es/espana/madrid/transporte-publico-madrid-nochebuena-horarios-metro-autobuses-20261224051500-nt.html",
+"fecha": "2026-12-24T09:05+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Horarios del transporte público en Madrid en Nochebuena y Navidad: cuándo dejan de funcionar los buses y el Metro",
+"url": "https://www.eldebate.com/espana/madrid/20261224/horarios-transporte-publico-madrid-nochebuena-navidad-cuando-dejan-funcionar-buses-metro_495057.html",
+"fecha": "2026-12-24T09:13+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Guía del transporte en Madrid en Navidad: alteraciones, horarios y refuerzos",
+"url": "https://www.libertaddigital.com/madrid/2026-12-24/guia-del-transporte-en-madrid-en-navidad-alteraciones-horarios-y-refuerzos-7509578/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-24T10:25+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-24T09:36+00:00",
+"hasta": "2026-12-24T12:43+00:00",
+"temas": [],
+"comunes": [
+"hamas",
+"valencia",
+"financiacion",
+"red",
+"civil",
+"vinculada",
+"guardia",
+"desarticula"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "La Guardia Civil desarticula en Valencia una red vinculada con la financiación de Hamás",
+"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261224/guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas_495117.html",
+"fecha": "2026-12-24T10:57+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La Guardia Civil desarticula en Valencia una red vinculada con la financiación de Hamás",
+"url": "https://www.europapress.es/nacional/noticia-guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas-20261224103620.html",
+"fecha": "2026-12-24T09:36+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Cuatro detenidos en Valencia por presunta financiación de Hamás",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-24/detenidos-valencia-presunta-financiacion-hamas/",
+"fecha": "2026-12-24T12:43+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-24T10:15+00:00",
+"hasta": "2026-12-24T13:16+00:00",
+"temas": [],
+"comunes": [
+"rey",
+"fuerza",
+"adelante",
+"republicana",
+"ronda",
+"consultas",
+"somos",
+"andalucia"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Adelante Andalucía descarta acudir a la ronda de consultas con el Rey al definirse como una \"fuerza andalucista y republicana\"",
+"url": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html",
+"fecha": "2026-12-24T13:16+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Adelante Andalucía planta al Rey: «Estamos orgullosos; somos un fuerza republicana»",
+"url": "https://www.abc.es/espana/andalucia/adelante-andalucia-planta-rey-orgullosos-fuerza-republicana-20261224130721-nts.html",
+"fecha": "2026-12-24T12:11+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Adelante desprecia al Rey y le dará plantón en la ronda de consultas: «Somos una fuerza republicana»",
+"url": "https://www.eldebate.com/espana/andalucia/20261224/adelante-desprecia-rey-le-dara-planton-ronda-consultas-somos-fuerza-republicana_495090.html",
+"fecha": "2026-12-24T10:15+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-23T17:47+00:00",
+"hasta": "2026-12-24T13:21+00:00",
+"temas": [],
+"comunes": [
+"nochebuena",
+"preven",
+"aeropuertos",
+"vuelos",
+"canarios",
+"151"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Los aeropuertos canarios prevén 1.151 vuelos en el día de Nochebuena",
+"url": "https://www.abc.es/espana/canarias/aeropuertos-canarios-preven-1151-vuelos-dia-nochebuena-20261224142155-nt.html",
+"fecha": "2026-12-24T13:21+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Los aeropuertos canarios prevén 1.151 vuelos este jueves de Nochebuena",
+"url": "https://www.libertaddigital.com/canarias/2026-12-24/los-aeropuertos-canarios-preven-1-151-vuelos-este-jueves-de-nochebuena-7509579/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-24T10:25+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Los aeropuertos españoles prevén casi 4.900 vuelos en Nochebuena",
+"url": "https://theobjective.com/economia/2026-12-23/aeropuertos-espanoles-preven-4-900-vuelos-nochebuena/",
+"fecha": "2026-12-23T17:47+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-24T12:56+00:00",
+"hasta": "2026-12-24T13:54+00:00",
+"temas": [],
+"comunes": [
+"hallan",
+"cadaver",
+"edificio",
+"llamas",
+"huelva",
+"palma",
+"condado"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Hallan un cadáver en un edificio abandonado en llamas en un pueblo de Huelva",
+"url": "https://www.abc.es/espana/andalucia/huelva/hallan-cadaver-edificio-abandonado-llamas-pueblo-huelva-20261224145229-nts.html",
+"fecha": "2026-12-24T13:54+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Hallan un cadáver en una nave abandonada tras un aviso de incendio en La Palma del Condado",
+"url": "https://www.eldebate.com/espana/andalucia/20261224/hallan-cadaver-nave-abandonada-aviso-incendio-palma-condado_495184.html",
+"fecha": "2026-12-24T13:24+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Hallan un cadáver en un edificio en llamas en La Palma del Condado (Huelva)",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-24/cadaver-edificio-llamas-palma-huelva/",
+"fecha": "2026-12-24T12:56+00:00"
+}
+]
 }
 ],
-"recogidas": 1723
+"recogidas": 1611
 }

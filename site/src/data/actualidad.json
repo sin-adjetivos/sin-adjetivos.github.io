@@ -1,16 +1,16 @@
 {
-"actualizado": "2026-12-26T23:51+00:00",
+"actualizado": "2026-12-27T11:42+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
 "COPE": 116,
 "El Confidencial": 15,
 "elDiario.es": 20,
-"El Español": 29,
-"El Mundo": 54,
+"El Español": 30,
+"El Mundo": 55,
 "El País": 19,
 "Europa Press": 10,
-"infoLibre": 44,
+"infoLibre": 47,
 "La Vanguardia": 100,
 "Libertad Digital": 79,
 "OKdiario": 50,
@@ -26,6 +26,84 @@
 ],
 "grupos": [
 {
+"medios": 10,
+"desde": "2026-12-27T09:08+00:00",
+"hasta": "2026-12-27T11:27+00:00",
+"temas": [],
+"comunes": [
+"bildu",
+"senado",
+"erc",
+"bng",
+"naciones",
+"soberania",
+"grupo",
+"conjunto"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "EH Bildu, ERC y BNG constituyen un grupo conjunto en el Senado: se llamará Naciones por la Soberanía",
+"url": "https://www.20minutos.es/nacional/eh-bildu-erc-bng-constituyen-un-grupo-conjunto-senado-se-llamara-naciones-por-soberania_7078006_0.html",
+"fecha": "2026-12-27T09:24+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "EH Bildu, ERC y BNG se alían en el Senado bajo el nombre de 'Naciones por la Soberanía'",
+"url": "https://www.abc.es/espana/bildu-erc-bng-alian-senado-bajo-nombre-20261227110618-nt.html",
+"fecha": "2026-12-27T11:06+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "EH Bildu, ERC y BNG se alían en el Senado y forman el tercer grupo más numeroso de la Cámara",
+"url": "https://www.elconfidencial.com/espana/2026-12-27/erc-congreso-psoe-senado-frente-amplio_4494410/",
+"fecha": "2026-12-27T09:31+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Bildu, ERC y BNG constituyen un grupo conjunto en el Senado denominado 'Naciones por la Soberanía'",
+"url": "https://www.eldebate.com/espana/20261227/bildu-erc-bng-constituyen-grupo-conjunto-senado-denominado-naciones-soberania_495588.html",
+"fecha": "2026-12-27T09:56+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "\"Naciones por la Soberanía\": Bildu, ERC y BNG sellan su alianza en el Senado como tercera fuerza de la Cámara",
+"url": "https://www.elespanol.com/espana/politica/20261227/naciones-soberania-eh-bildu-erc-bng-sellan-alianza-senado-tercera-fuerza-camara/1003744508048_0.html",
+"fecha": "2026-12-27T09:25+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
+"url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
+"fecha": "2026-12-27T09:08+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "ERC, BNG y EH-Bildu consolidan su alianza estratégica en el Senado",
+"url": "https://www.larazon.es/espana/erc-bng-ehbildu-consolidan-alianza-estrategica-senado_202612276b30ea74187d0d4959c0dd6f.html",
+"fecha": "2026-12-27T10:37+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "ERC, EH Bildu y BNG cierran un acuerdo para constituir un grupo conjunto en el Senado",
+"url": "https://www.lavanguardia.com/politica/20261227/11717622/erc-eh-bildu-bng-cierran-acuerdo-constituir-grupo-conjunto-senado.html",
+"fecha": "2026-12-27T11:07+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Alianza de EH Bildu, ERC y BNG en el Senado contra los \"nostálgicos del Imperio español\"",
+"url": "https://www.libertaddigital.com/espana/2026-12-27/alianza-de-eh-bildu-erc-y-bng-en-el-senado-contra-los-nostalgicos-del-imperio-espanol-7509982/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-27T09:51+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Bildu, ERC y BNG crean el grupo conjunto ‘Naciones por la Soberanía’ en el Senado",
+"url": "https://theobjective.com/espana/politica/2026-12-27/bildu-erc-bng-naciones-soberania-senado/",
+"fecha": "2026-12-27T11:14+00:00"
+}
+]
+},
+{
 "medios": 9,
 "desde": "2026-12-24T12:14+00:00",
 "hasta": "2026-12-24T13:27+00:00",
@@ -34,11 +112,11 @@
 ],
 "comunes": [
 "ucrania",
-"viajara",
 "toledo",
+"viajara",
 "alvarez",
-"parlamento",
 "presidente",
+"parlamento",
 "apoyo",
 "cuanto"
 ],
@@ -105,14 +183,14 @@
 "hasta": "2026-12-26T20:29+00:00",
 "temas": [],
 "comunes": [
-"causa",
 "barrabes",
-"juez",
+"causa",
 "archiva",
+"juez",
 "begona",
-"empresario",
-"juan",
-"carlos"
+"gomez",
+"caso",
+"juan"
 ],
 "titulares": [
 {
@@ -172,162 +250,134 @@
 ]
 },
 {
-"medios": 8,
-"desde": "2026-12-24T06:53+00:00",
-"hasta": "2026-12-24T11:26+00:00",
+"medios": 7,
+"desde": "2026-12-27T10:18+00:00",
+"hasta": "2026-12-27T11:15+00:00",
 "temas": [
+"educacion",
 "defensa"
 ],
 "comunes": [
-"despide",
-"sanchez",
-"exterior",
-"sido",
-"inmenso",
-"honor",
-"tropas"
+"feijoo",
+"rey",
+"pide",
+"educacion",
+"mala",
+"rebeldia",
+"partidos",
+"disfrazar"
 ],
 "titulares": [
 {
 "medio": "20minutos",
-"titulo": "Sánchez se despide de las tropas españolas en el exterior en su último mensaje navideño: \"Ha sido un inmenso honor\"",
-"url": "https://www.20minutos.es/nacional/sanchez-se-despide-las-tropas-espanolas-exterior-su-ultimo-mensaje-navideno-ha-sido-un-inmenso-honor_7077472_0.html",
-"fecha": "2026-12-24T09:25+00:00"
+"titulo": "Feijóo pide rectificar a los partidos que no irán a la ronda del Rey: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
+"url": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
+"fecha": "2026-12-27T10:49+00:00"
 },
 {
 "medio": "El Español",
-"titulo": "Última hora política, en directo | Sánchez se despide de los militares en el exterior: \"Ha sido un inmenso honor trasladaros el cariño de los españoles\"",
-"url": "https://www.elespanol.com/espana/politica/20261224/ultima-hora-politica-directo-investidura-feijoo-presidente-gobierno-semana-enero/1003744506402_10.html",
-"fecha": "2026-12-24T06:53+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Sánchez se despide de las tropas españolas en el exterior: \"Ha sido un inmenso honor\"",
-"url": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html",
-"fecha": "2026-12-24T08:55+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
-"url": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
-"fecha": "2026-12-24T10:01+00:00"
+"titulo": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
+"url": "https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html",
+"fecha": "2026-12-27T10:18+00:00"
 },
 {
 "medio": "La Razón",
-"titulo": "Sánchez se despide de las tropas en el extranjero en su último mensaje navideño: \"Ha sido un inmenso honor\"",
-"url": "https://www.larazon.es/espana/sanchez-despide-tropas-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor_202612246b2ce94ee379b114e4e3ac91.html",
-"fecha": "2026-12-24T09:43+00:00"
+"titulo": "Feijóo pide a ERC, Bildu, Junts, BNG y Adelante Andalucía que \"reconsideren\" su plantón al Rey: \"Es mala educación\"",
+"url": "https://www.larazon.es/espana/feijoo-pide-erc-bildu-junts-bng-adelante-que-reconsideren-planton-rey-mala-educacion_202612276b30f13d187d0d4959c0e327.html",
+"fecha": "2026-12-27T11:07+00:00"
 },
 {
 "medio": "La Vanguardia",
-"titulo": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un inmenso honor”",
-"url": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html",
-"fecha": "2026-12-24T09:47+00:00"
+"titulo": "Feijóo invoca el “respeto institucional” y pide a los partidos que “reconsideren” su plante al Rey",
+"url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
+"fecha": "2026-12-27T10:32+00:00"
 },
 {
 "medio": "Libertad Digital",
-"titulo": "Sánchez se despide por videoconferencia de los militares desplegados en el exterior: \"Ha sido un inmenso honor\"",
-"url": "https://www.libertaddigital.com/defensa/2026-12-24/sanchez-se-despide-por-videoconferencia-de-los-militares-desplegados-en-el-exterior-ha-sido-un-inmenso-honor-7509610/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-24T11:26+00:00"
+"titulo": "Feijóo pide a los partidos que plantarán al Rey que lo reconsideren: \"Disfrazan de rebeldía lo que es mala educación\"",
+"url": "https://www.libertaddigital.com/espana/politica/2026-12-27/feijoo-pide-a-las-formaciones-que-no-iran-a-la-ronda-del-rey-que-reconsideren-no-hay-epica-en-la-desconsideracion-7509981/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-27T10:23+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Feijóo pide a los separatistas que acudan a la ronda de consultas del Rey: «No se puede disfrazar de rebeldía lo que es mala educación»",
+"url": "https://okdiario.com/espana/feijoo-pide-separatistas-que-acudan-ronda-consultas-del-rey-no-puede-disfrazar-rebeldia-lo-que-mala-educacion-21474049",
+"fecha": "2026-12-27T11:15+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "Sánchez se despide de las tropas en el exterior en su última felicitación navideña",
-"url": "https://theobjective.com/espana/politica/2026-12-24/sanchez-tropas-exterior-felicitacion-navidena/",
-"fecha": "2026-12-24T09:03+00:00"
-}
-]
-},
-{
-"medios": 8,
-"desde": "2026-12-24T08:14+00:00",
-"hasta": "2026-12-24T11:46+00:00",
-"temas": [
-"territorio",
-"justicia"
-],
-"comunes": [
-"lenguas",
-"congreso",
-"psoe",
-"estudiara",
-"cooficiales",
-"acudir",
-"constitucional",
-"prohiben"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Todas las nacionalidades se tienen que ver reflejadas\"",
-"url": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
-"fecha": "2026-12-24T08:41+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
-"url": "https://www.elespanol.com/espana/politica/20261224/psoe-amenaza-recurrir-tribunal-constitucional-pp-vox-eliminan-lenguas-cooficiales-congreso/1003744506665_0.html",
-"fecha": "2026-12-24T10:46+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-"url": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
-"fecha": "2026-12-24T11:11+00:00"
-},
-{
-"medio": "El País",
-"titulo": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
-"url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
-"fecha": "2026-12-24T11:46+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-"url": "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html",
-"fecha": "2026-12-24T08:14+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-"url": "https://www.larazon.es/espana/psoe-estudiara-acudir-tribunal-constitucional-prohiben-lenguas-cooficiales-congreso_202612246b2cf0d1182d56027db7ecb3.html",
-"fecha": "2026-12-24T10:15+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
-"url": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html",
-"fecha": "2026-12-24T09:08+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-"url": "https://theobjective.com/espana/politica/2026-12-24/psoe-constitucional-prohiben-lenguas/",
-"fecha": "2026-12-24T09:08+00:00"
+"titulo": "Feijóo critica el plantón al Rey: «No se puede disfrazar de rebeldía lo que es mala educación»",
+"url": "https://theobjective.com/espana/politica/2026-12-27/feijoo-consultas-rey-postura/",
+"fecha": "2026-12-27T10:45+00:00"
 }
 ]
 },
 {
 "medios": 5,
-"desde": "2026-12-24T03:25+00:00",
+"desde": "2026-12-27T08:34+00:00",
+"hasta": "2026-12-27T11:13+00:00",
+"temas": [],
+"comunes": [
+"muere",
+"montanero",
+"sierra",
+"nevada",
+"hijo",
+"veleta",
+"cumbre",
+"resulta"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Muere un montañero, y su hijo resulta herido, en la cumbre del Pico Veleta, en Sierra Nevada",
+"url": "https://www.abc.es/espana/andalucia/granada/muere-montanero-hijo-resulta-herido-cumbre-pico-20261227093850-nts.html",
+"fecha": "2026-12-27T11:13+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Muere un montañero de 53 años en la cumbre del Veleta de Sierra Nevada y su hijo resulta herido",
+"url": "https://www.elconfidencial.com/espana/2026-12-27/montanero-muere-caida-veleta-son-nevada-1tna-1tps_4494401/",
+"fecha": "2026-12-27T08:51+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Muere un montañero al sufrir una caída en la cumbre del Veleta de Sierra Nevada",
+"url": "https://www.eldebate.com/espana/andalucia/20261227/muere-montanero-sufrir-caida-cumbre-veleta-sierra-nevada_495577.html",
+"fecha": "2026-12-27T09:30+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Tragedia en la cumbre del Veleta de Sierra Nevada: muere un montañero y su hijo resulta herido",
+"url": "https://www.elespanol.com/espana/andalucia/20261227/tragedia-cumbre-veleta-sierra-nevada-muere-montanero-hijo-resulta-herido/1003744508029_0.html",
+"fecha": "2026-12-27T08:34+00:00"
+},
+{
+"medio": "Libertad Digital",
+"titulo": "Muere un montañero en Sierra Nevada y rescatan a su hijo tras horas colgado de una cuerda",
+"url": "https://www.libertaddigital.com/andalucia/2026-12-27/muere-un-montanero-en-sierra-nevada-y-rescatan-a-su-hijo-tras-horas-colgado-de-una-cuerda-7509992/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-27T10:15+00:00"
+}
+]
+},
+{
+"medios": 4,
+"desde": "2026-12-24T17:00+00:00",
 "hasta": "2026-12-24T20:25+00:00",
 "temas": [],
 "comunes": [
-"felipe",
-"rey",
 "navidad",
+"rey",
+"felipe",
 "discurso",
-"ver",
-"directo",
-"2026",
-"horario"
+"directo"
 ],
 "titulares": [
 {
 "medio": "20minutos",
-"titulo": "Discurso de Navidad del rey Felipe VI 2026: horario y dónde ver en directo",
-"url": "https://www.20minutos.es/nacional/discurso-navidad-rey-felipe-vi-2026-horario-donde-ver-directo_7077479_0.html",
-"fecha": "2026-12-24T09:54+00:00"
+"titulo": "El discurso de Navidad del Rey, en directo",
+"url": "https://www.20minutos.es/nacional/discurso-navidad-rey-directo_7077346_0.html",
+"fecha": "2026-12-24T19:11+00:00"
 },
 {
 "medio": "ABC",
@@ -336,118 +386,16 @@
 "fecha": "2026-12-24T20:07+00:00"
 },
 {
-"medio": "El Confidencial",
-"titulo": "Discurso de Navidad del Rey: horario y dónde ver por TV en directo el mensaje de Felipe VI",
-"url": "https://www.elconfidencial.com/espana/2026-12-24/discurso-navidad-rey-horario-donde-ver-tv-directo-mensaje-felipe-vi-1qrt_4493047/",
-"fecha": "2026-12-24T06:39+00:00"
-},
-{
 "medio": "El Debate",
-"titulo": "A qué hora y dónde ver el discurso de Navidad del Rey Felipe VI este 2026",
-"url": "https://www.eldebate.com/espana/casa-real/20261224/hora-donde-ver-discurso-navidad-rey-felipe-vi-este-2026-cns_494533.html",
-"fecha": "2026-12-24T03:25+00:00"
+"titulo": "Vuelva a ver el discurso de Navidad de Su Majestad el Rey Felipe VI este 2026",
+"url": "https://www.eldebate.com/espana/casa-real/20261224/vuelva-ver-discurso-navidad-majestad-rey-felipe-vi-este-2026_494744.html",
+"fecha": "2026-12-24T19:33+00:00"
 },
 {
 "medio": "La Vanguardia",
 "titulo": "El discurso de Navidad del rey Felipe, íntegro",
 "url": "https://www.lavanguardia.com/politica/20261224/11715461/mensaje-navidad-rey-felipe-vi.html",
 "fecha": "2026-12-24T17:00+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-24T09:30+00:00",
-"hasta": "2026-12-26T09:51+00:00",
-"temas": [],
-"comunes": [
-"000",
-"toneladas",
-"gasoleo",
-"naufragado",
-"finaliza",
-"ibiza",
-"med",
-"emre"
-],
-"titulares": [
-{
-"medio": "El Confidencial",
-"titulo": "Finaliza el vaciado de las 7.000 toneladas de gasóleo de los tanques del barco naufragado en Ibiza",
-"url": "https://www.elconfidencial.com/espana/2026-12-24/extraccion-gasoleo-buque-med-emre-1tna-1tps_4493708/",
-"fecha": "2026-12-24T09:30+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Culmina la extracción de 7.000 toneladas de gasóleo del Med Emre en Cartagena: solo falta vaciar la sala de máquinas",
-"url": "https://www.elespanol.com/espana/20261226/culmina-extraccion-toneladas-gasoleo-med-emre-cartagena-solo-falta-vaciar-sala-maquinas/1003744507423_0.html",
-"fecha": "2026-12-26T09:51+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Finaliza con éxito el vaciado de las 7.000 toneladas de gasóleo de los tanques del barco Med Emre, naufragado en Ibiza",
-"url": "https://www.elmundo.es/espana/2026/12/24/6b2ce610e85ece69608b45af.html",
-"fecha": "2026-12-24T09:30+00:00"
-},
-{
-"medio": "El País",
-"titulo": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
-"url": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
-"fecha": "2026-12-24T10:28+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Finaliza la extracción de las 7.000 toneladas de gasóleo del buque naufragado Med Emre",
-"url": "https://theobjective.com/espana/2026-12-24/finaliza-extraccion-toneladas-gasoleo-med-emre/",
-"fecha": "2026-12-24T10:37+00:00"
-}
-]
-},
-{
-"medios": 5,
-"desde": "2026-12-26T09:27+00:00",
-"hasta": "2026-12-26T22:11+00:00",
-"temas": [],
-"comunes": [
-"toledo",
-"marihuana",
-"personas",
-"organizacion",
-"pertenecer",
-"cultivaba",
-"detenidas",
-"criminal"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "La Guardia Civil detiene a 30 personas y desmantela 18 plantaciones de marihuana en Toledo",
-"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/guardia-civil-detiene-personas-desmantela-plantaciones-marihuana-20261226104410-nt.html",
-"fecha": "2026-12-26T12:46+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
-"url": "https://www.elconfidencial.com/espana/2026-12-26/guardia-civil-marihuana-toledo-1tna-1tps_4494187/",
-"fecha": "2026-12-26T09:27+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "La Guardia Civil detiene a 19 personas por pertenecer a una organización que cultivaba marihuana en Toledo",
-"url": "https://www.eldebate.com/espana/castilla-la-mancha/20261226/guardia-civil-detiene-19-personas-pertenecer-organizacion-cultivaba-marihuana-toledo_495398.html",
-"fecha": "2026-12-26T10:07+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
-"url": "https://www.elmundo.es/espana/2026/12/26/6b2f8d2ae85ece102a8b4597.html",
-"fecha": "2026-12-26T09:47+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Desarticulada en Toledo una red de marihuana con 30 detenidos y tres en prisión",
-"url": "https://theobjective.com/sociedad/suceso/2026-12-26/desarticulada-toledo-marihuana-detenidos/",
-"fecha": "2026-12-26T22:11+00:00"
 }
 ]
 },
@@ -461,11 +409,11 @@
 "comunes": [
 "consultas",
 "rey",
-"plantan",
 "bildu",
-"andalucia",
-"investidura",
 "adelante",
+"andalucia",
+"junts",
+"plantan",
 "erc"
 ],
 "titulares": [
@@ -503,11 +451,11 @@
 "territorio"
 ],
 "comunes": [
-"alba",
-"duques",
-"plantar",
-"puigdemont",
 "cara",
+"puigdemont",
+"duques",
+"alba",
+"plantar",
 "toledo",
 "alvarez",
 "cayetana"
@@ -541,43 +489,43 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-24T13:30+00:00",
-"hasta": "2026-12-26T12:23+00:00",
+"desde": "2026-12-26T09:27+00:00",
+"hasta": "2026-12-26T12:46+00:00",
 "temas": [],
 "comunes": [
-"detiene",
-"civil",
-"guardia",
-"provincias",
+"toledo",
+"marihuana",
 "personas",
-"robos",
-"implicacion",
-"cinco"
+"organizacion",
+"cultivaba",
+"pertenecer",
+"detenidas",
+"criminal"
 ],
 "titulares": [
 {
+"medio": "ABC",
+"titulo": "La Guardia Civil detiene a 30 personas y desmantela 18 plantaciones de marihuana en Toledo",
+"url": "https://www.abc.es/espana/castilla-la-mancha/toledo/guardia-civil-detiene-personas-desmantela-plantaciones-marihuana-20261226104410-nt.html",
+"fecha": "2026-12-26T12:46+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
+"url": "https://www.elconfidencial.com/espana/2026-12-26/guardia-civil-marihuana-toledo-1tna-1tps_4494187/",
+"fecha": "2026-12-26T09:27+00:00"
+},
+{
 "medio": "El Debate",
-"titulo": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos y busca a un tercer implicado",
-"url": "https://www.eldebate.com/espana/20261226/guardia-civil-detiene-dos-personas-presunta-implicacion-16-robos-hurtos-busca-tercer-implicado_495460.html",
-"fecha": "2026-12-26T12:23+00:00"
+"titulo": "La Guardia Civil detiene a 19 personas por pertenecer a una organización que cultivaba marihuana en Toledo",
+"url": "https://www.eldebate.com/espana/castilla-la-mancha/20261226/guardia-civil-detiene-19-personas-pertenecer-organizacion-cultivaba-marihuana-toledo_495398.html",
+"fecha": "2026-12-26T10:07+00:00"
 },
 {
 "medio": "El Mundo",
-"titulo": "La Guardia Civil detiene a dos personas e investiga a un tercero por el robo de catalizadores en cuatro provincias",
-"url": "https://www.elmundo.es/espana/2026/12/24/6b2d1e46e4d4d80f348b45ae.html",
-"fecha": "2026-12-24T13:30+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos en cinco provincias",
-"url": "https://www.europapress.es/nacional/noticia-guardia-civil-detiene-dos-personas-presunta-implicacion-16-robos-hurtos-cinco-provincias-20261226124756.html",
-"fecha": "2026-12-26T11:47+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Dos integrantes de una banda detenidos por 16 robos en cinco provincias",
-"url": "https://theobjective.com/sociedad/suceso/2026-12-26/detenidos-integrantes-robos-provincias/",
-"fecha": "2026-12-26T12:21+00:00"
+"titulo": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
+"url": "https://www.elmundo.es/espana/2026/12/26/6b2f8d2ae85ece102a8b4597.html",
+"fecha": "2026-12-26T09:47+00:00"
 }
 ]
 },
@@ -591,12 +539,12 @@
 "comunes": [
 "bildu",
 "rabia",
-"convertir",
 "vox",
 "miedo",
+"convertir",
 "gobierno",
-"enemigo",
-"batir"
+"batir",
+"enemigo"
 ],
 "titulares": [
 {
@@ -633,10 +581,10 @@
 "energia"
 ],
 "comunes": [
-"500",
-"barco",
 "lanzarote",
 "litros",
+"500",
+"barco",
 "combustible",
 "encallar",
 "prealerta"
@@ -669,180 +617,89 @@
 ]
 },
 {
-"medios": 3,
-"desde": "2026-12-24T08:50+00:00",
-"hasta": "2026-12-24T10:23+00:00",
-"temas": [],
+"medios": 4,
+"desde": "2026-12-26T20:05+00:00",
+"hasta": "2026-12-27T10:37+00:00",
+"temas": [
+"territorio"
+],
 "comunes": [
-"pinganillos",
-"psoe",
-"constitucional",
-"elimina",
-"amenaza",
-"congreso",
-"toledo",
-"alvarez"
+"illa",
+"autogobierno",
+"catalan",
+"reforzar",
+"navidad",
+"mensaje",
+"feijoo"
 ],
 "titulares": [
 {
 "medio": "ABC",
-"titulo": "El PSOE ya estudia recurrir al Constitucional si Álvarez de Toledo elimina los 'pinganillos' del Congreso",
-"url": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
-"fecha": "2026-12-24T09:44+00:00"
+"titulo": "Illa advierte a Feijóo que reforzará el autogobierno catalán",
+"url": "https://www.abc.es/espana/cataluna/illa-advierte-feijoo-reforzara-autogobierno-catalan-20261226210551-nt.html",
+"fecha": "2026-12-26T20:36+00:00"
 },
 {
 "medio": "El Debate",
-"titulo": "El PSOE amenaza con acudir al Constitucional si Álvarez de Toledo elimina los pinganillos del Congreso",
-"url": "https://www.eldebate.com/espana/20261224/psoe-amenaza-acudir-constitucional-alvarez-toledo-elimina-pinganillos-congreso_495050.html",
-"fecha": "2026-12-24T08:50+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "El PSOE amenaza con ir al Constitucional si PP y Vox prohíben los pinganillos",
-"url": "https://www.libertaddigital.com/espana/2026-12-24/el-psoe-amenaza-con-ir-al-constitucional-si-pp-y-vox-prohiben-los-pinganillos-7509570/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-24T10:23+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-24T08:48+00:00",
-"hasta": "2026-12-24T11:47+00:00",
-"temas": [],
-"comunes": [
-"rufian",
-"izquierda",
-"votable",
-"nadie",
-"psoe",
-"frente",
-"amplio",
-"decir"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Malestar en la izquierda con Gabriel Rufián por decir que no hay \"nada votable\" a la izquierda del PSOE: \"Ya no engañas a nadie...\"",
-"url": "https://www.20minutos.es/nacional/malestar-izquierda-con-gabriel-rufian-por-decir-que-no-hay-nada-votable-izquierda-psoe-ya-no-enganas-nadie_7077466_0.html",
-"fecha": "2026-12-24T09:06+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Dirigentes de Frente Amplio cargan contra Rufián por decir que no hay nada «votable» a la izquierda de Sánchez",
-"url": "https://www.abc.es/espana/dirigentes-frente-amplio-cargan-rufian-decir-votable-20261224124642-nt.html",
-"fecha": "2026-12-24T11:47+00:00"
+"titulo": "Illa usa su mensaje de Navidad para advertir a Feijóo de su compromiso con el «autogobierno» y el catalán",
+"url": "https://www.eldebate.com/espana/cataluna/20261227/illa-usa-mensaje-navidad-advertir-feijoo-compromiso-autogobierno-catalan_495605.html",
+"fecha": "2026-12-27T10:37+00:00"
 },
 {
 "medio": "La Vanguardia",
-"titulo": "Rufián irrita a Frente Amplio tras asegurar que “no haya nadie votable” a la izquierda del PSOE",
-"url": "https://www.lavanguardia.com/politica/20261224/11716303/rufian-irrita-frente-amplio-asegurar-haya-nadie-votable-izquierda-psoe.html",
-"fecha": "2026-12-24T08:48+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-24T09:36+00:00",
-"hasta": "2026-12-24T12:43+00:00",
-"temas": [],
-"comunes": [
-"valencia",
-"hamas",
-"financiacion",
-"red",
-"desarticula",
-"civil",
-"guardia",
-"vinculada"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "La Guardia Civil desarticula en Valencia una red vinculada con la financiación de Hamás",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261224/guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas_495117.html",
-"fecha": "2026-12-24T10:57+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "La Guardia Civil desarticula en Valencia una red vinculada con la financiación de Hamás",
-"url": "https://www.europapress.es/nacional/noticia-guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas-20261224103620.html",
-"fecha": "2026-12-24T09:36+00:00"
+"titulo": "Illa aboga por reforzar el autogobierno y el catalán en el mensaje de Navidad",
+"url": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html",
+"fecha": "2026-12-26T20:05+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "Cuatro detenidos en Valencia por presunta financiación de Hamás",
-"url": "https://theobjective.com/sociedad/suceso/2026-12-24/detenidos-valencia-presunta-financiacion-hamas/",
-"fecha": "2026-12-24T12:43+00:00"
+"titulo": "Illa celebra la «plena normalización» de Cataluña y promete reforzar el autogobierno y la lengua",
+"url": "https://theobjective.com/espana/politica/2026-12-26/illa-normalizacion-cataluna-reforzar-autogobierno-lengua/",
+"fecha": "2026-12-26T22:46+00:00"
 }
 ]
 },
 {
-"medios": 3,
-"desde": "2026-12-24T06:31+00:00",
-"hasta": "2026-12-24T12:53+00:00",
-"temas": [],
+"medios": 4,
+"desde": "2026-12-25T08:08+00:00",
+"hasta": "2026-12-27T11:29+00:00",
+"temas": [
+"territorio"
+],
 "comunes": [
-"mercadona",
-"diciembre",
-"horario",
-"lidl",
-"carrefour",
-"nochebuena"
+"acusa",
+"presupuesto",
+"informacion",
+"negociacion",
+"ocultar",
+"sanchez",
+"europeo",
+"jugamos"
 ],
 "titulares": [
-{
-"medio": "20minutos",
-"titulo": "Horario de Mercadona, Carrefour, Lidl y Aldi en Nochebuena 2026: a qué hora cierran este 24 de diciembre",
-"url": "https://www.20minutos.es/nacional/nochebuena-horario-mercadona-carrefour-lidl-aldi-2026-hora-cierran-24-diciembre_7077054_0.html",
-"fecha": "2026-12-24T06:31+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Horario especial de Mercadona hoy, jueves 24 de diciembre, por Nochebuena",
-"url": "https://www.abc.es/espana/comunidad-valenciana/horario-especial-mercadona-hoy-jueves-diciembre-nochebuena-20261224050000-nt.html",
-"fecha": "2026-12-24T11:41+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Horarios de Mercadona, Lidl, Dia o Carrefour: estos son los supermercados de España que abren el 24 y el 25 de diciembre",
-"url": "https://www.elconfidencial.com/espana/2026-12-24/horarios-supermercados-espana-apertura-nochebuena-navidad_4492868/",
-"fecha": "2026-12-24T12:53+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-24T10:15+00:00",
-"hasta": "2026-12-24T13:16+00:00",
-"temas": [],
-"comunes": [
-"adelante",
-"rey",
-"fuerza",
-"republicana",
-"consultas",
-"somos",
-"ronda",
-"andalucia"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Adelante Andalucía descarta acudir a la ronda de consultas con el Rey al definirse como una \"fuerza andalucista y republicana\"",
-"url": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html",
-"fecha": "2026-12-24T13:16+00:00"
-},
-{
-"medio": "ABC",
-"titulo": "Adelante Andalucía planta al Rey: «Estamos orgullosos; somos un fuerza republicana»",
-"url": "https://www.abc.es/espana/andalucia/adelante-andalucia-planta-rey-orgullosos-fuerza-republicana-20261224130721-nts.html",
-"fecha": "2026-12-24T12:11+00:00"
-},
 {
 "medio": "El Debate",
-"titulo": "Adelante desprecia al Rey y le dará plantón en la ronda de consultas: «Somos una fuerza republicana»",
-"url": "https://www.eldebate.com/espana/andalucia/20261224/adelante-desprecia-rey-le-dara-planton-ronda-consultas-somos-fuerza-republicana_495090.html",
-"fecha": "2026-12-24T10:15+00:00"
+"titulo": "El PP acusa a Sánchez de ocultar información en la negociación del presupuesto europeo: «Nos jugamos mucho dinero»",
+"url": "https://www.eldebate.com/espana/20261227/pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-jugamos-mucho-dinero_495624.html",
+"fecha": "2026-12-27T11:29+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Última hora política, en directo | Junqueras acusa a Álvarez de Toledo de estar \"obsesionada\" con \"perseguir\" el catalán",
+"url": "https://www.elespanol.com/espana/politica/20261225/ultima-hora-politica-directo-pp-respalda-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda-independentistas/1003744507271_10.html",
+"fecha": "2026-12-25T08:08+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
+"url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+"fecha": "2026-12-27T10:44+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo",
+"url": "https://theobjective.com/espana/politica/2026-12-27/pp-sanchez-datos-clave-presupuesto-europeo/",
+"fecha": "2026-12-27T11:28+00:00"
 }
 ]
 },
@@ -855,9 +712,9 @@
 "hallan",
 "cadaver",
 "condado",
-"llamas",
 "edificio",
 "palma",
+"llamas",
 "huelva"
 ],
 "titulares": [
@@ -883,16 +740,14 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-24T20:10+00:00",
+"desde": "2026-12-24T20:00+00:00",
 "hasta": "2026-12-24T20:10+00:00",
 "temas": [],
 "comunes": [
-"rey",
-"politica",
-"respeto",
-"concordia",
 "nueva",
-"etapa"
+"etapa",
+"rey",
+"politica"
 ],
 "titulares": [
 {
@@ -908,10 +763,10 @@
 "fecha": "2026-12-24T20:10+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
-"url": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html",
-"fecha": "2026-12-24T20:10+00:00"
+"medio": "Libertad Digital",
+"titulo": "El Rey da por amortizado el sanchismo y abre una nueva etapa de esperanza y convivencia",
+"url": "https://www.libertaddigital.com/espana/2026-12-24/el-rey-da-por-amortizado-el-sanchismo-y-abre-una-nueva-etapa-de-esperanza-y-convivencia-7509712/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
+"fecha": "2026-12-24T20:00+00:00"
 }
 ]
 },
@@ -921,11 +776,11 @@
 "hasta": "2026-12-25T09:15+00:00",
 "temas": [],
 "comunes": [
-"enfadado",
-"rey",
 "pais",
 "jovenes",
 "dividido",
+"enfadado",
+"rey",
 "pide",
 "dejar"
 ],
@@ -952,18 +807,54 @@
 },
 {
 "medios": 3,
+"desde": "2026-12-24T21:28+00:00",
+"hasta": "2026-12-25T09:26+00:00",
+"temas": [
+"territorio"
+],
+"comunes": [
+"frente",
+"discurso",
+"rey",
+"criticas",
+"reconfortante",
+"izquierda"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Spielberg por la dirección\"",
+"url": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html",
+"fecha": "2026-12-25T08:15+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "El PP elogia el discurso del Rey Felipe VI frente a las duras críticas de la izquierda y el independentismo",
+"url": "https://www.cope.es/actualidad/espana/noticias/pp-elogia-discurso-rey-felipe-vi-frente-duras-criticas-izquierda-independentismo-20261225_3500119.html",
+"fecha": "2026-12-25T09:26+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Feijóo celebra el «reconfortante» discurso del Rey frente a las críticas de la izquierda",
+"url": "https://theobjective.com/espana/politica/2026-12-24/feijoo-celebra-reconfortante-discurso-rey-criticas-izquierda/",
+"fecha": "2026-12-24T21:28+00:00"
+}
+]
+},
+{
+"medios": 3,
 "desde": "2026-12-25T08:54+00:00",
 "hasta": "2026-12-25T09:27+00:00",
 "temas": [
 "territorio"
 ],
 "comunes": [
-"critica",
-"catalan",
 "toledo",
-"alvarez",
+"catalan",
 "junqueras",
-"obsesion"
+"obsesion",
+"critica",
+"alvarez"
 ],
 "titulares": [
 {
@@ -993,13 +884,13 @@
 "temas": [],
 "comunes": [
 "casi",
-"madrid",
 "300",
-"nochebuena",
 "agresiones",
+"nochebuena",
 "suben",
-"accidentes",
-"112"
+"madrid",
+"llamadas",
+"accidentes"
 ],
 "titulares": [
 {
@@ -1029,8 +920,8 @@
 "temas": [],
 "comunes": [
 "nino",
-"mijas",
 "solo",
+"mijas",
 "navidad",
 "madrugada",
 "encuentran",
@@ -1063,14 +954,14 @@
 "hasta": "2026-12-25T11:50+00:00",
 "temas": [],
 "comunes": [
-"deseo",
 "suma",
+"deseo",
 "psoe",
-"avanzar",
 "democracia",
+"avanzar",
 "valora",
 "positivamente",
-"rey"
+"discurso"
 ],
 "titulares": [
 {
@@ -1095,53 +986,17 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-24T21:28+00:00",
-"hasta": "2026-12-25T12:43+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"criticas",
-"izquierda",
-"frente",
-"rey",
-"discurso",
-"felipe"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "El PP aplaude el «lúcido» alegato por la concordia de Felipe VI frente a las críticas e ironías de la izquierda",
-"url": "https://www.abc.es/espana/casa-real/pp-aplaude-lucido-alegato-concordia-felipe-frente-20261225085413-nt.html",
-"fecha": "2026-12-25T12:43+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "El PP elogia el discurso del Rey Felipe VI frente a las duras críticas de la izquierda y el independentismo",
-"url": "https://www.cope.es/actualidad/espana/noticias/pp-elogia-discurso-rey-felipe-vi-frente-duras-criticas-izquierda-independentismo-20261225_3500119.html",
-"fecha": "2026-12-25T09:26+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Feijóo celebra el «reconfortante» discurso del Rey frente a las críticas de la izquierda",
-"url": "https://theobjective.com/espana/politica/2026-12-24/feijoo-celebra-reconfortante-discurso-rey-criticas-izquierda/",
-"fecha": "2026-12-24T21:28+00:00"
-}
-]
-},
-{
-"medios": 3,
 "desde": "2026-12-25T13:57+00:00",
 "hasta": "2026-12-25T20:59+00:00",
 "temas": [],
 "comunes": [
 "detenido",
 "discusion",
-"sevilla",
 "petardos",
+"sevilla",
+"joven",
 "bala",
-"ruido",
-"joven"
+"ruido"
 ],
 "titulares": [
 {
@@ -1170,9 +1025,9 @@
 "hasta": "2026-12-25T22:44+00:00",
 "temas": [],
 "comunes": [
-"sidonia",
-"medina",
 "muere",
+"medina",
+"sidonia",
 "piscina",
 "bebe",
 "cadiz",
@@ -1201,87 +1056,19 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-24T07:20+00:00",
-"hasta": "2026-12-26T07:17+00:00",
-"temas": [
-"territorio"
-],
-"comunes": [
-"ultima",
-"hora",
-"politica",
-"directo",
-"actualidad"
-],
-"titulares": [
-{
-"medio": "El Español",
-"titulo": "Última hora política, en directo | Junqueras acusa a Álvarez de Toledo de estar \"obsesionada\" con \"perseguir\" el catalán",
-"url": "https://www.elespanol.com/espana/politica/20261225/ultima-hora-politica-directo-pp-respalda-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda-independentistas/1003744507271_10.html",
-"fecha": "2026-12-25T08:08+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Última hora sobre la actualidad política, en directo",
-"url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13757572.html",
-"fecha": "2026-12-24T07:20+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Actualidad política, en directo: constitución de las Cortes, nuevo Gobierno y última hora de los cambios de PP y Vox en España",
-"url": "https://okdiario.com/espana/actualidad-politica-directo-constitucion-cortes-nuevo-gobierno-ultima-hora-cambios-pp-vox-21464188",
-"fecha": "2026-12-24T10:49+00:00"
-}
-]
-},
-{
-"medios": 3,
-"desde": "2026-12-26T10:23+00:00",
-"hasta": "2026-12-26T11:17+00:00",
-"temas": [],
-"comunes": [
-"rey",
-"logra",
-"pandemia",
-"mejor",
-"mensaje"
-],
-"titulares": [
-{
-"medio": "La Razón",
-"titulo": "El discurso del Rey logra su mejor audiencia desde la pandemia",
-"url": "https://www.larazon.es/espana/discurso-rey-logra-mejor-audiencia-pandemia_202612266b2f95a9a7447d0a78ca5464.html",
-"fecha": "2026-12-26T10:23+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "El mensaje de Felipe VI fue el menos visto desde que es Rey aunque logra el mejor ‘share’ desde pandemia",
-"url": "https://okdiario.com/espana/mensaje-felipe-vi-fue-menos-visto-desde-que-rey-aunque-logra-mejor-share-desde-pandemia-21471144",
-"fecha": "2026-12-26T11:17+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El mensaje del Rey alcanza el 66,1% de cuota y reúne a más de 5,5 millones de espectadores",
-"url": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/",
-"fecha": "2026-12-26T10:39+00:00"
-}
-]
-},
-{
-"medios": 3,
 "desde": "2026-12-25T13:31+00:00",
 "hasta": "2026-12-26T11:47+00:00",
 "temas": [
 "empleo"
 ],
 "comunes": [
-"huelga",
 "riders",
 "seguimiento",
+"huelga",
 "primera",
+"amplio",
 "jornada",
 "celebra",
-"amplio",
 "ccoo"
 ],
 "titulares": [
@@ -1302,6 +1089,42 @@
 "titulo": "CCOO celebra el «amplio» seguimiento de la primera jornada de huelga de los riders",
 "url": "https://theobjective.com/espana/politica/2026-12-25/ccoo-seguimiento-huelga-riders/",
 "fecha": "2026-12-25T13:45+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-24T13:30+00:00",
+"hasta": "2026-12-26T12:23+00:00",
+"temas": [],
+"comunes": [
+"detiene",
+"personas",
+"civil",
+"guardia",
+"provincias",
+"robos",
+"presunta",
+"hurtos"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos y busca a un tercer implicado",
+"url": "https://www.eldebate.com/espana/20261226/guardia-civil-detiene-dos-personas-presunta-implicacion-16-robos-hurtos-busca-tercer-implicado_495460.html",
+"fecha": "2026-12-26T12:23+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "La Guardia Civil detiene a dos personas e investiga a un tercero por el robo de catalizadores en cuatro provincias",
+"url": "https://www.elmundo.es/espana/2026/12/24/6b2d1e46e4d4d80f348b45ae.html",
+"fecha": "2026-12-24T13:30+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos en cinco provincias",
+"url": "https://www.europapress.es/nacional/noticia-guardia-civil-detiene-dos-personas-presunta-implicacion-16-robos-hurtos-cinco-provincias-20261226124756.html",
+"fecha": "2026-12-26T11:47+00:00"
 }
 ]
 },
@@ -1344,12 +1167,12 @@
 ],
 "comunes": [
 "muere",
-"nochebuena",
-"posible",
 "mujer",
+"posible",
+"nochebuena",
 "intoxicacion",
-"jaen",
-"gases"
+"gases",
+"jaen"
 ],
 "titulares": [
 {
@@ -1378,10 +1201,10 @@
 "hasta": "2026-12-26T16:58+00:00",
 "temas": [],
 "comunes": [
-"parada",
 "coches",
-"acaba",
+"parada",
 "choque",
+"acaba",
 "anciano",
 "autobus"
 ],
@@ -1412,11 +1235,11 @@
 "hasta": "2026-12-26T18:33+00:00",
 "temas": [],
 "comunes": [
-"burgos",
 "muere",
 "mujer",
-"coches",
-"colision"
+"burgos",
+"colision",
+"coches"
 ],
 "titulares": [
 {
@@ -1445,9 +1268,9 @@
 "hasta": "2026-12-26T20:27+00:00",
 "temas": [],
 "comunes": [
-"matrimonio",
 "portal",
 "salamanca",
+"matrimonio",
 "octogenarios",
 "muerte",
 "investigan"
@@ -1475,38 +1298,112 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-26T20:05+00:00",
-"hasta": "2026-12-26T22:46+00:00",
-"temas": [
-"territorio"
-],
+"desde": "2026-12-27T08:39+00:00",
+"hasta": "2026-12-27T08:47+00:00",
+"temas": [],
 "comunes": [
-"illa",
-"autogobierno",
-"catalan",
-"reforzar"
+"apuestas",
+"tres",
+"alicante",
+"estafas",
+"barcelona",
+"detenidos",
+"deportivas"
 ],
 "titulares": [
 {
-"medio": "ABC",
-"titulo": "Illa advierte a Feijóo que reforzará el autogobierno catalán",
-"url": "https://www.abc.es/espana/cataluna/illa-advierte-feijoo-reforzara-autogobierno-catalan-20261226210551-nt.html",
-"fecha": "2026-12-26T20:36+00:00"
+"medio": "20minutos",
+"titulo": "Tres detenidos en Barcelona y Alicante por cometer estafas con apuestas deportivas",
+"url": "https://www.20minutos.es/nacional/tres-detenidos-barcelona-alicante-por-cometer-estafas-con-apuestas-deportivas_7077997_0.html",
+"fecha": "2026-12-27T08:47+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "Illa aboga por reforzar el autogobierno y el catalán en el mensaje de Navidad",
-"url": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html",
-"fecha": "2026-12-26T20:05+00:00"
+"medio": "El Confidencial",
+"titulo": "Tres detenidos en Barcelona y Alicante por estafas en apuestas deportivas",
+"url": "https://www.elconfidencial.com/espana/cataluna/2026-12-27/detenidos-estafa-apuestas-deportivas-1tna-1tps_4494397/",
+"fecha": "2026-12-27T08:41+00:00"
 },
 {
 "medio": "The Objective",
-"titulo": "Illa celebra la «plena normalización» de Cataluña y promete reforzar el autogobierno y la lengua",
-"url": "https://theobjective.com/espana/politica/2026-12-26/illa-normalizacion-cataluna-reforzar-autogobierno-lengua/",
-"fecha": "2026-12-26T22:46+00:00"
+"titulo": "Tres detenidos en Barcelona y Alicante por estafas en apuestas deportivas",
+"url": "https://theobjective.com/sociedad/suceso/2026-12-27/detenidos-barcelona-alicante-estafas-apuestas/",
+"fecha": "2026-12-27T08:39+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-27T10:37+00:00",
+"hasta": "2026-12-27T10:57+00:00",
+"temas": [],
+"comunes": [
+"2026",
+"detenidos",
+"125",
+"marca",
+"yihadismo",
+"edad",
+"lucha",
+"menores"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "El yihadismo marca récords en España en 2026: 125 detenidos, nueve de ellos menores de edad",
+"url": "https://www.eldebate.com/espana/20261227/yihadismo-marca-records-espana-2026-125-detenidos-nueve-ellos-menores-edad_495595.html",
+"fecha": "2026-12-27T10:43+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "La lucha contra el yihadismo marca récord en 2026 con 125 detenidos, nueve de ellos menores de edad",
+"url": "https://www.larazon.es/espana/lucha-yihadismo-marca-record-2026-125-detenidos-nueve-ellos-menores-edad_202612276b30ea69182d56027db9fa4b.html",
+"fecha": "2026-12-27T10:37+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La lucha contra el yihadismo marca récord en 2026 con 125 detenidos",
+"url": "https://theobjective.com/espana/2026-12-27/lucha-yihadismo-record-detenidos/",
+"fecha": "2026-12-27T10:57+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2026-12-27T10:05+00:00",
+"hasta": "2026-12-27T11:06+00:00",
+"temas": [
+"defensa"
+],
+"comunes": [
+"pide",
+"ronda",
+"feijoo",
+"reconsideren",
+"rey",
+"epica",
+"desconsideracion"
+],
+"titulares": [
+{
+"medio": "El Debate",
+"titulo": "Feijóo pide a los grupos que no van a ir a la ronda de consultas del Rey que reconsideren su posición",
+"url": "https://www.eldebate.com/espana/casa-real/20261227/feijoo-pide-grupos-no-ronda-consultas-rey-reconsideren-posicion_495590.html",
+"fecha": "2026-12-27T10:05+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+"url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
+"fecha": "2026-12-27T11:06+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
+"url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html",
+"fecha": "2026-12-27T10:11+00:00"
 }
 ]
 }
 ],
-"recogidas": 1182
+"recogidas": 1150
 }

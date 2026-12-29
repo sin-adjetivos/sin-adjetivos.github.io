@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-28T23:26+00:00",
+"actualizado": "2026-12-29T03:05+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
@@ -7,7 +7,7 @@
 "El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 30,
-"El Mundo": 55,
+"El Mundo": 56,
 "El País": 19,
 "Europa Press": 10,
 "infoLibre": 47,
@@ -31,12 +31,12 @@
 "hasta": "2026-12-28T10:53+00:00",
 "temas": [],
 "comunes": [
+"senado",
+"erc",
 "bildu",
 "bng",
-"erc",
-"senado",
-"naciones",
 "soberania",
+"naciones",
 "grupo",
 "conjunto"
 ],
@@ -117,11 +117,11 @@
 "defensa"
 ],
 "comunes": [
-"cuba",
 "feijoo",
+"cuba",
 "pide",
-"internacional",
 "derecho",
+"internacional",
 "transicion",
 "respeto",
 "pacifica"
@@ -198,13 +198,13 @@
 "defensa"
 ],
 "comunes": [
-"educacion",
 "feijoo",
 "mala",
+"educacion",
 "rey",
-"pide",
 "rebeldia",
-"puede",
+"pide",
+"disfrazar",
 "planton"
 ],
 "titulares": [
@@ -272,13 +272,13 @@
 "defensa"
 ],
 "comunes": [
-"cualquier",
 "accion",
+"cualquier",
 "abascal",
 "cuba",
-"ataque",
-"limite",
 "capacidad",
+"limite",
+"ataque",
 "ofensiva"
 ],
 "titulares": [
@@ -332,14 +332,14 @@
 "hasta": "2026-12-27T14:51+00:00",
 "temas": [],
 "comunes": [
-"informacion",
-"europeo",
 "presupuesto",
+"informacion",
 "negociacion",
-"mucho",
+"europeo",
 "jugamos",
 "dinero",
-"sanchez"
+"mucho",
+"acusa"
 ],
 "titulares": [
 {
@@ -386,13 +386,13 @@
 "hasta": "2026-12-28T08:56+00:00",
 "temas": [],
 "comunes": [
-"montanero",
-"sierra",
 "nevada",
+"montanero",
 "muere",
-"veleta",
+"sierra",
 "hijo",
 "cumbre",
+"veleta",
 "herido"
 ],
 "titulares": [
@@ -440,14 +440,14 @@
 "hasta": "2026-12-28T16:36+00:00",
 "temas": [],
 "comunes": [
-"audiencia",
 "leire",
+"audiencia",
 "investigar",
-"diez",
 "nacional",
+"diez",
 "zarrias",
-"psoe",
-"avala"
+"avala",
+"psoe"
 ],
 "titulares": [
 {
@@ -494,14 +494,14 @@
 "hasta": "2026-12-27T12:30+00:00",
 "temas": [],
 "comunes": [
-"2026",
-"detenidos",
-"yihadismo",
-"125",
 "marca",
-"menores",
-"record",
-"nueve"
+"125",
+"2026",
+"yihadismo",
+"detenidos",
+"nueve",
+"edad",
+"record"
 ],
 "titulares": [
 {
@@ -542,14 +542,14 @@
 "hasta": "2026-12-27T17:33+00:00",
 "temas": [],
 "comunes": [
-"marihuana",
 "personas",
+"marihuana",
 "toledo",
+"pertenecer",
 "cultivaba",
 "organizacion",
-"pertenecer",
 "detiene",
-"detenidas"
+"criminal"
 ],
 "titulares": [
 {
@@ -594,10 +594,10 @@
 "comunes": [
 "consultas",
 "directo",
-"politica",
-"hora",
 "rey",
 "ultima",
+"hora",
+"politica",
 "ronda",
 "tanda"
 ],
@@ -643,11 +643,11 @@
 ],
 "comunes": [
 "suspension",
-"ley",
 "concordia",
+"ley",
+"extremadura",
 "mantiene",
 "constitucional",
-"extremadura",
 "parcial",
 "vox"
 ],
@@ -692,9 +692,9 @@
 "energia"
 ],
 "comunes": [
+"lanzarote",
 "litros",
 "500",
-"lanzarote",
 "barco",
 "combustible",
 "prealerta",
@@ -789,13 +789,13 @@
 "hasta": "2026-12-28T22:28+00:00",
 "temas": [],
 "comunes": [
-"consultas",
 "rey",
+"consultas",
 "candidato",
 "cierra",
 "ronda",
-"feijoo",
 "investidura",
+"feijoo",
 "presidencia"
 ],
 "titulares": [
@@ -837,8 +837,8 @@
 "hasta": "2026-12-28T08:06+00:00",
 "temas": [],
 "comunes": [
-"nazari",
 "palacio",
+"nazari",
 "posible",
 "alhambra",
 "junto",
@@ -880,14 +880,14 @@
 "justicia"
 ],
 "comunes": [
-"garzon",
-"rechaza",
 "condena",
-"revisar",
 "supremo",
-"baltasar",
+"revisar",
+"rechaza",
+"garzon",
 "decir",
-"onu"
+"derechos",
+"vulneraron"
 ],
 "titulares": [
 {
@@ -924,9 +924,9 @@
 "territorio"
 ],
 "comunes": [
-"bildu",
-"miedo",
 "convertir",
+"miedo",
+"bildu",
 "rabia",
 "gobierno",
 "vox"
@@ -960,13 +960,13 @@
 "energia"
 ],
 "comunes": [
-"mujer",
-"posible",
 "muere",
 "nochebuena",
-"gases",
+"posible",
+"mujer",
 "jaen",
-"intoxicacion"
+"intoxicacion",
+"gases"
 ],
 "titulares": [
 {
@@ -995,10 +995,10 @@
 "hasta": "2026-12-26T16:58+00:00",
 "temas": [],
 "comunes": [
+"acaba",
 "parada",
 "choque",
 "coches",
-"acaba",
 "anciano",
 "autobus"
 ],
@@ -1029,9 +1029,9 @@
 "hasta": "2026-12-26T18:33+00:00",
 "temas": [],
 "comunes": [
-"mujer",
-"burgos",
 "muere",
+"burgos",
+"mujer",
 "colision",
 "coches"
 ],
@@ -1062,9 +1062,9 @@
 "hasta": "2026-12-26T20:27+00:00",
 "temas": [],
 "comunes": [
-"salamanca",
 "portal",
 "matrimonio",
+"salamanca",
 "octogenarios",
 "muerte",
 "investigan"
@@ -1096,13 +1096,13 @@
 "hasta": "2026-12-27T08:47+00:00",
 "temas": [],
 "comunes": [
-"estafas",
-"barcelona",
-"detenidos",
 "deportivas",
-"alicante",
+"barcelona",
+"tres",
+"estafas",
 "apuestas",
-"tres"
+"alicante",
+"detenidos"
 ],
 "titulares": [
 {
@@ -1133,13 +1133,13 @@
 "defensa"
 ],
 "comunes": [
-"ronda",
-"feijoo",
-"pide",
 "rey",
+"feijoo",
+"ronda",
 "reconsideren",
-"desconsideracion",
-"epica"
+"pide",
+"epica",
+"desconsideracion"
 ],
 "titulares": [
 {
@@ -1171,11 +1171,11 @@
 ],
 "comunes": [
 "apunalado",
-"cuello",
-"hombre",
 "muere",
-"plena",
+"hombre",
+"cuello",
 "calle",
+"plena",
 "madrid"
 ],
 "titulares": [
@@ -1207,11 +1207,11 @@
 "educacion"
 ],
 "comunes": [
-"psoe",
-"feijoo",
 "sonroja",
-"insulto",
+"feijoo",
+"psoe",
 "bulo",
+"insulto",
 "pida",
 "educacion"
 ],
@@ -1244,14 +1244,14 @@
 "defensa"
 ],
 "comunes": [
-"amplio",
 "trump",
+"amplio",
+"cuba",
 "frente",
 "amenazas",
-"cuba",
-"ataque",
+"legalidad",
 "internacional",
-"legalidad"
+"ataque"
 ],
 "titulares": [
 {
@@ -1283,8 +1283,8 @@
 "energia"
 ],
 "comunes": [
-"inhalacion",
 "humo",
+"inhalacion",
 "incendio"
 ],
 "titulares": [
@@ -1318,8 +1318,8 @@
 "comunes": [
 "rio",
 "almodovar",
-"accidente",
 "muerto",
+"accidente",
 "vehiculos",
 "tres"
 ],
@@ -1350,9 +1350,9 @@
 "hasta": "2026-12-27T20:41+00:00",
 "temas": [],
 "comunes": [
-"bilbao",
 "ancianos",
 "tres",
+"bilbao",
 "parque"
 ],
 "titulares": [
@@ -1386,8 +1386,8 @@
 "personas",
 "edificio",
 "calle",
-"montera",
-"diez"
+"diez",
+"montera"
 ],
 "titulares": [
 {
@@ -1416,9 +1416,9 @@
 "hasta": "2026-12-28T07:38+00:00",
 "temas": [],
 "comunes": [
+"guardia",
 "civil",
 "pontevedra",
-"guardia",
 "inconsciente",
 "apunalado"
 ],
@@ -1451,9 +1451,9 @@
 "comunes": [
 "grupos",
 "congreso",
-"pequenos",
+"tijeretazo",
 "vox",
-"tijeretazo"
+"pequenos"
 ],
 "titulares": [
 {
@@ -1484,14 +1484,14 @@
 "defensa"
 ],
 "comunes": [
-"ataque",
 "unidos",
 "trump",
-"cuba",
 "estados",
-"precision",
+"cuba",
+"ataque",
 "lanzado",
-"anuncia"
+"anuncia",
+"precision"
 ],
 "titulares": [
 {
@@ -1522,12 +1522,12 @@
 "defensa"
 ],
 "comunes": [
-"ataque",
-"internacional",
-"vulneracion",
 "condena",
+"vulneracion",
+"internacional",
 "cuba",
 "derecho",
+"ataque",
 "monica",
 "eeuu"
 ],
@@ -1558,8 +1558,8 @@
 "hasta": "2026-12-28T13:50+00:00",
 "temas": [],
 "comunes": [
-"upn",
 "llamara",
+"upn",
 "feijoo",
 "asignacion"
 ],
@@ -1592,10 +1592,10 @@
 "comunes": [
 "sol",
 "policias",
-"madrid",
+"preuvas",
 "seguridad",
 "puerta",
-"preuvas",
+"madrid",
 "780"
 ],
 "titulares": [
@@ -1630,12 +1630,12 @@
 "comunes": [
 "fiscal",
 "supremo",
-"papel",
-"juicio",
+"perdona",
 "general",
 "lastra",
-"perdona",
-"pide"
+"papel",
+"juicio",
+"reemplazo"
 ],
 "titulares": [
 {
@@ -1666,9 +1666,9 @@
 "territorio"
 ],
 "comunes": [
+"catalan",
 "illa",
 "autogobierno",
-"catalan",
 "mensaje",
 "navidad",
 "feijoo"
@@ -1700,14 +1700,14 @@
 "hasta": "2026-12-28T17:51+00:00",
 "temas": [],
 "comunes": [
-"aviso",
 "juez",
 "ultimo",
-"nuevas",
+"aviso",
 "amenazas",
-"biedma",
+"nuevas",
 "hechos",
-"graves"
+"graves",
+"biedma"
 ],
 "titulares": [
 {
@@ -1740,12 +1740,12 @@
 ],
 "comunes": [
 "puigdemont",
-"republica",
 "consell",
+"republica",
 "tsjc",
 "anula",
-"ayuntamiento",
-"acuerdos"
+"acuerdos",
+"ayuntamiento"
 ],
 "titulares": [
 {
@@ -1769,5 +1769,5 @@
 ]
 }
 ],
-"recogidas": 1360
+"recogidas": 1354
 }

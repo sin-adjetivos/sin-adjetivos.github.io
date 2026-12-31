@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-30T23:35+00:00",
+"actualizado": "2026-12-31T01:11+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
@@ -34,8 +34,8 @@
 "justicia"
 ],
 "comunes": [
-"melilla",
 "supremo",
+"melilla",
 "vox",
 "rechaza",
 "recurso"
@@ -121,8 +121,8 @@
 "hasta": "2026-12-30T12:37+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
 "azana",
+"sanchez",
 "tumba",
 "francia"
 ],
@@ -206,8 +206,8 @@
 "cuba",
 "feijoo",
 "derecho",
-"pide",
 "transicion",
+"pide",
 "internacional",
 "respeto",
 "pacifica"
@@ -347,8 +347,8 @@
 "justicia"
 ],
 "comunes": [
-"leire",
 "diez",
+"leire",
 "audiencia",
 "nacional",
 "investigar",
@@ -409,8 +409,8 @@
 "comunes": [
 "investidura",
 "feijoo",
-"alvarez",
 "toledo",
+"alvarez",
 "enero",
 "sera",
 "debate"
@@ -468,13 +468,13 @@
 "defensa"
 ],
 "comunes": [
-"cualquier",
-"cuba",
 "accion",
+"cuba",
+"cualquier",
 "abascal",
 "limite",
-"ofensiva",
 "capacidad",
+"ofensiva",
 "ataque"
 ],
 "titulares": [
@@ -583,8 +583,8 @@
 "acuerdo",
 "aseguradora",
 "despues",
-"francia",
 "espana",
+"francia",
 "extrajudicial"
 ],
 "titulares": [
@@ -634,8 +634,8 @@
 "territorio"
 ],
 "comunes": [
-"sito",
 "minanco",
+"sito",
 "cordoba",
 "carcel",
 "prision",
@@ -688,14 +688,14 @@
 "pensiones"
 ],
 "comunes": [
-"ley",
 "suspension",
+"ley",
 "concordia",
 "extremadura",
-"mantiene",
 "constitucional",
-"parcial",
-"vox"
+"mantiene",
+"vox",
+"parcial"
 ],
 "titulares": [
 {
@@ -738,14 +738,14 @@
 "justicia"
 ],
 "comunes": [
+"supremo",
 "condena",
 "garzon",
 "revisar",
-"supremo",
 "rechaza",
+"vulneraron",
 "baltasar",
-"derechos",
-"vulneraron"
+"onu"
 ],
 "titulares": [
 {
@@ -790,10 +790,10 @@
 "ciberataque",
 "barcelona",
 "autor",
+"chino",
 "guardia",
-"civil",
-"detiene",
-"hacker"
+"hacker",
+"civil"
 ],
 "titulares": [
 {
@@ -882,11 +882,11 @@
 ],
 "comunes": [
 "ataque",
+"precision",
+"trump",
 "unidos",
 "cuba",
 "estados",
-"precision",
-"trump",
 "lanzado",
 "anuncia"
 ],
@@ -924,10 +924,10 @@
 "temas": [],
 "comunes": [
 "investidura",
+"feijoo",
+"adoquines",
 "cabeza",
 "abascal",
-"adoquines",
-"feijoo",
 "aunque",
 "lance",
 "confirma"
@@ -968,8 +968,8 @@
 "cardenal",
 "julian",
 "herranz",
-"espanol",
 "muere",
+"espanol",
 "papas",
 "siete"
 ],
@@ -1009,12 +1009,12 @@
 "defensa"
 ],
 "comunes": [
-"seguiran",
-"campamentos",
 "ceuta",
+"campamentos",
+"seguiran",
 "inmigrantes",
-"operativos",
 "febrero",
+"operativos",
 "menos"
 ],
 "titulares": [
@@ -1053,12 +1053,12 @@
 "justicia"
 ],
 "comunes": [
-"mazon",
 "avala",
-"valencia",
+"mazon",
 "supremo",
-"dana",
+"valencia",
 "imputar",
+"dana",
 "carlos"
 ],
 "titulares": [
@@ -1094,14 +1094,14 @@
 "hasta": "2026-12-30T16:44+00:00",
 "temas": [],
 "comunes": [
-"psoe",
 "armengol",
+"psoe",
+"mayo",
 "militancia",
 "pide",
-"mayo",
 "movilizarse",
-"legado",
-"sanchez"
+"ganar",
+"elecciones"
 ],
 "titulares": [
 {
@@ -1138,12 +1138,12 @@
 "comunes": [
 "upn",
 "feijoo",
-"confirma",
 "voto",
+"confirma",
+"recorte",
+"pide",
 "reconsidere",
-"congreso",
-"grupos",
-"pide"
+"congreso"
 ],
 "titulares": [
 {
@@ -1174,14 +1174,14 @@
 "defensa"
 ],
 "comunes": [
+"cuba",
 "condena",
 "derecho",
-"cuba",
+"ataque",
 "vulneracion",
 "internacional",
-"ataque",
-"gravisima",
-"monica"
+"garcia",
+"eeuu"
 ],
 "titulares": [
 {
@@ -1238,20 +1238,19 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-28T00:45+00:00",
+"desde": "2026-12-28T12:15+00:00",
 "hasta": "2026-12-28T15:27+00:00",
 "temas": [
 "impuestos",
 "justicia"
 ],
 "comunes": [
-"supremo",
 "fiscal",
-"perdona",
-"general",
-"juicio",
-"lastra",
-"papel",
+"anule",
+"pide",
+"madrid",
+"superior",
+"supremo",
 "reemplazo"
 ],
 "titulares": [
@@ -1262,16 +1261,16 @@
 "fecha": "2026-12-28T12:22+00:00"
 },
 {
-"medio": "El Mundo",
-"titulo": "La fiscal Lastra denuncia ante el Supremo la 'vendetta' de Peramato: \"No se me perdona el papel que jugué en el juicio del fiscal general\"",
-"url": "https://www.elmundo.es/espana/2026/12/28/6b313e93fc6c83fd638b4572.html",
-"fecha": "2026-12-28T00:45+00:00"
-},
-{
 "medio": "elDiario.es",
 "titulo": "La fiscal Lastra pide al Supremo que anule su reemplazo y asegura que no fue renovada por testificar contra el ex fiscal general",
 "url": "https://www.eldiario.es/politica/fiscal-lastra-pide-supremo-anule-reemplazo-asegura-no-renovada-testificar-ex-fiscal-general_1_13762564.html",
 "fecha": "2026-12-28T15:27+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "La ex fiscal superior de Madrid pide al TC que anule la decisión de Peramato de no renovarla",
+"url": "https://theobjective.com/espana/tribunales/2026-12-28/almudena-lastra-supremo-tc-peramato-renovarla/",
+"fecha": "2026-12-28T12:15+00:00"
 }
 ]
 },
@@ -1281,12 +1280,12 @@
 "hasta": "2026-12-28T17:51+00:00",
 "temas": [],
 "comunes": [
-"aviso",
-"juez",
 "ultimo",
+"juez",
+"aviso",
 "nuevas",
 "amenazas",
-"hechos",
+"biedma",
 "ocurrir",
 "graves"
 ],
@@ -1317,12 +1316,12 @@
 "hasta": "2026-12-28T18:16+00:00",
 "temas": [],
 "comunes": [
-"consultas",
 "ronda",
+"consultas",
 "upn",
-"rey",
-"candidato",
 "presidencia",
+"candidato",
+"rey",
 "pnv"
 ],
 "titulares": [
@@ -1355,13 +1354,13 @@
 "justicia"
 ],
 "comunes": [
+"republica",
 "puigdemont",
 "consell",
-"republica",
 "tsjc",
-"ayuntamiento",
 "anula",
-"acuerdos"
+"acuerdos",
+"ayuntamiento"
 ],
 "titulares": [
 {
@@ -1391,12 +1390,12 @@
 "temas": [],
 "comunes": [
 "indignados",
-"lado",
-"cuba",
 "decadas",
+"cuba",
 "ayuso",
-"mirado",
-"entrada"
+"lado",
+"entrada",
+"mirado"
 ],
 "titulares": [
 {
@@ -1427,12 +1426,12 @@
 "comunes": [
 "gobierno",
 "vox",
-"abascal",
-"rey",
 "duda",
 "feijoo",
-"confirma",
-"admite"
+"abascal",
+"rey",
+"admite",
+"entrada"
 ],
 "titulares": [
 {
@@ -1461,8 +1460,8 @@
 "hasta": "2026-12-29T12:17+00:00",
 "temas": [],
 "comunes": [
-"incidencia",
 "madrid",
+"incidencia",
 "retrasos",
 "andalucia",
 "ave"
@@ -1494,12 +1493,12 @@
 "hasta": "2026-12-29T12:26+00:00",
 "temas": [],
 "comunes": [
-"investigacion",
 "recurso",
 "supremo",
+"admite",
+"investigacion",
 "angrois",
 "nueva",
-"admite",
 "victimas",
 "tecnica"
 ],
@@ -1530,9 +1529,9 @@
 "hasta": "2026-12-29T12:32+00:00",
 "temas": [],
 "comunes": [
-"menor",
 "pianista",
 "capilla",
+"menor",
 "rosa",
 "muerte"
 ],
@@ -1565,12 +1564,12 @@
 "inmigracion"
 ],
 "comunes": [
-"peninsula",
 "ceuta",
+"peninsula",
+"controles",
+"falsedad",
 "100",
 "documental",
-"falsedad",
-"controles",
 "detenidos"
 ],
 "titulares": [
@@ -1602,12 +1601,12 @@
 "territorio"
 ],
 "comunes": [
+"zarzuela",
 "recibe",
 "rey",
-"zarzuela",
-"consultas",
+"directo",
 "ronda",
-"directo"
+"consultas"
 ],
 "titulares": [
 {
@@ -1637,11 +1636,11 @@
 "temas": [],
 "comunes": [
 "investidura",
-"rey",
 "candidato",
 "feijoo",
-"enero",
+"rey",
 "presidencia",
+"enero",
 "designa"
 ],
 "titulares": [
@@ -1673,12 +1672,12 @@
 "territorio"
 ],
 "comunes": [
+"lenguas",
 "congreso",
 "cooficiales",
-"lenguas",
 "uso",
-"alvarez",
-"toledo"
+"toledo",
+"alvarez"
 ],
 "titulares": [
 {
@@ -1707,11 +1706,11 @@
 "hasta": "2026-12-29T15:36+00:00",
 "temas": [],
 "comunes": [
-"hotel",
-"estrangular",
 "madrid",
-"mujer",
 "detenido",
+"mujer",
+"estrangular",
+"hotel",
 "hombre",
 "habitacion"
 ],
@@ -1743,8 +1742,8 @@
 "temas": [],
 "comunes": [
 "pablo",
-"vito",
 "quiles",
+"vito",
 "iglesias",
 "abre",
 "diligencias",
@@ -1779,14 +1778,14 @@
 "vivienda"
 ],
 "comunes": [
+"par",
+"bollullos",
 "condado",
 "madre",
-"bollullos",
-"par",
-"satanas",
-"mata",
 "huelva",
-"mujer"
+"mujer",
+"mata",
+"tenia"
 ],
 "titulares": [
 {
@@ -1815,14 +1814,14 @@
 "hasta": "2026-12-30T07:22+00:00",
 "temas": [],
 "comunes": [
-"manifestacion",
 "madrid",
 "cuba",
-"miercoles",
 "eeuu",
+"miercoles",
+"manifestacion",
 "ataque",
-"psoe",
-"convocada"
+"convocada",
+"psoe"
 ],
 "titulares": [
 {
@@ -1846,5 +1845,5 @@
 ]
 }
 ],
-"recogidas": 1644
+"recogidas": 1647
 }

@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-02T12:05+00:00",
+"actualizado": "2027-01-02T14:04+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
@@ -26,19 +26,178 @@
 ],
 "grupos": [
 {
-"medios": 8,
-"desde": "2026-12-31T08:28+00:00",
+"medios": 11,
+"desde": "2026-12-31T11:57+00:00",
 "hasta": "2027-01-01T17:42+00:00",
 "temas": [
 "defensa"
 ],
 "comunes": [
-"ronda",
 "feijoo",
+"ronda",
+"erc",
+"acudira",
 "contactos",
+"bildu",
+"psoe"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
+"url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
+"fecha": "2026-12-31T12:23+00:00"
+},
+{
+"medio": "COPE",
+"titulo": "ERC y BNG plantan a Feijóo y rechazan acudir a su ronda de contactos para la investidura",
+"url": "https://www.cope.es/actualidad/noticias/erc-bng-plantan-feijoo-rechazan-acudir-ronda-contactos-investidura-20261231_3502427.html",
+"fecha": "2026-12-31T13:05+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo para la investidura y ERC y el BNG rechazan ir",
+"url": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
+"fecha": "2026-12-31T12:32+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "ERC y BNG boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Ningún partido debería acudir\"",
+"url": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html",
+"fecha": "2026-12-31T12:16+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "ERC no acudirá a la ronda de contactos de Feijóo por su veto a EH Bildu: \"Mal empieza, ningún partido debería aceptarlo\"",
+"url": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html",
+"fecha": "2026-12-31T14:18+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+"url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+"fecha": "2026-12-31T12:04+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "ERC no acudirá a la ronda de consultas de Feijóo por el veto a Bildu: \"Ningún partido debería aceptarlo\"",
+"url": "https://www.europapress.es/nacional/noticia-erc-no-acudira-ronda-consultas-feijoo-veto-bildu-ningun-partido-deberia-aceptarlo-20261231125732.html",
+"fecha": "2026-12-31T11:57+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo y le exige que haga público su pacto con Vox",
+"url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html",
+"fecha": "2026-12-31T12:27+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
+"url": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
+"fecha": "2027-01-01T17:42+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Rufián se abraza a Otegi: ERC plantará a Feijóo en su ronda de consultas por el veto a Bildu",
+"url": "https://okdiario.com/espana/rufian-abraza-otegi-erc-plantara-feijoo-ronda-consultas-veto-bildu-21498204",
+"fecha": "2026-12-31T13:17+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Rufián avanza que ERC no acudirá a los contactos con Feijóo por su veto a Bildu",
+"url": "https://theobjective.com/espana/politica/2026-12-31/rufian-erc-contactos-feijoo-bildu/",
+"fecha": "2026-12-31T11:59+00:00"
+}
+]
+},
+{
+"medios": 9,
+"desde": "2027-01-02T10:34+00:00",
+"hasta": "2027-01-02T13:46+00:00",
+"temas": [
+"energia",
+"defensa"
+],
+"comunes": [
+"feijoo",
+"iran",
+"contencion",
+"pide",
+"nucleares",
+"armas",
+"negociacion",
+"real"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para frenar su programa nuclear",
+"url": "https://www.20minutos.es/nacional/feijoo-pide-contencion-tras-los-ataques-iran-una-negociacion-real-para-frenar-su-programa-nuclear_7079757_0.html",
+"fecha": "2027-01-02T11:56+00:00"
+},
+{
+"medio": "ABC",
+"titulo": "Feijóo pide «contención» para «evitar una nueva escalada regional» ante la ofensiva de EE.UU. en Irán",
+"url": "https://www.abc.es/espana/armengol-critica-ofensiva-eeuu-iran-podemos-aceptar-20270102113535-nt.html",
+"fecha": "2027-01-02T11:26+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Feijóo pide «contención» y que se evite una nueva escalada y cree que se debe lograr «que Irán no posea armas nucleares»",
+"url": "https://www.eldebate.com/espana/20270102/feijoo-pide-contencion-evite-nueva-escalada-cree-debe-lograr-iran-no-posea-armas-nucleares_497346.html",
+"fecha": "2027-01-02T10:48+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Feijóo pide \"contención\" y una \"negociación\" para que Irán no desarrolle armas nucleares y reabra el estrecho de Ormuz",
+"url": "https://www.elespanol.com/espana/politica/20270102/feijoo-pide-contencion-negociacion-iran-no-desarrolle-armas-nucleares-abra-estrecho-ormuz/1003744513841_0.html",
+"fecha": "2027-01-02T11:17+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "Feijóo pide \"contención\" y una \"negociación real\" que impida a Irán tener armas nucleares",
+"url": "https://www.elmundo.es/espana/2027/01/02/6b38d53121efa0bd518b457c.html",
+"fecha": "2027-01-02T11:14+00:00"
+},
+{
+"medio": "El País",
+"titulo": "Feijóo pide “contención” tras el ataque a Irán sin mencionar a Trump, EE UU e Israel",
+"url": "https://elpais.com/espana/2027-01-02/feijoo-pide-contencion-tras-el-ataque-a-iran-sin-mencionar-a-trump-ee-uu-e-israel.html",
+"fecha": "2027-01-02T13:46+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para que el país no posea armas nucleares",
+"url": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-ataques-iran-negociacion-real-pais-no-posea-armas-nucleares-20270102120131.html",
+"fecha": "2027-01-02T11:01+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "Feijóo pide “contención” ante la escalada bélica en Irán",
+"url": "https://www.lavanguardia.com/politica/20270102/11720888/psoe-cuestiona-escalada-belica-iran-pp-guarda-silencio.html",
+"fecha": "2027-01-02T10:34+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Feijóo pide «contención» tras los ataques a Irán y una «negociación real» para que el país no posea armas nucleares y reabra Ormuz",
+"url": "https://okdiario.com/espana/feijoo-pide-contencion-ataques-iran-negociacion-real-que-pais-no-posea-armas-nucleares-reabra-ormuz-21504281",
+"fecha": "2027-01-02T11:19+00:00"
+}
+]
+},
+{
+"medios": 7,
+"desde": "2026-12-31T08:28+00:00",
+"hasta": "2026-12-31T10:16+00:00",
+"temas": [],
+"comunes": [
+"feijoo",
 "investidura",
+"ronda",
+"contactos",
 "enero",
-"grupos"
+"grupos",
+"bildu"
 ],
 "titulares": [
 {
@@ -78,70 +237,10 @@
 "fecha": "2026-12-31T09:35+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
-"url": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
-"fecha": "2027-01-01T17:42+00:00"
-},
-{
 "medio": "Libertad Digital",
 "titulo": "Feijóo arranca el 7 de enero la ronda para su investidura y cierra la puerta a Bildu por no condenar a ETA",
 "url": "https://www.libertaddigital.com/espana/politica/2026-12-31/feijoo-arranca-el-7-de-enero-la-ronda-para-su-investidura-y-cierra-la-puerta-a-bildu-por-no-condenar-a-eta-7511456/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
 "fecha": "2026-12-31T09:05+00:00"
-}
-]
-},
-{
-"medios": 6,
-"desde": "2026-12-31T11:57+00:00",
-"hasta": "2027-01-01T09:03+00:00",
-"temas": [],
-"comunes": [
-"feijoo",
-"bildu",
-"veto",
-"ronda",
-"erc",
-"consultas",
-"acudira",
-"partido"
-],
-"titulares": [
-{
-"medio": "El Español",
-"titulo": "ERC y BNG boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Ningún partido debería acudir\"",
-"url": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html",
-"fecha": "2026-12-31T12:16+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "ERC no acudirá a la ronda de contactos de Feijóo por su veto a EH Bildu: \"Mal empieza, ningún partido debería aceptarlo\"",
-"url": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html",
-"fecha": "2026-12-31T14:18+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "ERC no acudirá a la ronda de consultas de Feijóo por el veto a Bildu: \"Ningún partido debería aceptarlo\"",
-"url": "https://www.europapress.es/nacional/noticia-erc-no-acudira-ronda-consultas-feijoo-veto-bildu-ningun-partido-deberia-aceptarlo-20261231125732.html",
-"fecha": "2026-12-31T11:57+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "Junts rechaza el veto a Bildu en la ronda de contactos y no se verá con Feijóo",
-"url": "https://www.larazon.es/espana/junts-rechaza-veto-bildu-ronda-contactos-vera-feijoo_202701016b376bb4ca3ee244ee120212.html",
-"fecha": "2027-01-01T09:03+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Rufián se abraza a Otegi: ERC plantará a Feijóo en su ronda de consultas por el veto a Bildu",
-"url": "https://okdiario.com/espana/rufian-abraza-otegi-erc-plantara-feijoo-ronda-consultas-veto-bildu-21498204",
-"fecha": "2026-12-31T13:17+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Rufián avanza que ERC no acudirá a los contactos con Feijóo por su veto a Bildu",
-"url": "https://theobjective.com/espana/politica/2026-12-31/rufian-erc-contactos-feijoo-bildu/",
-"fecha": "2026-12-31T11:59+00:00"
 }
 ]
 },
@@ -153,14 +252,14 @@
 "inmigracion"
 ],
 "comunes": [
-"ceuta",
-"abascal",
 "recuperar",
 "abandonada",
+"abascal",
+"ceuta",
 "sanchez",
-"llama",
-"sido",
-"haber"
+"santiago",
+"haber",
+"sido"
 ],
 "titulares": [
 {
@@ -209,8 +308,8 @@
 "vivienda"
 ],
 "comunes": [
-"incendio",
 "muere",
+"incendio",
 "vivienda",
 "hombre",
 "sanlucar",
@@ -250,101 +349,6 @@
 ]
 },
 {
-"medios": 5,
-"desde": "2027-01-02T10:34+00:00",
-"hasta": "2027-01-02T11:26+00:00",
-"temas": [
-"energia",
-"defensa"
-],
-"comunes": [
-"pide",
-"iran",
-"feijoo",
-"contencion",
-"escalada",
-"armas",
-"nucleares",
-"nueva"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Feijóo pide «contención» para «evitar una nueva escalada regional» ante la ofensiva de EE.UU. en Irán",
-"url": "https://www.abc.es/espana/armengol-critica-ofensiva-eeuu-iran-podemos-aceptar-20270102113535-nt.html",
-"fecha": "2027-01-02T11:26+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Feijóo pide «contención» y que se evite una nueva escalada y cree que se debe lograr «que Irán no posea armas nucleares»",
-"url": "https://www.eldebate.com/espana/20270102/feijoo-pide-contencion-evite-nueva-escalada-cree-debe-lograr-iran-no-posea-armas-nucleares_497346.html",
-"fecha": "2027-01-02T10:48+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Feijóo pide \"contención\" y una \"negociación\" para que Irán no desarrolle armas nucleares y reabra el estrecho de Ormuz",
-"url": "https://www.elespanol.com/espana/politica/20270102/feijoo-pide-contencion-negociacion-iran-no-desarrolle-armas-nucleares-abra-estrecho-ormuz/1003744513841_0.html",
-"fecha": "2027-01-02T11:17+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Feijóo pide \"contención\" y una \"negociación real\" que impida a Irán tener armas nucleares",
-"url": "https://www.elmundo.es/espana/2027/01/02/6b38d53121efa0bd518b457c.html",
-"fecha": "2027-01-02T11:14+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "Feijóo pide “contención” ante la escalada bélica en Irán",
-"url": "https://www.lavanguardia.com/politica/20270102/11720888/psoe-cuestiona-escalada-belica-iran-pp-guarda-silencio.html",
-"fecha": "2027-01-02T10:34+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-12-30T12:13+00:00",
-"hasta": "2026-12-30T13:10+00:00",
-"temas": [
-"energia",
-"justicia"
-],
-"comunes": [
-"mazon",
-"avala",
-"dana",
-"imputar",
-"supremo",
-"valencia",
-"carlos"
-],
-"titulares": [
-{
-"medio": "Ara",
-"titulo": "El Suprem avala la decisió del TSJ valencià de no imputar Mazón",
-"url": "https://www.ara.cat/politica/suprem-avala-decisio-no-imputar-mazon-tsj-valencia_25_5957124.html",
-"fecha": "2026-12-30T13:03+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
-"url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/supremo-avala-no-imputar-carlos-mazon-dana-valencia_496638.html",
-"fecha": "2026-12-30T12:13+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El Supremo avala que no se impute a Mazón por la dana: \"No hay indicios de responsabilidad penal\"",
-"url": "https://www.larazon.es/espana/supremo-avala-que-impute-mazon-dana-hay-indicios-responsabilidad-penal_202612306b34fa4aca3ee244ee101f4e.html",
-"fecha": "2026-12-30T12:34+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El Tribunal Supremo avala no imputar a Carlos Mazón por la dana de Valencia",
-"url": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-avala-mazon-dana-valencia/",
-"fecha": "2026-12-30T12:38+00:00"
-}
-]
-},
-{
 "medios": 4,
 "desde": "2026-12-30T22:00+00:00",
 "hasta": "2026-12-31T05:48+00:00",
@@ -352,14 +356,14 @@
 "vivienda"
 ],
 "comunes": [
-"explosion",
 "carabanchel",
+"explosion",
 "nueve",
-"tres",
+"afecta",
 "madrid",
 "viviendas",
-"afecta",
-"policias"
+"tres",
+"heridos"
 ],
 "titulares": [
 {
@@ -390,102 +394,18 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-30T13:46+00:00",
-"hasta": "2026-12-31T08:38+00:00",
-"temas": [
-"energia"
-],
-"comunes": [
-"miras",
-"oportunidad",
-"historica",
-"murcia",
-"lopez",
-"region"
-],
-"titulares": [
-{
-"medio": "El Español",
-"titulo": "Miras ve en el futuro Gobierno de Feijóo \"una oportunidad histórica\" para Murcia en temas de \"agua y financiación\"",
-"url": "https://www.elespanol.com/espana/murcia/20261231/miras-ve-futuro-gobierno-feijoo-oportunidad-historica-murcia-temas-agua-financiacion/1003744512226_0.html",
-"fecha": "2026-12-31T08:38+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "\"Una oportunidad histórica\": López Miras despide el año con la ilusión de poder transformar en \"hechos\" sus reivindicaciones",
-"url": "https://www.elmundo.es/murcia/2026/12/30/6b34ddbde9cf4aca438b45a0.html",
-"fecha": "2026-12-30T15:45+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "López Miras ve en la nueva etapa política \"una oportunidad histórica\" para la Región de Murcia",
-"url": "https://www.libertaddigital.com/espana/murcia/2026-12-30/lopez-miras-ve-en-la-nueva-etapa-politica-una-oportunidad-historica-para-la-region-de-murcia-7511275/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-30T13:46+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "López Miras apuesta por aprovechar la «oportunidad histórica» que se abre para impulsar «las exigencias de la Región de Murcia»",
-"url": "https://okdiario.com/espana/lopez-miras-apuesta-aprovechar-oportunidad-historica-que-abre-impulsar-exigencias-region-murcia-21495635",
-"fecha": "2026-12-30T21:18+00:00"
-}
-]
-},
-{
-"medios": 4,
-"desde": "2026-12-31T12:14+00:00",
-"hasta": "2026-12-31T12:32+00:00",
-"temas": [],
-"comunes": [
-"acudira",
-"contactos",
-"ronda",
-"feijoo",
-"psoe",
-"exige",
-"vox",
-"pacto"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
-"url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
-"fecha": "2026-12-31T12:23+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo para la investidura y ERC y el BNG rechazan ir",
-"url": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
-"fecha": "2026-12-31T12:32+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo y le exige que haga público su pacto con Vox",
-"url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html",
-"fecha": "2026-12-31T12:27+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo, pero exige conocer su pacto con Vox",
-"url": "https://theobjective.com/espana/politica/2026-12-31/psoe-ronda-contactos-feijoo-vox/",
-"fecha": "2026-12-31T12:14+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2027-01-01T12:17+00:00",
 "hasta": "2027-01-01T12:52+00:00",
 "temas": [],
 "comunes": [
-"real",
 "casa",
+"real",
 "convivencia",
 "nuevo",
 "felicita",
-"construccion",
 "compartido",
-"respeto"
+"construccion",
+"futuro"
 ],
 "titulares": [
 {
@@ -524,8 +444,8 @@
 ],
 "comunes": [
 "nochevieja",
-"violencia",
 "genero",
+"violencia",
 "incidentes",
 "detenidos",
 "cataluna"
@@ -565,13 +485,13 @@
 "igualdad"
 ],
 "comunes": [
-"supremo",
-"acoso",
-"absuelve",
 "capitan",
-"hostigamiento",
+"absuelve",
+"acoso",
+"supremo",
 "subordinadas",
 "varias",
+"hostigamiento",
 "ver"
 ],
 "titulares": [
@@ -603,25 +523,25 @@
 },
 {
 "medios": 4,
-"desde": "2026-12-30T12:16+00:00",
+"desde": "2026-12-31T04:00+00:00",
 "hasta": "2027-01-02T08:31+00:00",
 "temas": [],
 "comunes": [
-"mercadona",
 "supermercados",
+"mercadona",
 "carrefour",
-"nochevieja",
+"diciembre",
+"abren",
 "horarios",
 "lidl",
-"diciembre",
 "espana"
 ],
 "titulares": [
 {
 "medio": "20minutos",
 "titulo": "Mercadona, Lidl, Carrefour o Aldi... Estos son los horarios de los supermercados para Nochevieja y Año Nuevo",
-"url": "https://www.20minutos.es/nacional/mercadona-lidl-carrefour-aldi-horarios-supermercados-nochevieja-ano-nuevo_7079051_0.html",
-"fecha": "2026-12-30T12:16+00:00"
+"url": "https://www.20minutos.es/nacional/supermercados-mercadona-lidl-carrefour-aldi-horarios-nochevieja-ano-nuevo_7079051_0.html",
+"fecha": "2026-12-31T08:11+00:00"
 },
 {
 "medio": "ABC",
@@ -646,11 +566,11 @@
 {
 "medios": 4,
 "desde": "2027-01-02T11:05+00:00",
-"hasta": "2027-01-02T11:32+00:00",
+"hasta": "2027-01-02T11:16+00:00",
 "temas": [],
 "comunes": [
-"cimas",
 "raul",
+"cimas",
 "muere",
 "humorista",
 "actor"
@@ -684,53 +604,15 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-30T12:10+00:00",
-"hasta": "2026-12-30T12:27+00:00",
-"temas": [
-"vivienda",
-"territorio"
-],
-"comunes": [
-"constitucional",
-"ayuso",
-"decreto",
-"competencias",
-"maricarmen",
-"invasion",
-"recurre"
-],
-"titulares": [
-{
-"medio": "El Debate",
-"titulo": "Ayuso consuma su amenaza y lleva al Constitucional el decreto Maricarmen por invasión de competencias",
-"url": "https://www.eldebate.com/espana/madrid/20261230/ayuso-consuma-amenaza-lleva-constitucional-decreto-maricarmen-invasion-competencias_496649.html",
-"fecha": "2026-12-30T12:10+00:00"
-},
-{
-"medio": "Libertad Digital",
-"titulo": "Ayuso recurre ante el Constitucional el decreto Maricarmen",
-"url": "https://www.libertaddigital.com/madrid/2026-12-30/ayuso-recurre-ante-el-constitucional-el-decreto-maricarmen-7511230/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Espa%C3%B1a",
-"fecha": "2026-12-30T12:27+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Ayuso recurre ante el Constitucional el decreto electoralista de vivienda de Sánchez por «invasión de competencias»",
-"url": "https://okdiario.com/madrid/ayuso-recurre-constitucional-decreto-electoralista-vivienda-sanchez-invasion-competencias-21492591",
-"fecha": "2026-12-30T12:17+00:00"
-}
-]
-},
-{
-"medios": 3,
 "desde": "2026-12-30T14:53+00:00",
 "hasta": "2026-12-30T17:37+00:00",
 "temas": [
 "territorio"
 ],
 "comunes": [
-"supremo",
 "puigdemont",
 "sanchez",
+"supremo",
 "amnistia",
 "revelaciones"
 ],
@@ -757,41 +639,36 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-30T13:42+00:00",
-"hasta": "2026-12-30T18:23+00:00",
+"desde": "2026-12-30T15:45+00:00",
+"hasta": "2026-12-31T08:38+00:00",
 "temas": [
-"impuestos",
-"energia",
-"justicia"
+"energia"
 ],
 "comunes": [
-"investigar",
-"mazon",
-"rechazaron",
-"dana",
-"fiscal",
-"archiva",
-"magistrados",
-"supremo"
+"miras",
+"oportunidad",
+"historica",
+"lopez",
+"murcia"
 ],
 "titulares": [
 {
-"medio": "Europa Press",
-"titulo": "El TS archiva una querella contra fiscal y magistrados del TSJCV que rechazaron investigar a Mazón por la dana",
-"url": "https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html",
-"fecha": "2026-12-30T13:42+00:00"
+"medio": "El Español",
+"titulo": "Miras ve en el futuro Gobierno de Feijóo \"una oportunidad histórica\" para Murcia en temas de \"agua y financiación\"",
+"url": "https://www.elespanol.com/espana/murcia/20261231/miras-ve-futuro-gobierno-feijoo-oportunidad-historica-murcia-temas-agua-financiacion/1003744512226_0.html",
+"fecha": "2026-12-31T08:38+00:00"
 },
 {
-"medio": "La Vanguardia",
-"titulo": "El Supremo archiva una denuncia contra los jueces que rechazaron investigar a Mazón",
-"url": "https://www.lavanguardia.com/politica/20261230/11719604/supremo-archiva-denuncia-jueces-rechazaron-investigar-mazon.html",
-"fecha": "2026-12-30T14:53+00:00"
+"medio": "El Mundo",
+"titulo": "\"Una oportunidad histórica\": López Miras despide el año con la ilusión de poder transformar en \"hechos\" sus reivindicaciones",
+"url": "https://www.elmundo.es/murcia/2026/12/30/6b34ddbde9cf4aca438b45a0.html",
+"fecha": "2026-12-30T15:45+00:00"
 },
 {
 "medio": "OKdiario",
-"titulo": "El Supremo avala la decisión del fiscal y los magistrados que rechazaron investigar a Mazón por la DANA",
-"url": "https://okdiario.com/espana/supremo-avala-decision-del-fiscal-magistrados-que-rechazaron-investigar-mazon-dana-21494739",
-"fecha": "2026-12-30T18:23+00:00"
+"titulo": "López Miras apuesta por aprovechar la «oportunidad histórica» que se abre para impulsar «las exigencias de la Región de Murcia»",
+"url": "https://okdiario.com/espana/lopez-miras-apuesta-aprovechar-oportunidad-historica-que-abre-impulsar-exigencias-region-murcia-21495635",
+"fecha": "2026-12-30T21:18+00:00"
 }
 ]
 },
@@ -801,10 +678,10 @@
 "hasta": "2026-12-31T14:00+00:00",
 "temas": [],
 "comunes": [
-"cano",
 "pireo",
 "muere",
 "manuel",
+"cano",
 "toreo",
 "cordobes"
 ],
@@ -835,14 +712,14 @@
 "hasta": "2026-12-31T15:42+00:00",
 "temas": [],
 "comunes": [
-"frente",
-"acude",
-"amplio",
 "feijoo",
-"decidira",
+"acude",
 "proxima",
-"contactos",
-"ronda"
+"amplio",
+"decidira",
+"frente",
+"mesa",
+"partidos"
 ],
 "titulares": [
 {
@@ -872,13 +749,13 @@
 "temas": [],
 "comunes": [
 "tranquila",
-"page",
 "conciencia",
-"castilla",
-"constitucion",
-"mancha",
+"page",
 "cumple",
-"afirma"
+"mancha",
+"afirma",
+"castilla",
+"constitucion"
 ],
 "titulares": [
 {
@@ -909,14 +786,14 @@
 "empleo"
 ],
 "comunes": [
-"iberico",
-"centro",
 "lobo",
+"centro",
+"iberico",
 "rectifica",
 "castilla",
 "abierto",
-"leon",
-"junta"
+"junta",
+"leon"
 ],
 "titulares": [
 {
@@ -979,13 +856,13 @@
 ],
 "comunes": [
 "confirma",
-"supremo",
 "menor",
+"supremo",
 "disparo",
-"cabeza",
 "mato",
+"prision",
 "hombre",
-"prision"
+"condena"
 ],
 "titulares": [
 {
@@ -1016,14 +893,14 @@
 "inmigracion"
 ],
 "comunes": [
-"2027",
 "felicita",
-"ceuta",
+"2027",
 "empieza",
 "futuro",
+"reivindica",
 "referencias",
-"escribir",
-"apasionante"
+"ceuta",
+"escribir"
 ],
 "titulares": [
 {
@@ -1055,12 +932,12 @@
 ],
 "comunes": [
 "ceuta",
-"reduccion",
-"denuncia",
 "agentes",
+"denuncia",
+"reduccion",
 "civil",
-"guardia",
-"policia"
+"policia",
+"guardia"
 ],
 "titulares": [
 {
@@ -1089,10 +966,10 @@
 "hasta": "2027-01-01T12:44+00:00",
 "temas": [],
 "comunes": [
-"muere",
 "piscina",
 "caer",
 "meses",
+"muere",
 "alicante",
 "bebe"
 ],
@@ -1125,11 +1002,11 @@
 "defensa"
 ],
 "comunes": [
-"feijoo",
 "agenda",
+"europeas",
+"feijoo",
 "espera",
 "cumbres",
-"europeas",
 "marruecos",
 "debut",
 "onu"
@@ -1201,9 +1078,9 @@
 "comunes": [
 "embarcacion",
 "civil",
-"guardia",
 "intercepta",
 "estrecho",
+"guardia",
 "cruzaba"
 ],
 "titulares": [
@@ -1233,14 +1110,14 @@
 "hasta": "2027-01-01T18:41+00:00",
 "temas": [],
 "comunes": [
-"once",
 "navidad",
 "euros",
-"000",
 "extra",
+"once",
+"000",
+"cordoba",
 "priego",
-"600",
-"cordoba"
+"600"
 ],
 "titulares": [
 {
@@ -1265,51 +1142,13 @@
 },
 {
 "medios": 3,
-"desde": "2027-01-01T15:57+00:00",
-"hasta": "2027-01-01T19:23+00:00",
-"temas": [
-"inmigracion"
-],
-"comunes": [
-"escarp",
-"mossos",
-"granja",
-"rave",
-"controlan",
-"accesos",
-"afueras",
-"lerida"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lérida)",
-"url": "https://www.abc.es/espana/cataluna/mossos-controlan-accesos-rave-afueras-granja-descarp-20270101192205-nt.html",
-"fecha": "2027-01-01T18:22+00:00"
-},
-{
-"medio": "El Confidencial",
-"titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lleida)",
-"url": "https://www.elconfidencial.com/espana/cataluna/2027-01-01/rave-no-autorizada-lleida-mossos-1tna-1tps_4497088/",
-"fecha": "2027-01-01T15:57+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Los Mossos vigilan una 'rave' ilegal con cientos de asistentes españoles y extranjeros en La Granja d'Escarp (Lérida)",
-"url": "https://www.eldebate.com/espana/cataluna/20270101/mossos-vigilan-rave-ilegal-cientos-asistentes-espanoles-extranjeros-granja-descarp-lerida_497261.html",
-"fecha": "2027-01-01T19:23+00:00"
-}
-]
-},
-{
-"medios": 3,
 "desde": "2027-01-01T19:42+00:00",
 "hasta": "2027-01-01T20:08+00:00",
 "temas": [],
 "comunes": [
 "granada",
-"magnitud",
 "terremoto",
+"magnitud",
 "sacude",
 "epicentro",
 "ogijares"
@@ -1337,17 +1176,93 @@
 },
 {
 "medios": 3,
-"desde": "2027-01-02T07:13+00:00",
-"hasta": "2027-01-02T10:51+00:00",
+"desde": "2027-01-02T10:40+00:00",
+"hasta": "2027-01-02T11:43+00:00",
 "temas": [
 "defensa"
 ],
 "comunes": [
-"israel",
+"feijoo",
+"legalidad",
+"abascal",
+"amplio",
+"defender",
+"frente",
+"exige",
+"iran"
+],
+"titulares": [
+{
+"medio": "Europa Press",
+"titulo": "Frente Amplio pide a Feijóo y Abascal defender la legalidad ante la \"guerra ilegal\" de los \"criminales\" Trump y Eisenkot",
+"url": "https://www.europapress.es/nacional/noticia-frente-amplio-pide-feijoo-abascal-defender-legalidad-guerra-ilegal-criminales-trump-eisenkot-20270102114044.html",
+"fecha": "2027-01-02T10:40+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Frente Amplio exige a Feijóo y Abascal defender la legalidad internacional ante los ataques a Irán",
+"url": "https://www.larazon.es/espana/frente-amplio-exige-feijoo-abascal-defender-legalidad-internacional-ataques-iran_202701026b38d6ae187d0d4959c75944.html",
+"fecha": "2027-01-02T10:51+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Frente Amplio exige a Feijóo y Abascal defender la legalidad ante los ataques a Irán",
+"url": "https://theobjective.com/espana/politica/2027-01-02/frente-amplio-feijoo-abascal-iran/",
+"fecha": "2027-01-02T11:43+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2027-01-01T15:57+00:00",
+"hasta": "2027-01-02T12:32+00:00",
+"temas": [
+"inmigracion"
+],
+"comunes": [
+"mossos",
+"rave",
+"escarp",
+"granja",
+"accesos",
+"afueras",
+"controlan",
+"lerida"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lérida)",
+"url": "https://www.abc.es/espana/cataluna/mossos-controlan-accesos-rave-afueras-granja-descarp-20270101192205-nt.html",
+"fecha": "2027-01-01T18:22+00:00"
+},
+{
+"medio": "El Confidencial",
+"titulo": "Los Mossos controlan los accesos a una 'rave' a las afueras de la Granja d'Escarp (Lleida)",
+"url": "https://www.elconfidencial.com/espana/cataluna/2027-01-01/rave-no-autorizada-lleida-mossos-1tna-1tps_4497088/",
+"fecha": "2027-01-01T15:57+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Los Mossos vigilan una 'rave' ilegal con cientos de asistentes españoles y extranjeros en La Granja d'Escarp (Lérida)",
+"url": "https://www.eldebate.com/espana/cataluna/20270101/mossos-vigilan-rave-ilegal-cientos-asistentes-espanoles-extranjeros-granja-descarp-lerida_497261.html",
+"fecha": "2027-01-01T19:23+00:00"
+}
+]
+},
+{
+"medios": 3,
+"desde": "2027-01-02T07:13+00:00",
+"hasta": "2027-01-02T13:31+00:00",
+"temas": [
+"defensa"
+],
+"comunes": [
 "iran",
-"lanzan",
+"israel",
 "unidos",
 "estados",
+"lanzan",
 "ofensiva"
 ],
 "titulares": [
@@ -1372,5 +1287,5 @@
 ]
 }
 ],
-"recogidas": 1320
+"recogidas": 1301
 }

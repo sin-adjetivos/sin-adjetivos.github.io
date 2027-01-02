@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-01T20:55+00:00",
+"actualizado": "2027-01-02T01:24+00:00",
 "estado": {
 "ABC": 25,
 "Ara": 69,
@@ -7,7 +7,7 @@
 "El Confidencial": 15,
 "elDiario.es": 20,
 "El Español": 30,
-"El Mundo": 54,
+"El Mundo": 55,
 "El País": 19,
 "Europa Press": 10,
 "infoLibre": 46,
@@ -26,98 +26,13 @@
 ],
 "grupos": [
 {
-"medios": 11,
-"desde": "2026-12-31T11:57+00:00",
-"hasta": "2027-01-01T17:42+00:00",
-"temas": [
-"defensa"
-],
-"comunes": [
-"feijoo",
-"ronda",
-"erc",
-"acudira",
-"contactos",
-"bildu",
-"psoe"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
-"url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
-"fecha": "2026-12-31T12:23+00:00"
-},
-{
-"medio": "COPE",
-"titulo": "ERC y BNG plantan a Feijóo y rechazan acudir a su ronda de contactos para la investidura",
-"url": "https://www.cope.es/actualidad/noticias/erc-bng-plantan-feijoo-rechazan-acudir-ronda-contactos-investidura-20261231_3502427.html",
-"fecha": "2026-12-31T13:05+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo para la investidura y ERC y el BNG rechazan ir",
-"url": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
-"fecha": "2026-12-31T12:32+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "ERC y BNG boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Ningún partido debería acudir\"",
-"url": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html",
-"fecha": "2026-12-31T12:16+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "ERC no acudirá a la ronda de contactos de Feijóo por su veto a EH Bildu: \"Mal empieza, ningún partido debería aceptarlo\"",
-"url": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html",
-"fecha": "2026-12-31T14:18+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
-"url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
-"fecha": "2026-12-31T12:04+00:00"
-},
-{
-"medio": "Europa Press",
-"titulo": "ERC no acudirá a la ronda de consultas de Feijóo por el veto a Bildu: \"Ningún partido debería aceptarlo\"",
-"url": "https://www.europapress.es/nacional/noticia-erc-no-acudira-ronda-consultas-feijoo-veto-bildu-ningun-partido-deberia-aceptarlo-20261231125732.html",
-"fecha": "2026-12-31T11:57+00:00"
-},
-{
-"medio": "La Razón",
-"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo y le exige que haga público su pacto con Vox",
-"url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html",
-"fecha": "2026-12-31T12:27+00:00"
-},
-{
-"medio": "La Vanguardia",
-"titulo": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
-"url": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
-"fecha": "2027-01-01T17:42+00:00"
-},
-{
-"medio": "OKdiario",
-"titulo": "Rufián se abraza a Otegi: ERC plantará a Feijóo en su ronda de consultas por el veto a Bildu",
-"url": "https://okdiario.com/espana/rufian-abraza-otegi-erc-plantara-feijoo-ronda-consultas-veto-bildu-21498204",
-"fecha": "2026-12-31T13:17+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Rufián avanza que ERC no acudirá a los contactos con Feijóo por su veto a Bildu",
-"url": "https://theobjective.com/espana/politica/2026-12-31/rufian-erc-contactos-feijoo-bildu/",
-"fecha": "2026-12-31T11:59+00:00"
-}
-]
-},
-{
 "medios": 9,
 "desde": "2026-12-31T08:28+00:00",
 "hasta": "2026-12-31T11:50+00:00",
 "temas": [],
 "comunes": [
-"feijoo",
 "ronda",
+"feijoo",
 "contactos",
 "investidura",
 "enero",
@@ -184,20 +99,74 @@
 },
 {
 "medios": 6,
+"desde": "2026-12-31T11:57+00:00",
+"hasta": "2027-01-01T09:03+00:00",
+"temas": [],
+"comunes": [
+"bildu",
+"feijoo",
+"veto",
+"ronda",
+"erc",
+"consultas",
+"acudira",
+"deberia"
+],
+"titulares": [
+{
+"medio": "El Español",
+"titulo": "ERC y BNG boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Ningún partido debería acudir\"",
+"url": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html",
+"fecha": "2026-12-31T12:16+00:00"
+},
+{
+"medio": "El Mundo",
+"titulo": "ERC no acudirá a la ronda de contactos de Feijóo por su veto a EH Bildu: \"Mal empieza, ningún partido debería aceptarlo\"",
+"url": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html",
+"fecha": "2026-12-31T14:18+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "ERC no acudirá a la ronda de consultas de Feijóo por el veto a Bildu: \"Ningún partido debería aceptarlo\"",
+"url": "https://www.europapress.es/nacional/noticia-erc-no-acudira-ronda-consultas-feijoo-veto-bildu-ningun-partido-deberia-aceptarlo-20261231125732.html",
+"fecha": "2026-12-31T11:57+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "Junts rechaza el veto a Bildu en la ronda de contactos y no se verá con Feijóo",
+"url": "https://www.larazon.es/espana/junts-rechaza-veto-bildu-ronda-contactos-vera-feijoo_202701016b376bb4ca3ee244ee120212.html",
+"fecha": "2027-01-01T09:03+00:00"
+},
+{
+"medio": "OKdiario",
+"titulo": "Rufián se abraza a Otegi: ERC plantará a Feijóo en su ronda de consultas por el veto a Bildu",
+"url": "https://okdiario.com/espana/rufian-abraza-otegi-erc-plantara-feijoo-ronda-consultas-veto-bildu-21498204",
+"fecha": "2026-12-31T13:17+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "Rufián avanza que ERC no acudirá a los contactos con Feijóo por su veto a Bildu",
+"url": "https://theobjective.com/espana/politica/2026-12-31/rufian-erc-contactos-feijoo-bildu/",
+"fecha": "2026-12-31T11:59+00:00"
+}
+]
+},
+{
+"medios": 6,
 "desde": "2027-01-01T16:33+00:00",
 "hasta": "2027-01-01T20:29+00:00",
 "temas": [
 "inmigracion"
 ],
 "comunes": [
-"recuperar",
-"sanchez",
-"ceuta",
 "abandonada",
 "abascal",
-"santiago",
+"recuperar",
+"ceuta",
+"sanchez",
+"llama",
 "sido",
-"llama"
+"haber"
 ],
 "titulares": [
 {
@@ -240,62 +209,14 @@
 },
 {
 "medios": 5,
-"desde": "2026-12-30T09:52+00:00",
-"hasta": "2026-12-31T04:00+00:00",
-"temas": [],
-"comunes": [
-"sanchez",
-"tumba",
-"azana",
-"francia",
-"moncloa",
-"visita",
-"abandonar",
-"viaja"
-],
-"titulares": [
-{
-"medio": "20minutos",
-"titulo": "Sánchez visita la tumba de Manuel Azaña en Francia a dos semanas de dejar la Moncloa",
-"url": "https://www.20minutos.es/nacional/sanchez-visita-este-miercoles-tumba-manuel-azana-francia-dos-semanas-abandonar-moncloa_7079068_0.html",
-"fecha": "2026-12-30T11:11+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Sánchez viaja a Francia para visitar la tumba de Azaña antes de abandonar la Moncloa",
-"url": "https://www.eldebate.com/espana/20261230/sanchez-viaja-francia-visitar-tumba-azana-antes-abandonar-moncloa_496579.html",
-"fecha": "2026-12-30T10:18+00:00"
-},
-{
-"medio": "El Español",
-"titulo": "Moncloa justifica la visita de Sánchez a la tumba de Azaña como protesta porque Feijóo derogará la Ley de Memoria",
-"url": "https://www.elespanol.com/espana/politica/20261230/moncloa-justifica-visita-tumba-azana-protesta-feijoo-derogara-ley-memoria-democratica/1003744511362_0.html",
-"fecha": "2026-12-30T12:26+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
-"url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
-"fecha": "2026-12-30T12:21+00:00"
-},
-{
-"medio": "elDiario.es",
-"titulo": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
-"url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
-"fecha": "2026-12-30T09:52+00:00"
-}
-]
-},
-{
-"medios": 5,
 "desde": "2026-12-31T10:21+00:00",
 "hasta": "2027-01-01T16:38+00:00",
 "temas": [
 "vivienda"
 ],
 "comunes": [
-"incendio",
 "muere",
+"incendio",
 "vivienda",
 "hombre",
 "persona",
@@ -343,12 +264,12 @@
 "justicia"
 ],
 "comunes": [
-"mazon",
 "avala",
+"mazon",
 "valencia",
-"dana",
-"imputar",
 "supremo",
+"imputar",
+"dana",
 "carlos"
 ],
 "titulares": [
@@ -384,14 +305,14 @@
 "hasta": "2026-12-30T16:44+00:00",
 "temas": [],
 "comunes": [
-"armengol",
 "psoe",
-"militancia",
+"armengol",
+"pide",
 "movilizarse",
 "mayo",
-"pide",
-"sanchez",
-"ganar"
+"militancia",
+"elecciones",
+"legado"
 ],
 "titulares": [
 {
@@ -461,6 +382,47 @@
 },
 {
 "medios": 4,
+"desde": "2026-12-30T09:52+00:00",
+"hasta": "2026-12-31T04:00+00:00",
+"temas": [],
+"comunes": [
+"azana",
+"moncloa",
+"tumba",
+"sanchez",
+"francia",
+"visita",
+"abandonar"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "Sánchez visita la tumba de Manuel Azaña en Francia a dos semanas de dejar la Moncloa",
+"url": "https://www.20minutos.es/nacional/sanchez-visita-este-miercoles-tumba-manuel-azana-francia-dos-semanas-abandonar-moncloa_7079068_0.html",
+"fecha": "2026-12-30T11:11+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Sánchez viaja a Francia para visitar la tumba de Azaña antes de abandonar la Moncloa",
+"url": "https://www.eldebate.com/espana/20261230/sanchez-viaja-francia-visitar-tumba-azana-antes-abandonar-moncloa_496579.html",
+"fecha": "2026-12-30T10:18+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Moncloa justifica la visita de Sánchez a la tumba de Azaña como protesta porque Feijóo derogará la Ley de Memoria",
+"url": "https://www.elespanol.com/espana/politica/20261230/moncloa-justifica-visita-tumba-azana-protesta-feijoo-derogara-ley-memoria-democratica/1003744511362_0.html",
+"fecha": "2026-12-30T12:26+00:00"
+},
+{
+"medio": "elDiario.es",
+"titulo": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
+"url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
+"fecha": "2026-12-30T09:52+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-12-30T22:00+00:00",
 "hasta": "2026-12-31T05:48+00:00",
 "temas": [
@@ -474,7 +436,7 @@
 "tres",
 "viviendas",
 "madrid",
-"cuatro"
+"policias"
 ],
 "titulares": [
 {
@@ -511,9 +473,9 @@
 "energia"
 ],
 "comunes": [
-"historica",
 "oportunidad",
 "miras",
+"historica",
 "murcia",
 "lopez",
 "region"
@@ -554,11 +516,11 @@
 "mercadona",
 "supermercados",
 "horarios",
-"nochevieja",
 "nuevo",
+"nochevieja",
 "confirma",
 "diciembre",
-"carrefour"
+"lidl"
 ],
 "titulares": [
 {
@@ -589,18 +551,60 @@
 },
 {
 "medios": 4,
+"desde": "2026-12-31T12:14+00:00",
+"hasta": "2026-12-31T12:32+00:00",
+"temas": [],
+"comunes": [
+"ronda",
+"acudira",
+"psoe",
+"contactos",
+"feijoo",
+"exige",
+"vox",
+"pacto"
+],
+"titulares": [
+{
+"medio": "20minutos",
+"titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
+"url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
+"fecha": "2026-12-31T12:23+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo para la investidura y ERC y el BNG rechazan ir",
+"url": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
+"fecha": "2026-12-31T12:32+00:00"
+},
+{
+"medio": "La Razón",
+"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo y le exige que haga público su pacto con Vox",
+"url": "https://www.larazon.es/espana/psoe-acudira-ronda-contactos-feijoo-exige-que-haga-publico-pacto-vox_202612316b364a25182d56027dbe3246.html",
+"fecha": "2026-12-31T12:27+00:00"
+},
+{
+"medio": "The Objective",
+"titulo": "El PSOE acudirá a la ronda de contactos de Feijóo, pero exige conocer su pacto con Vox",
+"url": "https://theobjective.com/espana/politica/2026-12-31/psoe-ronda-contactos-feijoo-vox/",
+"fecha": "2026-12-31T12:14+00:00"
+}
+]
+},
+{
+"medios": 4,
 "desde": "2026-12-30T05:00+00:00",
 "hasta": "2027-01-01T03:30+00:00",
 "temas": [
 "defensa"
 ],
 "comunes": [
-"mision",
 "libano",
+"mision",
 "espanoles",
-"feijoo",
-"homenajea",
 "militares",
+"homenajea",
+"feijoo",
 "fin"
 ],
 "titulares": [
@@ -636,14 +640,14 @@
 "hasta": "2027-01-01T12:52+00:00",
 "temas": [],
 "comunes": [
-"real",
-"casa",
 "convivencia",
+"casa",
+"real",
 "felicita",
 "nuevo",
-"compartido",
-"reivindica",
-"respeto"
+"respeto",
+"construccion",
+"futuro"
 ],
 "titulares": [
 {
@@ -674,63 +678,20 @@
 },
 {
 "medios": 4,
-"desde": "2027-01-01T10:33+00:00",
-"hasta": "2027-01-01T14:34+00:00",
-"temas": [
-"territorio",
-"igualdad"
-],
-"comunes": [
-"nochevieja",
-"genero",
-"violencia",
-"incidentes",
-"detenidos",
-"cataluna"
-],
-"titulares": [
-{
-"medio": "ABC",
-"titulo": "La Nochevieja en Cataluña se salda con 63 detenidos, 22 por violencia de género",
-"url": "https://www.abc.es/espana/cataluna/nochevieja-cataluna-salda-detenidos-violencia-genero-20270101122525-nt.html",
-"fecha": "2027-01-01T11:25+00:00"
-},
-{
-"medio": "El Debate",
-"titulo": "Nochevieja sin incidentes graves en Madrid: 235 intervenciones del Samur y 78 de Bomberos",
-"url": "https://www.eldebate.com/espana/madrid/20270101/nochevieja-incidentes-graves-madrid235-intervenciones-samur-78-bomberos_497144.html",
-"fecha": "2027-01-01T10:33+00:00"
-},
-{
-"medio": "El Mundo",
-"titulo": "22 detenidos por violencia de género en Cataluña en una Nochevieja sin grandes incidentes en toda España",
-"url": "https://www.elmundo.es/espana/2027/01/01/6b3780dbe4d4d859588b458a.html",
-"fecha": "2027-01-01T10:48+00:00"
-},
-{
-"medio": "The Objective",
-"titulo": "Los Mossos detienen a 63 personas durante la Nochevieja: 22 por violencia de género",
-"url": "https://theobjective.com/sociedad/suceso/2027-01-01/mossos-detenidos-nochevieja/",
-"fecha": "2027-01-01T14:34+00:00"
-}
-]
-},
-{
-"medios": 4,
 "desde": "2027-01-01T04:30+00:00",
 "hasta": "2027-01-01T15:47+00:00",
 "temas": [
 "igualdad"
 ],
 "comunes": [
-"absuelve",
-"acoso",
 "capitan",
+"acoso",
 "supremo",
-"ver",
+"absuelve",
 "subordinadas",
-"hostigamiento",
-"varias"
+"varias",
+"ver",
+"hostigamiento"
 ],
 "titulares": [
 {
@@ -765,10 +726,10 @@
 "hasta": "2026-12-30T11:20+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
-"tumba",
-"falcon",
 "azana",
+"tumba",
+"sanchez",
+"falcon",
 "republica",
 "francia"
 ],
@@ -805,8 +766,8 @@
 "ayuso",
 "decreto",
 "constitucional",
-"competencias",
 "invasion",
+"competencias",
 "maricarmen",
 "recurre"
 ],
@@ -837,11 +798,11 @@
 "hasta": "2026-12-30T12:37+00:00",
 "temas": [],
 "comunes": [
-"sanchez",
-"homenaje",
-"francia",
+"manuel",
 "azana",
-"manuel"
+"francia",
+"homenaje",
+"sanchez"
 ],
 "titulares": [
 {
@@ -870,9 +831,9 @@
 "hasta": "2026-12-30T14:06+00:00",
 "temas": [],
 "comunes": [
+"ciberataque",
 "dgt",
 "autor",
-"ciberataque",
 "presunto",
 "barcelona"
 ],
@@ -903,13 +864,13 @@
 "hasta": "2026-12-30T16:35+00:00",
 "temas": [],
 "comunes": [
-"garzon",
-"revisar",
 "condena",
 "supremo",
-"descartar",
-"critica",
+"revisar",
+"garzon",
 "onu",
+"critica",
+"dictamen",
 "incumple"
 ],
 "titulares": [
@@ -941,10 +902,10 @@
 "territorio"
 ],
 "comunes": [
-"sanchez",
-"amnistia",
-"puigdemont",
 "supremo",
+"amnistia",
+"sanchez",
+"puigdemont",
 "revelaciones"
 ],
 "titulares": [
@@ -979,12 +940,12 @@
 ],
 "comunes": [
 "investigar",
-"rechazaron",
 "mazon",
-"magistrados",
+"rechazaron",
 "archiva",
-"fiscal",
 "dana",
+"magistrados",
+"fiscal",
 "supremo"
 ],
 "titulares": [
@@ -1010,25 +971,24 @@
 },
 {
 "medios": 3,
-"desde": "2026-12-30T00:02+00:00",
+"desde": "2026-12-30T10:40+00:00",
 "hasta": "2026-12-31T04:45+00:00",
 "temas": [],
 "comunes": [
-"san",
-"vallecana",
-"trafico",
-"silvestre",
 "cortes",
-"distritos",
-"cinco",
+"trafico",
+"madrid",
+"san",
+"silvestre",
+"vallecana",
 "horarios"
 ],
 "titulares": [
 {
 "medio": "ABC",
-"titulo": "Fin de año con cortes de tráfico en cinco distritos por la San Silvestre Vallecana",
-"url": "https://www.abc.es/espana/madrid/fin-ano-cortes-trafico-cinco-distritos-san-20261230010247-nt.html",
-"fecha": "2026-12-30T00:02+00:00"
+"titulo": "San Silvestre Vallecana 2026 hoy: horario, cajones de salida, recorrido y cortes de tráfico hoy en Madrid por la carrera",
+"url": "https://www.abc.es/espana/madrid/san-silvestre-vallecana-2026-hoy-horario-cajones-salida-recorrido-cortes-traficos-madrid-carrera-20261231050000-nt.html",
+"fecha": "2026-12-30T10:40+00:00"
 },
 {
 "medio": "El Confidencial",
@@ -1053,14 +1013,14 @@
 "impuestos"
 ],
 "comunes": [
+"pide",
+"elias",
 "jose",
 "fiscalia",
-"elias",
-"pide",
 "carcel",
 "empresario",
-"casa",
-"protegido"
+"protegido",
+"casa"
 ],
 "titulares": [
 {
@@ -1089,10 +1049,10 @@
 "hasta": "2026-12-31T14:00+00:00",
 "temas": [],
 "comunes": [
-"cano",
+"manuel",
 "pireo",
 "muere",
-"manuel",
+"cano",
 "toreo",
 "cordobes"
 ],
@@ -1123,12 +1083,12 @@
 "hasta": "2026-12-31T15:42+00:00",
 "temas": [],
 "comunes": [
-"feijoo",
-"acude",
-"decidira",
-"frente",
-"proxima",
 "amplio",
+"proxima",
+"acude",
+"feijoo",
+"frente",
+"decidira",
 "mesa",
 "ronda"
 ],
@@ -1159,14 +1119,14 @@
 "hasta": "2026-12-31T16:45+00:00",
 "temas": [],
 "comunes": [
+"page",
 "conciencia",
 "tranquila",
-"page",
 "afirma",
-"castilla",
-"cumple",
 "mancha",
-"constitucion"
+"constitucion",
+"cumple",
+"castilla"
 ],
 "titulares": [
 {
@@ -1191,19 +1151,56 @@
 },
 {
 "medios": 3,
+"desde": "2026-12-31T08:30+00:00",
+"hasta": "2026-12-31T17:07+00:00",
+"temas": [
+"defensa"
+],
+"comunes": [
+"bng",
+"feijoo",
+"erc",
+"acudiran",
+"investidura",
+"ronda",
+"plantan"
+],
+"titulares": [
+{
+"medio": "COPE",
+"titulo": "ERC y BNG plantan a Feijóo y rechazan acudir a su ronda de contactos para la investidura",
+"url": "https://www.cope.es/actualidad/noticias/erc-bng-plantan-feijoo-rechazan-acudir-ronda-contactos-investidura-20261231_3502427.html",
+"fecha": "2026-12-31T13:05+00:00"
+},
+{
+"medio": "Europa Press",
+"titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+"url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
+"fecha": "2026-12-31T17:07+00:00"
+},
+{
+"medio": "La Vanguardia",
+"titulo": "BNG y ERC no acudirán a la cita con Feijóo antes de la investidura",
+"url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
+"fecha": "2026-12-31T08:30+00:00"
+}
+]
+},
+{
+"medios": 3,
 "desde": "2026-12-31T15:58+00:00",
 "hasta": "2026-12-31T17:36+00:00",
 "temas": [
 "empleo"
 ],
 "comunes": [
+"iberico",
 "lobo",
 "rectifica",
 "centro",
-"iberico",
-"leon",
 "mantendra",
-"abierto",
+"junta",
+"leon",
 "castilla"
 ],
 "titulares": [
@@ -1235,14 +1232,14 @@
 "empleo"
 ],
 "comunes": [
-"menor",
 "confirma",
 "disparo",
+"menor",
 "supremo",
-"mato",
+"condena",
 "cabeza",
 "hombre",
-"prision"
+"mato"
 ],
 "titulares": [
 {
@@ -1274,10 +1271,10 @@
 ],
 "comunes": [
 "arranca",
-"nieve",
 "viento",
-"lluvia",
+"nieve",
 "2027",
+"lluvia",
 "olas",
 "diez"
 ],
@@ -1312,12 +1309,12 @@
 "comunes": [
 "felicita",
 "2027",
-"reivindica",
-"apasionante",
-"empieza",
+"referencias",
 "escribir",
+"apasionante",
 "ceuta",
-"referencias"
+"futuro",
+"empieza"
 ],
 "titulares": [
 {
@@ -1349,12 +1346,12 @@
 ],
 "comunes": [
 "denuncia",
+"reduccion",
 "ceuta",
 "agentes",
-"reduccion",
-"policia",
+"guardia",
 "civil",
-"guardia"
+"policia"
 ],
 "titulares": [
 {
@@ -1383,10 +1380,10 @@
 "hasta": "2027-01-01T12:44+00:00",
 "temas": [],
 "comunes": [
-"muere",
-"caer",
-"piscina",
 "meses",
+"muere",
+"piscina",
+"caer",
 "alicante",
 "bebe"
 ],
@@ -1419,14 +1416,14 @@
 "defensa"
 ],
 "comunes": [
-"feijoo",
+"agenda",
 "cumbres",
 "europeas",
-"agenda",
 "espera",
+"feijoo",
 "debut",
-"marruecos",
-"onu"
+"onu",
+"marruecos"
 ],
 "titulares": [
 {
@@ -1457,10 +1454,10 @@
 "sanidad"
 ],
 "comunes": [
+"2027",
+"madrid",
 "bebe",
 "vera",
-"madrid",
-"2027",
 "primera"
 ],
 "titulares": [
@@ -1493,11 +1490,11 @@
 "defensa"
 ],
 "comunes": [
-"embarcacion",
-"civil",
 "guardia",
-"estrecho",
 "intercepta",
+"estrecho",
+"civil",
+"embarcacion",
 "cruzaba"
 ],
 "titulares": [
@@ -1528,13 +1525,13 @@
 "temas": [],
 "comunes": [
 "euros",
-"once",
-"navidad",
 "000",
+"once",
 "extra",
-"cordoba",
+"navidad",
 "priego",
-"600"
+"600",
+"cordoba"
 ],
 "titulares": [
 {
@@ -1565,10 +1562,10 @@
 "inmigracion"
 ],
 "comunes": [
-"escarp",
-"rave",
 "mossos",
+"rave",
 "granja",
+"escarp",
 "accesos",
 "afueras",
 "controlan",
@@ -1594,7 +1591,41 @@
 "fecha": "2027-01-01T19:23+00:00"
 }
 ]
+},
+{
+"medios": 3,
+"desde": "2027-01-01T19:42+00:00",
+"hasta": "2027-01-01T20:08+00:00",
+"temas": [],
+"comunes": [
+"terremoto",
+"magnitud",
+"granada",
+"sacude",
+"ogijares",
+"epicentro"
+],
+"titulares": [
+{
+"medio": "ABC",
+"titulo": "Un terremoto de magnitud 3,3 con epicentro en Ogíjares sacude Granada y otras localidades cercanas",
+"url": "https://www.abc.es/espana/andalucia/granada/terremoto-magnitud-epicentro-ogijares-sacude-granada-localidades-20270101210124-nts.html",
+"fecha": "2027-01-01T20:08+00:00"
+},
+{
+"medio": "El Debate",
+"titulo": "Registrado un terremoto de magnitud 3,3 con epicentro en Ogíjares (Granada)",
+"url": "https://www.eldebate.com/espana/andalucia/20270101/registrado-terremoto-magnitud-33-epicentro-ogijares-granada_497266.html",
+"fecha": "2027-01-01T20:04+00:00"
+},
+{
+"medio": "El Español",
+"titulo": "Nuevo terremoto en Granada: un seísmo de magnitud 3,3 sacude la capital y una veintena de municipios",
+"url": "https://www.elespanol.com/espana/andalucia/20270101/nuevo-terremoto-granada-seismo-magnitud-sacude-capital-veintena-municipios/1003744513683_0.html",
+"fecha": "2027-01-01T19:42+00:00"
+}
+]
 }
 ],
-"recogidas": 1364
+"recogidas": 1367
 }
